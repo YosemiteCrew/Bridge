@@ -2,6 +2,8 @@
 
 This tree is a specification. A work item or CI template grants no authority to execute, contact services, publish, sign, modify settings or incur charges.
 
+Target `dev` for every ordinary PR. Reserve `main` for an explicit promotion from this repository’s `dev` with fresh independent approval. Check both refs and required [branch checks](docs/CI.md#branch-policy) before review. No direct updates or bypass.
+
 1. Locate the stable BR identifier in [ROADMAP](ROADMAP.md). Read its predecessor specifications, source anchors, negative cases and environment. If a predecessor is absent, stale or unresolved, record the blocker. Do not infer completion from a closed issue.
 2. Confirm the approved scope, exact base revision, available capacity and decision owner. Claim only the selected slice under separate execution authorization. Isolate changes, retain unrelated work and stop on changed inputs.
 3. Freeze independent expected results and a synthetic negative case before implementation. Record unknowns. Never run upstream installers, unreviewed scripts or live account tests as part of planning.
