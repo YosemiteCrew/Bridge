@@ -22,3 +22,9 @@ Read the [structured backlog](docs/BACKLOG.json) and [execution waves](docs/EXEC
 6. Limit edits to the reviewed scope. A missing shared file or manifest requires an approved scope revision and renewed claim. Stop and reconcile stale inputs. A separate reviewer checks evidence before done. Never self-approve. Reopening a predecessor invalidates dependent acceptance.
 
 P0 covers critical safety, release gates and the first verified path. P1 covers other required release behavior. P2 covers planned expansion once its train opens. P3 covers later qualification and lower-urgency expansion. Priority never removes an obligation. The state progression is planned, blocked or ready after review, claimed by atomic reservation, then done after acceptance. Uncertainty returns a claim to blocked with a durable record. No item starts ready.
+
+## Planning and pipeline checks
+
+Run `python3 -I -B ci/check_planning.py` from the repository root. Reconcile every changed issue URL with the live marker and title before editing. A green planning check cannot authorize implementation, prove runtime behavior or make a blocked ticket ready. Keep product copy free of upstream branding. Put exact source identities in the technical verification and licensing records.
+
+Follow the [activation matrix](docs/CI.md) one workflow at a time. Review the exact file and diff, rerun schema and negative tests, confirm runner eligibility and obtain the relevant activation authorization. Reconcile the reviewed template digest in the same approved change. Never activate a release or analysis workflow by copying it as a side effect of a documentation change.

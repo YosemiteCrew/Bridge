@@ -1,6 +1,6 @@
 # Publication review
 
-**HOLD until verified.** This gate follows sanitized roadmap, documentation and inert CI staging. It is independent of product parity. The review itself confers no authority to change visibility.
+**HOLD until verified.** This gate follows sanitized roadmap, documentation and planning-only CI setup. It is independent of product parity. The review itself confers no authority to change visibility.
 
 - [ ] Verify exact repository owner, repository ID, current visibility, authorized writer, default branch, protections, collaborators with publishing power and expected scope. Stop on a mismatch.
 - [ ] Inventory every branch, tag, ref, reachable commit, author metadata, message, historical blob, LFS object and submodule. Check hidden files, deleted content, forks, linked repositories and prior material that could surface.
@@ -10,7 +10,7 @@
 - [ ] Review repository description, topics, homepage, social preview, badges, community files and license choice. Verify rights, notices, third-party links and any source offers with the owner.
 - [ ] Record exact reviewed head and ref inventory digest, issue and comment counts, workflow and setting inventories, reviewer roles, UTC timestamp, unresolved surfaces and evidence digest. Verify no concurrent changes immediately before the separate decision.
 - [ ] Any inaccessible surface, new content, missing approval, false positive awaiting resolution or unexpected change keeps the repository private. Reinspect after remediation.
-- [ ] After a separately authorized visibility action, verify public readback of the exact owner, repository, head, scope, issue links and inactive CI state. Escalate any discrepancy immediately.
+- [ ] After a separately authorized visibility action, verify public readback of the exact owner, repository, head, scope, issue links and the reviewed CI state. Verify that the planning check remains manual and the six product templates remain inactive. Escalate any discrepancy immediately.
 
 No checklist item is completed by publishing this document. See [rights](LICENSING.md) and [security](SECURITY-PRIVACY.md).
 

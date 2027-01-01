@@ -18,7 +18,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-012](../../docs/backlog/r1-baseline.md#br-012), [BR-019](../../docs/backlog/r1-core.md#br-019), [BR-024](../../docs/backlog/r1-core.md#br-024). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/ai/src/api-registry.ts) · A21 Routing · [docs/PROVIDER-ENTITLEMENTS.md](../../docs/PROVIDER-ENTITLEMENTS.md) · Offline synthetic routes and separate eligibility review.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A21 Routing · [docs/PROVIDER-ENTITLEMENTS.md](../../docs/PROVIDER-ENTITLEMENTS.md) · Offline synthetic routes and separate eligibility review.
 
 **Output** Load bundled records, overlays, aliases, model roles, effort, pricing metadata and deprecations from versioned snapshots. Record the boundary, changes, explicit exclusions and case IDs in `spec/providers/catalog.md`. Keep restricted evidence outside the repository.
 
@@ -49,7 +49,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-051](../../docs/backlog/r1-interfaces.md#br-051), [BR-030](../../docs/backlog/r1-core.md#br-030). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/ai/src/api-registry.ts) · A21 Routing · [docs/PROVIDER-ENTITLEMENTS.md](../../docs/PROVIDER-ENTITLEMENTS.md) · Offline synthetic routes and separate eligibility review.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A21 Routing · [docs/PROVIDER-ENTITLEMENTS.md](../../docs/PROVIDER-ENTITLEMENTS.md) · Offline synthetic routes and separate eligibility review.
 
 **Output** Represent auth mechanism, principal, runtime, policy revision and billing proof separately for every auth record. Record the boundary, changes, explicit exclusions and case IDs in `spec/providers/eligibility.md`. Keep restricted evidence outside the repository.
 
@@ -80,7 +80,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-052](../../docs/backlog/r1-interfaces.md#br-052), [BR-025](../../docs/backlog/r1-core.md#br-025). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/ai/src/api-registry.ts) · A21 Routing · [docs/PROVIDER-ENTITLEMENTS.md](../../docs/PROVIDER-ENTITLEMENTS.md) · Offline synthetic routes and separate eligibility review.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A21 Routing · [docs/PROVIDER-ENTITLEMENTS.md](../../docs/PROVIDER-ENTITLEMENTS.md) · Offline synthetic routes and separate eligibility review.
 
 **Output** Provide a separate contract case for each API ID and mapping with stream, usage, errors and tool calls. Record the boundary, changes, explicit exclusions and case IDs in `spec/providers/adapters.md`. Keep restricted evidence outside the repository.
 
@@ -111,7 +111,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-053](../../docs/backlog/r1-interfaces.md#br-053), [BR-026](../../docs/backlog/r1-core.md#br-026), [BR-027](../../docs/backlog/r1-core.md#br-027). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/ai/src/api-registry.ts) · A21 Routing · [docs/PROVIDER-ENTITLEMENTS.md](../../docs/PROVIDER-ENTITLEMENTS.md) · Offline synthetic routes and separate eligibility review.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A21 Routing · [docs/PROVIDER-ENTITLEMENTS.md](../../docs/PROVIDER-ENTITLEMENTS.md) · Offline synthetic routes and separate eligibility review.
 
 **Output** Scope quotas, token budgets, idempotency and cancellation per route and mission. Journal retries and resumed usage. Record the boundary, changes, explicit exclusions and case IDs in `spec/providers/recovery.md`. Keep restricted evidence outside the repository.
 
@@ -142,7 +142,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-008](../../docs/backlog/r1-baseline.md#br-008), [BR-022](../../docs/backlog/r1-core.md#br-022), [BR-024](../../docs/backlog/r1-core.md#br-024). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/modes/rpc/wire/rpc-wire.schema.json) · A22 RPC · [docs/PARITY.md](../../docs/PARITY.md) · Local wire fixtures and pinned independent clients.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A22 RPC · [docs/PARITY.md](../../docs/PARITY.md) · Local wire fixtures and pinned independent clients.
 
 **Output** Implement ready v1, v2 negotiation, JSON lines, chunk and page boundaries and diagnostic separation. Record the boundary, changes, explicit exclusions and case IDs in `spec/protocol/rpc-wire.md`. Keep restricted evidence outside the repository.
 
@@ -173,7 +173,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-055](../../docs/backlog/r1-interfaces.md#br-055), [BR-025](../../docs/backlog/r1-core.md#br-025), [BR-028](../../docs/backlog/r1-core.md#br-028). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/modes/rpc/wire/rpc-wire.schema.json) · A22 RPC · [docs/PARITY.md](../../docs/PARITY.md) · Local wire fixtures and pinned independent clients.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A22 RPC · [docs/PARITY.md](../../docs/PARITY.md) · Local wire fixtures and pinned independent clients.
 
 **Output** Map every schema verb, payload, response and event variant to a state transition and terminal obligation. Record the boundary, changes, explicit exclusions and case IDs in `spec/protocol/rpc-commands.md`. Keep restricted evidence outside the repository.
 
@@ -204,7 +204,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-056](../../docs/backlog/r1-interfaces.md#br-056), [BR-029](../../docs/backlog/r1-core.md#br-029), [BR-030](../../docs/backlog/r1-core.md#br-030). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/modes/rpc/wire/rpc-wire.schema.json) · A22 RPC · [docs/PARITY.md](../../docs/PARITY.md) · Local wire fixtures and pinned independent clients.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A22 RPC · [docs/PARITY.md](../../docs/PARITY.md) · Local wire fixtures and pinned independent clients.
 
 **Output** Pair UI requests, host tools, URI callbacks, permissions, live and dictation events with request IDs. Record the boundary, changes, explicit exclusions and case IDs in `spec/protocol/rpc-host.md`. Keep restricted evidence outside the repository.
 
@@ -235,7 +235,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-056](../../docs/backlog/r1-interfaces.md#br-056), [BR-057](../../docs/backlog/r1-interfaces.md#br-057). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/modes/rpc/wire/rpc-wire.schema.json) · A22 RPC · [docs/PARITY.md](../../docs/PARITY.md) · Local wire fixtures and pinned independent clients.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A22 RPC · [docs/PARITY.md](../../docs/PARITY.md) · Local wire fixtures and pinned independent clients.
 
 **Output** Define pinned Rust, Python, Go and TypeScript consumer builds, event snapshots and compatibility adapters. Record the boundary, changes, explicit exclusions and case IDs in `spec/protocol/clients.md`. Keep restricted evidence outside the repository.
 
@@ -266,7 +266,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-055](../../docs/backlog/r1-interfaces.md#br-055), [BR-016](../../docs/backlog/r1-core.md#br-016), [BR-030](../../docs/backlog/r1-core.md#br-030). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/utils/src/acp/protocol.ts) · A23 Peer protocols · [docs/PARITY.md](../../docs/PARITY.md) · Two-sided ACP and MCP mocks, declared revisions.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A23 Peer protocols · [docs/PARITY.md](../../docs/PARITY.md) · Two-sided ACP and MCP mocks, declared revisions.
 
 **Output** Preserve protocol v1 initialization, advertised auth, session list, load, resume, fork, close, title and mode changes. Record the boundary, changes, explicit exclusions and case IDs in `spec/protocol/acp-sessions.md`. Keep restricted evidence outside the repository.
 
@@ -297,7 +297,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-059](../../docs/backlog/r1-interfaces.md#br-059), [BR-025](../../docs/backlog/r1-core.md#br-025), [BR-032](../../docs/backlog/r1-tools.md#br-032). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/utils/src/acp/protocol.ts) · A23 Peer protocols · [docs/PARITY.md](../../docs/PARITY.md) · Two-sided ACP and MCP mocks, declared revisions.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A23 Peer protocols · [docs/PARITY.md](../../docs/PARITY.md) · Two-sided ACP and MCP mocks, declared revisions.
 
 **Output** Map both directions, embedded content, steering, permission, terminal and file callbacks and streamed updates. Record the boundary, changes, explicit exclusions and case IDs in `spec/protocol/acp-updates.md`. Keep restricted evidence outside the repository.
 
@@ -328,7 +328,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-013](../../docs/backlog/r1-baseline.md#br-013), [BR-019](../../docs/backlog/r1-core.md#br-019), [BR-038](../../docs/backlog/r1-tools.md#br-038). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/utils/src/acp/protocol.ts) · A23 Peer protocols · [docs/PARITY.md](../../docs/PARITY.md) · Two-sided ACP and MCP mocks, declared revisions.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A23 Peer protocols · [docs/PARITY.md](../../docs/PARITY.md) · Two-sided ACP and MCP mocks, declared revisions.
 
 **Output** Cover stdio and supported remote transports, legacy negotiation, lifecycle, auth expiry and pool teardown. Record the boundary, changes, explicit exclusions and case IDs in `spec/protocol/mcp-host.md`. Keep restricted evidence outside the repository.
 
@@ -359,7 +359,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-061](../../docs/backlog/r1-interfaces.md#br-061), [BR-029](../../docs/backlog/r1-core.md#br-029), [BR-030](../../docs/backlog/r1-core.md#br-030). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/utils/src/acp/protocol.ts) · A23 Peer protocols · [docs/PARITY.md](../../docs/PARITY.md) · Two-sided ACP and MCP mocks, declared revisions.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A23 Peer protocols · [docs/PARITY.md](../../docs/PARITY.md) · Two-sided ACP and MCP mocks, declared revisions.
 
 **Output** Bind discovery, subscriptions, progress, input-required, resource reads and prompt arguments to typed effects. Record the boundary, changes, explicit exclusions and case IDs in `spec/protocol/mcp-surfaces.md`. Keep restricted evidence outside the repository.
 
@@ -390,7 +390,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-021](../../docs/backlog/r1-core.md#br-021), [BR-029](../../docs/backlog/r1-core.md#br-029), [BR-030](../../docs/backlog/r1-core.md#br-030). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/tools/registry.ts) · A16 Policy · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Explicit capability and revocation fixtures.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A16 Policy · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Explicit capability and revocation fixtures.
 
 **Output** Load ordered event handlers, custom commands, tools, renderers and scoped settings under a typed host ABI. Record the boundary, changes, explicit exclusions and case IDs in `spec/extensions/registry.md`. Keep restricted evidence outside the repository.
 
@@ -421,7 +421,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-063](../../docs/backlog/r1-interfaces.md#br-063), [BR-040](../../docs/backlog/r1-tools.md#br-040), [BR-057](../../docs/backlog/r1-interfaces.md#br-057). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/tools/registry.ts) · A16 Policy · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Explicit capability and revocation fixtures.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A16 Policy · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Explicit capability and revocation fixtures.
 
 **Output** Provide a versioned out-of-process JS or TS guest adapter and explicit unsupported API list. Keep control in Rust. Record the boundary, changes, explicit exclusions and case IDs in `spec/extensions/guest.md`. Keep restricted evidence outside the repository.
 
@@ -452,7 +452,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-063](../../docs/backlog/r1-interfaces.md#br-063), [BR-002](../../docs/backlog/r1-baseline.md#br-002), [BR-021](../../docs/backlog/r1-core.md#br-021). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/tools/registry.ts) · A16 Policy · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Explicit capability and revocation fixtures.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A16 Policy · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Explicit capability and revocation fixtures.
 
 **Output** Cover discovery precedence, selectors, install, inspect, update, disable, remove and marketplace metadata in a fixture registry. Record the boundary, changes, explicit exclusions and case IDs in `spec/extensions/packages.md`. Keep restricted evidence outside the repository.
 

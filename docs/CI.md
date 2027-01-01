@@ -1,6 +1,29 @@
-# Inactive GitHub Actions preparation
+# Planning validation and future CI
 
-All six YAML files reside in [.github/workflow-templates](../.github/workflow-templates/). No active workflow file is supplied. They describe future jobs and **cannot pass on a planning-only tree**. Core prerequisites include a reviewed Cargo workspace, lockfiles, audited tools, compatible runner images, configured approvals and available no-additional-cost capacity. Keep disabled until a separate activation decision. Missing prerequisites are BLOCKED.
+## Current planning check
+
+[Planning validation](../.github/workflows/planning.yml) is a manual, public-repository-only check for the main branch. It has no push, pull-request or scheduled trigger. It cannot schedule its job while the repository is private. Dispatch only after checking the public branch, reviewed commit and included standard runner availability. A skipped or canceled job provides no evidence. Do not register a manual-only workflow as a required PR check.
+
+Run `python3 -I -B ci/check_planning.py` from the root for the same offline verdict with Python 3.10 or later. The [checker](../ci/check_planning.py) verifies the license digest, local links, reviewed workflow bytes, issue bindings, graph, scope and evidence markers. It does not query GitHub or validate a product. Reconcile changed issue bindings against live GitHub records before accepting a new snapshot.
+
+The workflow has one bounded job. It fetches the exact public revision anonymously with read-only Git operations and checks the complete planning snapshot. No marketplace action, stored credential, package installation, cache, external service or artifact upload is required. A nonzero check fails the single verdict. Compare the workflow run's SHA and conclusion with the approved revision before citing it.
+
+## Activation matrix
+
+The following six files remain inactive. Each needs a separate reviewed change, runner and cost check, and independent approval. During activation reconcile this inventory and its digest pins with the new workflow locations. Verify syntax and job selection on reviewed synthetic inputs. Preserve an explicit verdict on every applicable event before enabling any required check.
+
+| Template | First activation evidence |
+| --- | --- |
+| rust-pr | A locked Rust workspace and test inventory, a trusted runner toolchain, passing positive and intentionally failing fixtures. Confirm prose-only N/A, unknown-base full validation, merge queue handling and a failing aggregate on missing results |
+| cache-prime | Reviewed offline archive sources, exact lock and target keys, protected default branch, no PR writes and a negative restoration test |
+| sonar | Approved server, project, exact-SHA Rust Clippy and LCOV import, independent gate and authorized data transfer. Keep the token restricted to the protected scanner step |
+| native | Eight eligible native hosts, approved signatures, source and notice manifests, clean-install and rollback proof, then separate provenance approval |
+| companions | Approved SDK and device decisions, platform-specific source and rights review, simulated store receipts and immutable web rollback |
+| signed-rehearsal | Approved signed inputs for the exact SHA, verified offline host, failed-mismatch control, restoration proof and zero uploads |
+
+## Staged templates
+
+All six YAML files reside in [.github/workflow-templates](../.github/workflow-templates/). They describe future jobs and **cannot pass on a planning-only tree**. Core prerequisites include a reviewed Cargo workspace, lockfiles, audited tools, compatible runner images, configured approvals and available no-additional-cost capacity. Keep disabled until a separate activation decision. Missing prerequisites are BLOCKED.
 
 | Template | Intended behavior once activated |
 | --- | --- |
@@ -45,7 +68,7 @@ Cache dependency archives only. Exact keys include OS, architecture, Rust target
 
 The Sonar environment must require a separate reviewer, a trusted default branch, an approved server and a configured project. Use the SONAR_TOKEN secret only in the scanner step. Review external data transfer, network restrictions, scanner signature verification, required GPG support and an approved coverage mapping. Verify the exact Rust edition, coverage and quality gate on the same SHA. Do not send source by default. Separate provenance authorization requires eligible [GitHub attestations](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations). Grant OIDC and attestation write only in the isolated job. No registry push or store deployment.
 
-Benchmark before setting speed budgets. Split queue, setup, compile, fixture, test and artifact spans by cache state and target. Compare like-for-like completion and failures under [QA](QA.md). Reuse the [public lessons](PIPELINE-EVIDENCE.md).
+Benchmark before setting speed budgets. Split queue, setup, compile, fixture, test and artifact spans by cache state and target. Compare like-for-like completion and failures under [QA](QA.md). Review the [CI case records](PIPELINE-EVIDENCE.md).
 
 ## Source pins
 

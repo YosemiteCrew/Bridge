@@ -37,7 +37,7 @@
       "write_scope": [],
       "concurrency_group": null,
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/1",
       "acceptance": {
         "cases": [],
         "receipt": null,
@@ -72,7 +72,7 @@
       ],
       "concurrency_group": "scope/baseline",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/2",
       "acceptance": {
         "cases": [
           "BR-001-P",
@@ -118,7 +118,7 @@
       ],
       "concurrency_group": "scope/baseline",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/3",
       "acceptance": {
         "cases": [
           "BR-002-P",
@@ -159,7 +159,7 @@
       ],
       "concurrency_group": "scope/baseline",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/4",
       "acceptance": {
         "cases": [
           "BR-003-P",
@@ -199,7 +199,7 @@
       ],
       "concurrency_group": "scope/baseline",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/5",
       "acceptance": {
         "cases": [
           "BR-004-P",
@@ -242,7 +242,7 @@
       ],
       "concurrency_group": "scope/baseline",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/6",
       "acceptance": {
         "cases": [
           "BR-005-P",
@@ -285,7 +285,7 @@
       ],
       "concurrency_group": "scope/qa",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/7",
       "acceptance": {
         "cases": [
           "BR-006-P",
@@ -330,7 +330,7 @@
       ],
       "concurrency_group": "scope/qa",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/8",
       "acceptance": {
         "cases": [
           "BR-007-P",
@@ -377,7 +377,7 @@
       ],
       "concurrency_group": "scope/qa",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/9",
       "acceptance": {
         "cases": [
           "BR-008-P",
@@ -426,7 +426,7 @@
       ],
       "concurrency_group": "scope/runtime",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/10",
       "acceptance": {
         "cases": [
           "BR-009-P",
@@ -469,7 +469,7 @@
       ],
       "concurrency_group": "scope/core",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/11",
       "acceptance": {
         "cases": [
           "BR-010-P",
@@ -513,7 +513,7 @@
       ],
       "concurrency_group": "scope/core",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/12",
       "acceptance": {
         "cases": [
           "BR-011-P",
@@ -561,7 +561,7 @@
       ],
       "concurrency_group": "scope/core",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/13",
       "acceptance": {
         "cases": [
           "BR-012-P",
@@ -607,7 +607,7 @@
       ],
       "concurrency_group": "scope/core",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/14",
       "acceptance": {
         "cases": [
           "BR-013-P",
@@ -657,7 +657,7 @@
       ],
       "concurrency_group": "scope/session",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/15",
       "acceptance": {
         "cases": [
           "BR-014-P",
@@ -698,7 +698,7 @@
       ],
       "concurrency_group": "scope/session",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/16",
       "acceptance": {
         "cases": [
           "BR-015-P",
@@ -741,7 +741,7 @@
       ],
       "concurrency_group": "scope/session",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/17",
       "acceptance": {
         "cases": [
           "BR-016-P",
@@ -787,7 +787,7 @@
       ],
       "concurrency_group": "scope/session",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/18",
       "acceptance": {
         "cases": [
           "BR-017-P",
@@ -831,7 +831,7 @@
       ],
       "concurrency_group": "scope/session",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/19",
       "acceptance": {
         "cases": [
           "BR-018-P",
@@ -883,7 +883,7 @@
       ],
       "concurrency_group": "scope/config",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/20",
       "acceptance": {
         "cases": [
           "BR-019-P",
@@ -923,7 +923,7 @@
       ],
       "concurrency_group": "scope/config",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/21",
       "acceptance": {
         "cases": [
           "BR-020-P",
@@ -969,7 +969,7 @@
       ],
       "concurrency_group": "scope/config",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/22",
       "acceptance": {
         "cases": [
           "BR-021-P",
@@ -1017,7 +1017,7 @@
       ],
       "concurrency_group": "scope/cli",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/23",
       "acceptance": {
         "cases": [
           "BR-022-P",
@@ -1061,7 +1061,7 @@
       ],
       "concurrency_group": "scope/cli",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/24",
       "acceptance": {
         "cases": [
           "BR-023-P",
@@ -1110,7 +1110,7 @@
       ],
       "concurrency_group": "scope/runtime",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/25",
       "acceptance": {
         "cases": [
           "BR-024-P",
@@ -1156,7 +1156,7 @@
       ],
       "concurrency_group": "scope/runtime",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/26",
       "acceptance": {
         "cases": [
           "BR-025-P",
@@ -1202,7 +1202,7 @@
       ],
       "concurrency_group": "scope/runtime",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/27",
       "acceptance": {
         "cases": [
           "BR-026-P",
@@ -1247,7 +1247,7 @@
       ],
       "concurrency_group": "scope/runtime",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/28",
       "acceptance": {
         "cases": [
           "BR-027-P",
@@ -1293,7 +1293,7 @@
       ],
       "concurrency_group": "scope/runtime",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/29",
       "acceptance": {
         "cases": [
           "BR-028-P",
@@ -1351,7 +1351,7 @@
       ],
       "concurrency_group": "scope/runtime",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/30",
       "acceptance": {
         "cases": [
           "BR-029-P",
@@ -1408,7 +1408,7 @@
       ],
       "concurrency_group": "scope/runtime",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/31",
       "acceptance": {
         "cases": [
           "BR-030-P",
@@ -1454,7 +1454,7 @@
       ],
       "concurrency_group": "scope/native",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/32",
       "acceptance": {
         "cases": [
           "BR-031-P",
@@ -1499,7 +1499,7 @@
       ],
       "concurrency_group": "scope/tools",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/33",
       "acceptance": {
         "cases": [
           "BR-032-P",
@@ -1541,7 +1541,7 @@
       ],
       "concurrency_group": "scope/tools",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/34",
       "acceptance": {
         "cases": [
           "BR-033-P",
@@ -1583,7 +1583,7 @@
       ],
       "concurrency_group": "scope/native",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/35",
       "acceptance": {
         "cases": [
           "BR-034-P",
@@ -1625,7 +1625,7 @@
       ],
       "concurrency_group": "scope/native",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/36",
       "acceptance": {
         "cases": [
           "BR-035-P",
@@ -1671,7 +1671,7 @@
       ],
       "concurrency_group": "scope/tools",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/37",
       "acceptance": {
         "cases": [
           "BR-036-P",
@@ -1715,7 +1715,7 @@
       ],
       "concurrency_group": "scope/native",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/38",
       "acceptance": {
         "cases": [
           "BR-037-P",
@@ -1762,7 +1762,7 @@
       ],
       "concurrency_group": "scope/runtime",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/39",
       "acceptance": {
         "cases": [
           "BR-038-P",
@@ -1804,7 +1804,7 @@
       ],
       "concurrency_group": "scope/guests",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/40",
       "acceptance": {
         "cases": [
           "BR-039-P",
@@ -1847,7 +1847,7 @@
       ],
       "concurrency_group": "scope/guests",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/41",
       "acceptance": {
         "cases": [
           "BR-040-P",
@@ -1891,7 +1891,7 @@
       ],
       "concurrency_group": "scope/guests",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/42",
       "acceptance": {
         "cases": [
           "BR-041-P",
@@ -1933,7 +1933,7 @@
       ],
       "concurrency_group": "scope/editor",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/43",
       "acceptance": {
         "cases": [
           "BR-042-P",
@@ -1975,7 +1975,7 @@
       ],
       "concurrency_group": "scope/editor",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/44",
       "acceptance": {
         "cases": [
           "BR-043-P",
@@ -2017,7 +2017,7 @@
       ],
       "concurrency_group": "scope/editor",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/45",
       "acceptance": {
         "cases": [
           "BR-044-P",
@@ -2060,7 +2060,7 @@
       ],
       "concurrency_group": "scope/workspace",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/46",
       "acceptance": {
         "cases": [
           "BR-045-P",
@@ -2105,7 +2105,7 @@
       ],
       "concurrency_group": "scope/workspace",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/47",
       "acceptance": {
         "cases": [
           "BR-046-P",
@@ -2147,7 +2147,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/48",
       "acceptance": {
         "cases": [
           "BR-047-P",
@@ -2189,7 +2189,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/49",
       "acceptance": {
         "cases": [
           "BR-048-P",
@@ -2233,7 +2233,7 @@
       ],
       "concurrency_group": "scope/review",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/50",
       "acceptance": {
         "cases": [
           "BR-049-P",
@@ -2278,7 +2278,7 @@
       ],
       "concurrency_group": "scope/validation",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/51",
       "acceptance": {
         "cases": [
           "BR-050-P",
@@ -2322,7 +2322,7 @@
       ],
       "concurrency_group": "scope/providers",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/52",
       "acceptance": {
         "cases": [
           "BR-051-P",
@@ -2368,7 +2368,7 @@
       ],
       "concurrency_group": "scope/providers",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/53",
       "acceptance": {
         "cases": [
           "BR-052-P",
@@ -2410,7 +2410,7 @@
       ],
       "concurrency_group": "scope/providers",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/54",
       "acceptance": {
         "cases": [
           "BR-053-P",
@@ -2456,7 +2456,7 @@
       ],
       "concurrency_group": "scope/providers",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/55",
       "acceptance": {
         "cases": [
           "BR-054-P",
@@ -2501,7 +2501,7 @@
       ],
       "concurrency_group": "scope/protocol",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/56",
       "acceptance": {
         "cases": [
           "BR-055-P",
@@ -2546,7 +2546,7 @@
       ],
       "concurrency_group": "scope/protocol",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/57",
       "acceptance": {
         "cases": [
           "BR-056-P",
@@ -2593,7 +2593,7 @@
       ],
       "concurrency_group": "scope/protocol",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/58",
       "acceptance": {
         "cases": [
           "BR-057-P",
@@ -2641,7 +2641,7 @@
       ],
       "concurrency_group": "scope/protocol",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/59",
       "acceptance": {
         "cases": [
           "BR-058-P",
@@ -2685,7 +2685,7 @@
       ],
       "concurrency_group": "scope/protocol",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/60",
       "acceptance": {
         "cases": [
           "BR-059-P",
@@ -2729,7 +2729,7 @@
       ],
       "concurrency_group": "scope/protocol",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/61",
       "acceptance": {
         "cases": [
           "BR-060-P",
@@ -2773,7 +2773,7 @@
       ],
       "concurrency_group": "scope/protocol",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/62",
       "acceptance": {
         "cases": [
           "BR-061-P",
@@ -2817,7 +2817,7 @@
       ],
       "concurrency_group": "scope/protocol",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/63",
       "acceptance": {
         "cases": [
           "BR-062-P",
@@ -2862,7 +2862,7 @@
       ],
       "concurrency_group": "scope/extensions",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/64",
       "acceptance": {
         "cases": [
           "BR-063-P",
@@ -2906,7 +2906,7 @@
       ],
       "concurrency_group": "scope/extensions",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/65",
       "acceptance": {
         "cases": [
           "BR-064-P",
@@ -2951,7 +2951,7 @@
       ],
       "concurrency_group": "scope/extensions",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/66",
       "acceptance": {
         "cases": [
           "BR-065-P",
@@ -2996,7 +2996,7 @@
       ],
       "concurrency_group": "scope/coordination",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/67",
       "acceptance": {
         "cases": [
           "BR-066-P",
@@ -3040,7 +3040,7 @@
       ],
       "concurrency_group": "scope/coordination",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/68",
       "acceptance": {
         "cases": [
           "BR-067-P",
@@ -3086,7 +3086,7 @@
       ],
       "concurrency_group": "scope/delegation",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/69",
       "acceptance": {
         "cases": [
           "BR-068-P",
@@ -3132,7 +3132,7 @@
       ],
       "concurrency_group": "scope/delegation",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/70",
       "acceptance": {
         "cases": [
           "BR-069-P",
@@ -3176,7 +3176,7 @@
       ],
       "concurrency_group": "scope/delegation",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/71",
       "acceptance": {
         "cases": [
           "BR-070-P",
@@ -3220,7 +3220,7 @@
       ],
       "concurrency_group": "scope/coordination",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/72",
       "acceptance": {
         "cases": [
           "BR-071-P",
@@ -3264,7 +3264,7 @@
       ],
       "concurrency_group": "scope/retrieval",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/73",
       "acceptance": {
         "cases": [
           "BR-072-P",
@@ -3308,7 +3308,7 @@
       ],
       "concurrency_group": "scope/retrieval",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/74",
       "acceptance": {
         "cases": [
           "BR-073-P",
@@ -3352,7 +3352,7 @@
       ],
       "concurrency_group": "scope/interaction",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/75",
       "acceptance": {
         "cases": [
           "BR-074-P",
@@ -3396,7 +3396,7 @@
       ],
       "concurrency_group": "scope/interaction",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/76",
       "acceptance": {
         "cases": [
           "BR-075-P",
@@ -3440,7 +3440,7 @@
       ],
       "concurrency_group": "scope/media",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/77",
       "acceptance": {
         "cases": [
           "BR-076-P",
@@ -3484,7 +3484,7 @@
       ],
       "concurrency_group": "scope/media",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/78",
       "acceptance": {
         "cases": [
           "BR-077-P",
@@ -3528,7 +3528,7 @@
       ],
       "concurrency_group": "scope/memory",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/79",
       "acceptance": {
         "cases": [
           "BR-078-P",
@@ -3572,7 +3572,7 @@
       ],
       "concurrency_group": "scope/memory",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/80",
       "acceptance": {
         "cases": [
           "BR-079-P",
@@ -3617,7 +3617,7 @@
       ],
       "concurrency_group": "scope/terminal",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/81",
       "acceptance": {
         "cases": [
           "BR-080-P",
@@ -3663,7 +3663,7 @@
       ],
       "concurrency_group": "scope/terminal",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/82",
       "acceptance": {
         "cases": [
           "BR-081-P",
@@ -3712,7 +3712,7 @@
       ],
       "concurrency_group": "scope/terminal",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/83",
       "acceptance": {
         "cases": [
           "BR-082-P",
@@ -3756,7 +3756,7 @@
       ],
       "concurrency_group": "scope/collaboration",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/84",
       "acceptance": {
         "cases": [
           "BR-083-P",
@@ -3800,7 +3800,7 @@
       ],
       "concurrency_group": "scope/collaboration",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/85",
       "acceptance": {
         "cases": [
           "BR-084-P",
@@ -3844,7 +3844,7 @@
       ],
       "concurrency_group": "scope/operations",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/86",
       "acceptance": {
         "cases": [
           "BR-085-P",
@@ -3890,7 +3890,7 @@
       ],
       "concurrency_group": "scope/operations",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/87",
       "acceptance": {
         "cases": [
           "BR-086-P",
@@ -3933,7 +3933,7 @@
       ],
       "concurrency_group": "scope/policy",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/88",
       "acceptance": {
         "cases": [
           "BR-087-P",
@@ -3979,7 +3979,7 @@
       ],
       "concurrency_group": "scope/distribution",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/89",
       "acceptance": {
         "cases": [
           "BR-088-P",
@@ -4034,7 +4034,7 @@
       ],
       "concurrency_group": "scope/cli",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/90",
       "acceptance": {
         "cases": [
           "BR-089-P",
@@ -4077,7 +4077,7 @@
       ],
       "concurrency_group": "scope/validation",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/91",
       "acceptance": {
         "cases": [
           "BR-090-P",
@@ -4123,7 +4123,7 @@
       ],
       "concurrency_group": "scope/ci",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/92",
       "acceptance": {
         "cases": [
           "BR-091-P",
@@ -4167,7 +4167,7 @@
       ],
       "concurrency_group": "scope/ci",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/93",
       "acceptance": {
         "cases": [
           "BR-092-P",
@@ -4212,7 +4212,7 @@
       ],
       "concurrency_group": "scope/ci",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/94",
       "acceptance": {
         "cases": [
           "BR-093-P",
@@ -4255,7 +4255,7 @@
       ],
       "concurrency_group": "scope/ci",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/95",
       "acceptance": {
         "cases": [
           "BR-094-P",
@@ -4298,7 +4298,7 @@
       ],
       "concurrency_group": "scope/ci",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/96",
       "acceptance": {
         "cases": [
           "BR-095-P",
@@ -4343,7 +4343,7 @@
       ],
       "concurrency_group": "scope/ci",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/97",
       "acceptance": {
         "cases": [
           "BR-096-P",
@@ -4393,7 +4393,7 @@
       ],
       "concurrency_group": "scope/ci",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/98",
       "acceptance": {
         "cases": [
           "BR-097-P",
@@ -4438,7 +4438,7 @@
       ],
       "concurrency_group": "scope/targets",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/99",
       "acceptance": {
         "cases": [
           "BR-098-P",
@@ -4483,7 +4483,7 @@
       ],
       "concurrency_group": "scope/targets",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/100",
       "acceptance": {
         "cases": [
           "BR-099-P",
@@ -4528,7 +4528,7 @@
       ],
       "concurrency_group": "scope/targets",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/101",
       "acceptance": {
         "cases": [
           "BR-100-P",
@@ -4573,7 +4573,7 @@
       ],
       "concurrency_group": "scope/targets",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/102",
       "acceptance": {
         "cases": [
           "BR-101-P",
@@ -4618,7 +4618,7 @@
       ],
       "concurrency_group": "scope/targets",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/103",
       "acceptance": {
         "cases": [
           "BR-102-P",
@@ -4663,7 +4663,7 @@
       ],
       "concurrency_group": "scope/targets",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/104",
       "acceptance": {
         "cases": [
           "BR-103-P",
@@ -4709,7 +4709,7 @@
       ],
       "concurrency_group": "scope/targets",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/105",
       "acceptance": {
         "cases": [
           "BR-104-P",
@@ -4755,7 +4755,7 @@
       ],
       "concurrency_group": "scope/targets",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/106",
       "acceptance": {
         "cases": [
           "BR-105-P",
@@ -4848,7 +4848,7 @@
       ],
       "concurrency_group": "scope/validation",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/107",
       "acceptance": {
         "cases": [
           "BR-106-P",
@@ -4890,7 +4890,7 @@
       ],
       "concurrency_group": "scope/validation",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/108",
       "acceptance": {
         "cases": [
           "BR-107-P",
@@ -4931,7 +4931,7 @@
       ],
       "concurrency_group": "scope/factory",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/109",
       "acceptance": {
         "cases": [
           "BR-108-P",
@@ -4972,7 +4972,7 @@
       ],
       "concurrency_group": "scope/factory",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/110",
       "acceptance": {
         "cases": [
           "BR-109-P",
@@ -5013,7 +5013,7 @@
       ],
       "concurrency_group": "scope/experience",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/111",
       "acceptance": {
         "cases": [
           "BR-110-P",
@@ -5055,7 +5055,7 @@
       ],
       "concurrency_group": "scope/factory",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/112",
       "acceptance": {
         "cases": [
           "BR-111-P",
@@ -5108,7 +5108,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/113",
       "acceptance": {
         "cases": [
           "BR-112-P",
@@ -5164,7 +5164,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/114",
       "acceptance": {
         "cases": [
           "BR-113-P",
@@ -5204,7 +5204,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/115",
       "acceptance": {
         "cases": [
           "BR-114-P",
@@ -5244,7 +5244,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/116",
       "acceptance": {
         "cases": [
           "BR-115-P",
@@ -5284,7 +5284,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/117",
       "acceptance": {
         "cases": [
           "BR-116-P",
@@ -5326,7 +5326,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/118",
       "acceptance": {
         "cases": [
           "BR-117-P",
@@ -5368,7 +5368,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/119",
       "acceptance": {
         "cases": [
           "BR-118-P",
@@ -5408,7 +5408,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/120",
       "acceptance": {
         "cases": [
           "BR-119-P",
@@ -5448,7 +5448,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/121",
       "acceptance": {
         "cases": [
           "BR-120-P",
@@ -5488,7 +5488,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/122",
       "acceptance": {
         "cases": [
           "BR-121-P",
@@ -5528,7 +5528,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/123",
       "acceptance": {
         "cases": [
           "BR-122-P",
@@ -5568,7 +5568,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/124",
       "acceptance": {
         "cases": [
           "BR-123-P",
@@ -5608,7 +5608,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/125",
       "acceptance": {
         "cases": [
           "BR-124-P",
@@ -5648,7 +5648,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/126",
       "acceptance": {
         "cases": [
           "BR-125-P",
@@ -5688,7 +5688,7 @@
       ],
       "concurrency_group": "scope/connectors",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/127",
       "acceptance": {
         "cases": [
           "BR-126-P",
@@ -5732,7 +5732,7 @@
       ],
       "concurrency_group": "scope/artifacts",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/128",
       "acceptance": {
         "cases": [
           "BR-127-P",
@@ -5772,7 +5772,7 @@
       ],
       "concurrency_group": "scope/artifacts",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/129",
       "acceptance": {
         "cases": [
           "BR-128-P",
@@ -5812,7 +5812,7 @@
       ],
       "concurrency_group": "scope/artifacts",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/130",
       "acceptance": {
         "cases": [
           "BR-129-P",
@@ -5852,7 +5852,7 @@
       ],
       "concurrency_group": "scope/artifacts",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/131",
       "acceptance": {
         "cases": [
           "BR-130-P",
@@ -5892,7 +5892,7 @@
       ],
       "concurrency_group": "scope/artifacts",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/132",
       "acceptance": {
         "cases": [
           "BR-131-P",
@@ -5932,7 +5932,7 @@
       ],
       "concurrency_group": "scope/artifacts",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/133",
       "acceptance": {
         "cases": [
           "BR-132-P",
@@ -5972,7 +5972,7 @@
       ],
       "concurrency_group": "scope/artifacts",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/134",
       "acceptance": {
         "cases": [
           "BR-133-P",
@@ -6020,7 +6020,7 @@
       ],
       "concurrency_group": "scope/artifacts",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/135",
       "acceptance": {
         "cases": [
           "BR-134-P",
@@ -6065,7 +6065,7 @@
       ],
       "concurrency_group": "scope/clients",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/136",
       "acceptance": {
         "cases": [
           "BR-135-P",
@@ -6106,7 +6106,7 @@
       ],
       "concurrency_group": "scope/companion-workflow",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/137",
       "acceptance": {
         "cases": [
           "BR-136-P",
@@ -6147,7 +6147,7 @@
       ],
       "concurrency_group": "scope/companion-workflow",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/138",
       "acceptance": {
         "cases": [
           "BR-137-P",
@@ -6188,7 +6188,7 @@
       ],
       "concurrency_group": "scope/companion-workflow",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/139",
       "acceptance": {
         "cases": [
           "BR-138-P",
@@ -6229,7 +6229,7 @@
       ],
       "concurrency_group": "scope/companion-workflow",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/140",
       "acceptance": {
         "cases": [
           "BR-139-P",
@@ -6271,7 +6271,7 @@
       ],
       "concurrency_group": "scope/companion-workflow",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/141",
       "acceptance": {
         "cases": [
           "BR-140-P",
@@ -6312,7 +6312,7 @@
       ],
       "concurrency_group": "scope/companion-workflow",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/142",
       "acceptance": {
         "cases": [
           "BR-141-P",
@@ -6357,7 +6357,7 @@
       ],
       "concurrency_group": "scope/companion-workflow",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/143",
       "acceptance": {
         "cases": [
           "BR-142-P",
@@ -6400,7 +6400,7 @@
       ],
       "concurrency_group": "scope/companion-workflow",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/144",
       "acceptance": {
         "cases": [
           "BR-143-P",
@@ -6445,7 +6445,7 @@
       ],
       "concurrency_group": "scope/companion-workflow",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/145",
       "acceptance": {
         "cases": [
           "BR-144-P",
@@ -6488,7 +6488,7 @@
       ],
       "concurrency_group": "scope/enterprise",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/146",
       "acceptance": {
         "cases": [
           "BR-145-P",
@@ -6532,7 +6532,7 @@
       ],
       "concurrency_group": "scope/enterprise",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/147",
       "acceptance": {
         "cases": [
           "BR-146-P",
@@ -6571,7 +6571,7 @@
       ],
       "concurrency_group": "scope/enterprise",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/148",
       "acceptance": {
         "cases": [
           "BR-147-P",
@@ -6612,7 +6612,7 @@
       ],
       "concurrency_group": "scope/quality",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/149",
       "acceptance": {
         "cases": [
           "BR-148-P",
@@ -6651,7 +6651,7 @@
       ],
       "concurrency_group": "scope/quality",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/150",
       "acceptance": {
         "cases": [
           "BR-149-P",
@@ -6688,7 +6688,7 @@
       ],
       "concurrency_group": "scope/quality",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/151",
       "acceptance": {
         "cases": [
           "BR-150-P",
@@ -6721,7 +6721,7 @@
       ],
       "concurrency_group": "scope/publication",
       "claim": null,
-      "issue_url": null,
+      "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/152",
       "acceptance": {
         "cases": [
           "BR-151-P",

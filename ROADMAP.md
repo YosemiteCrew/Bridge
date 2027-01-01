@@ -1,11 +1,13 @@
 # Delivery map
 
-**Planning only.** 150 engineering and quality slices, one independent publication review and one tracking issue. All implementation and activation work is on hold. IDs are stable across migrations. Issue numbers are assigned only on publication.
+[Live tracker](https://github.com/YosemiteCrew/Bridge/issues/1) · [152 linked issues](docs/BACKLOG.json) · [Dependency order](docs/EXECUTION.md)
+
+**Planning only.** 150 engineering and quality slices, one independent publication review and one tracking issue. All implementation and activation work is on hold. IDs are stable across migrations. Use each verified issue URL in the backlog. Recheck its marker before editing.
 
 ## Sequence
 
 1. Freeze the reference, rights, target matrix and expected behavior. Build independent fixtures and lock the dependency graph.
-2. Prove the first offline journey in [BR-050](docs/backlog/r1-tools.md#br-050). Work on the remaining approved OMP families against the same contracts. Include CI assurance and native packaging from the first build.
+2. Prove the first offline journey in [BR-050](docs/backlog/r1-tools.md#br-050). Work on the remaining approved capability families against the same contracts. Include CI assurance and native packaging from the first build.
 3. Reconcile the complete dependency closure in [BR-106](docs/backlog/r1-release.md#br-106) and record the separate release decision in [BR-107](docs/backlog/r1-release.md#br-107). A missing required row is a hold.
 4. After R1, progress the mission, integration, artifact, companion and governance tracks when their dependencies permit. R-numbers express release priority. They are not dates.
 5. [BR-151](docs/backlog/publication.md#br-151) reviews publication after sanitized planning and inert CI setup. It is independent of shipping software. It never authorizes a visibility change by itself.

@@ -25,3 +25,7 @@ Runner labels are provisional. Confirm real OS, CPU, architecture and available 
 | Web | Immutable compressed assets with digest index, source revision, accessibility, cache controls and browser checks | Local staging validates headers, previous and new manifests, offline state, smoke, rollback, service-worker invalidation and serving digest. Deployments require separate approval |
 
 [Microsoft ended Windows 10 Mobile support](https://learn.microsoft.com/en-us/lifecycle/announcements/windows-10-mobile-end-of-support) in 2019. Do not assume a legacy SDK or store. The supported form factor remains an explicit owner decision. No channel is currently qualified.
+
+## Per-channel rights
+
+Apply [license acceptance](LICENSING.md) independently to the actual distributed package, signing format, installation requirements and channel terms. Check each IPA, AAB and resulting APK split, desktop bundle, MSIX and web build. Apple permits [custom license agreements](https://developer.apple.com/help/app-store-connect/manage-app-information/provide-a-custom-license-agreement). That setting alone cannot resolve compatibility. Test the source and notice links for both promotion and rollback. A passing planning check does not qualify any store.

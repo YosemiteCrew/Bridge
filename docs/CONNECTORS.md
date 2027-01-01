@@ -1,6 +1,6 @@
 # Connector delivery
 
-R1 implements the minimum versioned [mission and effect contract](ARCHITECTURE.md) and pinned OMP forge behavior. Use loopback fixtures only. Enterprise connectors first provide read-only, source-linked results. Keep writes as reviewable proposals until the permission, version, acknowledgment and audit tests pass.
+R1 implements the minimum versioned [mission and effect contract](ARCHITECTURE.md) and the approved GitHub and GitLab operations. Use loopback fixtures only. Enterprise connectors first provide read-only, source-linked results. Keep writes as reviewable proposals until the permission, version, acknowledgment and audit tests pass.
 
 Each adapter declares provider API revision, objects, read and proposed-write scopes, tenant, identity, cursor lifetime, rate limits, deletion behavior, destination version and idempotency semantics. Verify incremental sync against a full reconciliation. Stop on revocation, ambiguous delivery or data classification conflict. Recheck access at render and commit. No cross-tenant index or implicit scope upgrade.
 

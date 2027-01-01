@@ -18,7 +18,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-029](../../docs/backlog/r1-core.md#br-029), [BR-009](../../docs/backlog/r1-baseline.md#br-009). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/crates/edit/src/lib.rs) · A07 Files · [docs/PARITY.md](../../docs/PARITY.md) · Synthetic trees, path and file semantics by OS.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A07 Files · [docs/PARITY.md](../../docs/PARITY.md) · Synthetic trees, path and file semantics by OS.
 
 **Output** Integrate the approved VFS and XFS libraries behind scoped paths, ignore handling and invalidation. Record the boundary, changes, explicit exclusions and case IDs in `spec/native/files.md`. Keep restricted evidence outside the repository.
 
@@ -49,7 +49,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-031](../../docs/backlog/r1-tools.md#br-031), [BR-017](../../docs/backlog/r1-core.md#br-017). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/crates/edit/src/lib.rs) · A07 Files · [docs/PARITY.md](../../docs/PARITY.md) · Synthetic trees, path and file semantics by OS.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A07 Files · [docs/PARITY.md](../../docs/PARITY.md) · Synthetic trees, path and file semantics by OS.
 
 **Output** Cover selectors, ranges, grouped reads, metadata, writes, permission preservation and externalized output. Record the boundary, changes, explicit exclusions and case IDs in `spec/tools/files.md`. Keep restricted evidence outside the repository.
 
@@ -80,7 +80,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-031](../../docs/backlog/r1-tools.md#br-031), [BR-012](../../docs/backlog/r1-baseline.md#br-012). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/crates/edit/src/lib.rs) · A07 Files · [docs/PARITY.md](../../docs/PARITY.md) · Synthetic trees, path and file semantics by OS.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A07 Files · [docs/PARITY.md](../../docs/PARITY.md) · Synthetic trees, path and file semantics by OS.
 
 **Output** Cover grep, glob, semantic find, ignores, context ranges and optional judge capability detection. Record the boundary, changes, explicit exclusions and case IDs in `spec/tools/search.md`. Keep restricted evidence outside the repository.
 
@@ -111,7 +111,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-031](../../docs/backlog/r1-tools.md#br-031), [BR-002](../../docs/backlog/r1-baseline.md#br-002). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/crates/edit/src/lib.rs) · A07 Files · [docs/PARITY.md](../../docs/PARITY.md) · Synthetic trees, path and file semantics by OS.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A07 Files · [docs/PARITY.md](../../docs/PARITY.md) · Synthetic trees, path and file semantics by OS.
 
 **Output** Bind AST libraries, linked parsers, optional grammar assets and structured replacements. Record the boundary, changes, explicit exclusions and case IDs in `spec/native/syntax.md`. Keep restricted evidence outside the repository.
 
@@ -142,7 +142,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-032](../../docs/backlog/r1-tools.md#br-032), [BR-029](../../docs/backlog/r1-core.md#br-029). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/crates/edit/src/lib.rs) · A07 Files · [docs/PARITY.md](../../docs/PARITY.md) · Synthetic trees, path and file semantics by OS.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A07 Files · [docs/PARITY.md](../../docs/PARITY.md) · Synthetic trees, path and file semantics by OS.
 
 **Output** Support replace, patch, apply_patch, hashline and sloppy with notebook edits and accurate target metadata. Record the boundary, changes, explicit exclusions and case IDs in `spec/native/edit.md`. Keep restricted evidence outside the repository.
 
@@ -173,7 +173,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-035](../../docs/backlog/r1-tools.md#br-035), [BR-030](../../docs/backlog/r1-core.md#br-030), [BR-012](../../docs/backlog/r1-baseline.md#br-012). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/crates/edit/src/lib.rs) · A07 Files · [docs/PARITY.md](../../docs/PARITY.md) · Synthetic trees, path and file semantics by OS.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A07 Files · [docs/PARITY.md](../../docs/PARITY.md) · Synthetic trees, path and file semantics by OS.
 
 **Output** Port magic and disabled modes, streaming diff, conflict handling, approve, resolve, reject and rollback limits. Record the boundary, changes, explicit exclusions and case IDs in `spec/tools/preview.md`. Keep restricted evidence outside the repository.
 
@@ -204,7 +204,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-029](../../docs/backlog/r1-core.md#br-029), [BR-030](../../docs/backlog/r1-core.md#br-030), [BR-031](../../docs/backlog/r1-tools.md#br-031). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/crates/shell/Cargo.toml) · A08 Execution · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Approved disposable runtime image and inert local programs.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A08 Execution · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Approved disposable runtime image and inert local programs.
 
 **Output** Wrap the approved shell and built-in libraries, native aliases, process fallback and feature-gated extras. Record the boundary, changes, explicit exclusions and case IDs in `spec/native/shell.md`. Keep restricted evidence outside the repository.
 
@@ -235,7 +235,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-037](../../docs/backlog/r1-tools.md#br-037), [BR-026](../../docs/backlog/r1-core.md#br-026). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/crates/shell/Cargo.toml) · A08 Execution · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Approved disposable runtime image and inert local programs.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A08 Execution · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Approved disposable runtime image and inert local programs.
 
 **Output** Cover direct execution, terminal streams, timeouts, spill, background, notifications and descendant ownership. Record the boundary, changes, explicit exclusions and case IDs in `spec/runtime/jobs.md`. Keep restricted evidence outside the repository.
 
@@ -266,7 +266,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-038](../../docs/backlog/r1-tools.md#br-038), [BR-029](../../docs/backlog/r1-core.md#br-029). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/crates/shell/Cargo.toml) · A08 Execution · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Approved disposable runtime image and inert local programs.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A08 Execution · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Approved disposable runtime image and inert local programs.
 
 **Output** Provide a retained optional Python kernel, scripts, callbacks, helper calls, reset and capability reporting. Record the boundary, changes, explicit exclusions and case IDs in `spec/guests/python.md`. Keep restricted evidence outside the repository.
 
@@ -297,7 +297,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-038](../../docs/backlog/r1-tools.md#br-038), [BR-029](../../docs/backlog/r1-core.md#br-029). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/crates/shell/Cargo.toml) · A08 Execution · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Approved disposable runtime image and inert local programs.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A08 Execution · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Approved disposable runtime image and inert local programs.
 
 **Output** Provide an explicit guest worker for retained JS evaluation, helpers and callbacks outside the Rust orchestration path. Record the boundary, changes, explicit exclusions and case IDs in `spec/guests/javascript.md`. Keep restricted evidence outside the repository.
 
@@ -328,7 +328,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-039](../../docs/backlog/r1-tools.md#br-039), [BR-040](../../docs/backlog/r1-tools.md#br-040), [BR-026](../../docs/backlog/r1-core.md#br-026). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/crates/shell/Cargo.toml) · A08 Execution · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Approved disposable runtime image and inert local programs.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A08 Execution · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Approved disposable runtime image and inert local programs.
 
 **Output** Cover shell calls, completion, judge, agent, wait, workpool, kernel-defined tools and cross-language result envelopes. Record the boundary, changes, explicit exclusions and case IDs in `spec/guests/helpers.md`. Keep restricted evidence outside the repository.
 
@@ -359,7 +359,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-032](../../docs/backlog/r1-tools.md#br-032), [BR-029](../../docs/backlog/r1-core.md#br-029). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/lsp/index.ts) · A09 Editor · [docs/PARITY.md](../../docs/PARITY.md) · Local LSP and DAP peers with negotiated features.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A09 Editor · [docs/PARITY.md](../../docs/PARITY.md) · Local LSP and DAP peers with negotiated features.
 
 **Output** Resolve profiles, roots, server startup, capability queries, references, definitions, hover, symbols and diagnostics. Record the boundary, changes, explicit exclusions and case IDs in `spec/editor/lsp-read.md`. Keep restricted evidence outside the repository.
 
@@ -390,7 +390,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-042](../../docs/backlog/r1-tools.md#br-042), [BR-036](../../docs/backlog/r1-tools.md#br-036). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/lsp/index.ts) · A09 Editor · [docs/PARITY.md](../../docs/PARITY.md) · Local LSP and DAP peers with negotiated features.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A09 Editor · [docs/PARITY.md](../../docs/PARITY.md) · Local LSP and DAP peers with negotiated features.
 
 **Output** Cover rename, file moves, formatting, code actions, post-write diagnostics, reload and request handling. Record the boundary, changes, explicit exclusions and case IDs in `spec/editor/lsp-write.md`. Keep restricted evidence outside the repository.
 
@@ -421,7 +421,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-029](../../docs/backlog/r1-core.md#br-029), [BR-038](../../docs/backlog/r1-tools.md#br-038). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/lsp/index.ts) · A09 Editor · [docs/PARITY.md](../../docs/PARITY.md) · Local LSP and DAP peers with negotiated features.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A09 Editor · [docs/PARITY.md](../../docs/PARITY.md) · Local LSP and DAP peers with negotiated features.
 
 **Output** Model 14 default profiles and 28 action selectors, capability negotiation, lifecycle and structured errors. Record the boundary, changes, explicit exclusions and case IDs in `spec/editor/dap.md`. Keep restricted evidence outside the repository.
 
@@ -452,7 +452,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-031](../../docs/backlog/r1-tools.md#br-031), [BR-030](../../docs/backlog/r1-core.md#br-030). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/task/agents.ts) · A10 Delegation · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Isolated trees and deterministic child agents.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A10 Delegation · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Isolated trees and deterministic child agents.
 
 **Output** Support snapshot and copy backends, worktree lifecycle, ownership, diffs and cleanup by target. Record the boundary, changes, explicit exclusions and case IDs in `spec/workspace/isolation.md`. Keep restricted evidence outside the repository.
 
@@ -483,7 +483,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-045](../../docs/backlog/r1-tools.md#br-045), [BR-036](../../docs/backlog/r1-tools.md#br-036). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/commit/pipeline.ts) · A11 Review · [docs/CONNECTORS.md](../../docs/CONNECTORS.md) · Disposable Git or JJ trees and forge doubles.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A11 Review · [docs/CONNECTORS.md](../../docs/CONNECTORS.md) · Disposable Git or JJ trees and forge doubles.
 
 **Output** Bind local VCS APIs, CLI-only exceptions, revision selection, diffs, status and conflict reporting. Record the boundary, changes, explicit exclusions and case IDs in `spec/workspace/vcs.md`. Keep restricted evidence outside the repository.
 
@@ -514,7 +514,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-046](../../docs/backlog/r1-tools.md#br-046), [BR-013](../../docs/backlog/r1-baseline.md#br-013). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/commit/pipeline.ts) · A11 Review · [docs/CONNECTORS.md](../../docs/CONNECTORS.md) · Disposable Git or JJ trees and forge doubles.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A11 Review · [docs/CONNECTORS.md](../../docs/CONNECTORS.md) · Disposable Git or JJ trees and forge doubles.
 
 **Output** Cover 12 registered operations, PR and issue references, checkout, search, watch and controlled mutations in a fake service. Record the boundary, changes, explicit exclusions and case IDs in `spec/connectors/github.md`. Keep restricted evidence outside the repository.
 
@@ -545,7 +545,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-046](../../docs/backlog/r1-tools.md#br-046), [BR-013](../../docs/backlog/r1-baseline.md#br-013). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/commit/pipeline.ts) · A11 Review · [docs/CONNECTORS.md](../../docs/CONNECTORS.md) · Disposable Git or JJ trees and forge doubles.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A11 Review · [docs/CONNECTORS.md](../../docs/CONNECTORS.md) · Disposable Git or JJ trees and forge doubles.
 
 **Output** Cover 21 operations, project paths, MR discussions, CI read and change proposals in a fake service. Record the boundary, changes, explicit exclusions and case IDs in `spec/connectors/gitlab.md`. Keep restricted evidence outside the repository.
 
@@ -576,7 +576,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-046](../../docs/backlog/r1-tools.md#br-046), [BR-030](../../docs/backlog/r1-core.md#br-030), [BR-012](../../docs/backlog/r1-baseline.md#br-012). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/commit/pipeline.ts) · A11 Review · [docs/CONNECTORS.md](../../docs/CONNECTORS.md) · Disposable Git or JJ trees and forge doubles.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A11 Review · [docs/CONNECTORS.md](../../docs/CONNECTORS.md) · Disposable Git or JJ trees and forge doubles.
 
 **Output** Support prioritized findings, verdict, selective staging, split plans, conventional messages and changelog proposals. Record the boundary, changes, explicit exclusions and case IDs in `spec/review/changes.md`. Keep restricted evidence outside the repository.
 
@@ -607,7 +607,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-023](../../docs/backlog/r1-core.md#br-023), [BR-024](../../docs/backlog/r1-core.md#br-024), [BR-036](../../docs/backlog/r1-tools.md#br-036), [BR-016](../../docs/backlog/r1-core.md#br-016). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/agent/src/agent-loop.ts) · A05 Runtime · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Local synthetic provider, injected clock and interruption.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A05 Runtime · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Local synthetic provider, injected clock and interruption.
 
 **Output** Demonstrate one offline intent, proposed edit, human decision, exact verification, persisted evidence and resume. Record the boundary, changes, explicit exclusions and case IDs in `spec/validation/first-turn.md`. Keep restricted evidence outside the repository.
 

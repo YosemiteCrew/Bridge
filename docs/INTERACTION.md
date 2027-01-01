@@ -15,7 +15,3 @@ Use original cyberpunk-inspired typography and motion. Set stable high-contrast 
 | Destination confirms exact version | Published | Show destination, matching revision and timestamp |
 
 Use worker A at epoch 7 and replacement B at epoch 8. Let A reconnect after B advances the remote version. Reject A's obsolete effect and reconcile B's lost push acknowledgment by authoritative version. Assert one accepted update, a preserved refusal and no second push. A conflicting or unavailable readback requires human review. This demonstration is post-R1.
-
-## Product references
-
-Borrow parallel work review from [Codex](https://openai.com/index/introducing-the-codex-app/), tool-based task completion from [ChatGPT agent](https://openai.com/index/introducing-chatgpt-agent/), bounded roles from [Claude subagents](https://code.claude.com/docs/en/sub-agents) and long-running coordination ideas from [Hermes](https://hermesagent.com/docs/user-guide/features/kanban). Compare [Grok Build](https://grok.com/product/build) and [media generation](https://docs.grok.com/developers/model-capabilities/imagine) at the product boundary. Keep the pinned [OMP experience](PARITY.md) first. “Muse” is ambiguous. Do not assume [Meta Muse](https://ai.meta.com/muse/) is the intended comparison or promise an integration.

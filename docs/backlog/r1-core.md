@@ -18,7 +18,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-008](../../docs/backlog/r1-baseline.md#br-008), [BR-009](../../docs/backlog/r1-baseline.md#br-009), [BR-010](../../docs/backlog/r1-baseline.md#br-010). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/docs/session.md) · A04 Sessions · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Disposable profiles, deterministic clock, disk and memory modes.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A04 Sessions · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Disposable profiles, deterministic clock, disk and memory modes.
 
 **Output** Map the v3 header, title slot and entry variants to a Rust-owned journal and derived index. Record the boundary, changes, explicit exclusions and case IDs in `spec/session/journal.md`. Keep restricted evidence outside the repository.
 
@@ -49,7 +49,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-014](../../docs/backlog/r1-core.md#br-014). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/docs/session.md) · A04 Sessions · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Disposable profiles, deterministic clock, disk and memory modes.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A04 Sessions · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Disposable profiles, deterministic clock, disk and memory modes.
 
 **Output** Support consented v1, v2 and v3 imports plus supported foreign transcript formats with a reversible migration ledger. Record the boundary, changes, explicit exclusions and case IDs in `spec/session/migrations.md`. Keep restricted evidence outside the repository.
 
@@ -80,7 +80,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-014](../../docs/backlog/r1-core.md#br-014). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/docs/session.md) · A04 Sessions · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Disposable profiles, deterministic clock, disk and memory modes.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A04 Sessions · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Disposable profiles, deterministic clock, disk and memory modes.
 
 **Output** Support tree navigation, labels, title, resume, restore, continue, pin, move, fork and recent history. Record the boundary, changes, explicit exclusions and case IDs in `spec/session/tree.md`. Keep restricted evidence outside the repository.
 
@@ -111,7 +111,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-014](../../docs/backlog/r1-core.md#br-014), [BR-011](../../docs/backlog/r1-baseline.md#br-011). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/docs/session.md) · A04 Sessions · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Disposable profiles, deterministic clock, disk and memory modes.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A04 Sessions · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Disposable profiles, deterministic clock, disk and memory modes.
 
 **Output** Implement content references, session spills, agent results, truncation, rehydration and scoped cleanup. Record the boundary, changes, explicit exclusions and case IDs in `spec/session/artifacts.md`. Keep restricted evidence outside the repository.
 
@@ -142,7 +142,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-015](../../docs/backlog/r1-core.md#br-015), [BR-016](../../docs/backlog/r1-core.md#br-016), [BR-017](../../docs/backlog/r1-core.md#br-017). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/docs/session.md) · A04 Sessions · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Disposable profiles, deterministic clock, disk and memory modes.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A04 Sessions · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Disposable profiles, deterministic clock, disk and memory modes.
 
 **Output** Cover pack, unpack, render, anonymize, local export, archive, deletion and retention semantics. Record the boundary, changes, explicit exclusions and case IDs in `spec/session/transfer.md`. Keep restricted evidence outside the repository.
 
@@ -173,7 +173,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-008](../../docs/backlog/r1-baseline.md#br-008), [BR-009](../../docs/backlog/r1-baseline.md#br-009), [BR-011](../../docs/backlog/r1-baseline.md#br-011). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/config/all-settings.ts) · A03 Configuration · [docs/PARITY.md](../../docs/PARITY.md) · Clean and upgraded profile roots with explicit trust modes.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A03 Configuration · [docs/PARITY.md](../../docs/PARITY.md) · Clean and upgraded profile roots with explicit trust modes.
 
 **Output** Implement profile, XDG, project and legacy roots, ordered merge, scope selection and origin reporting. Record the boundary, changes, explicit exclusions and case IDs in `spec/config/resolution.md`. Keep restricted evidence outside the repository.
 
@@ -204,7 +204,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-019](../../docs/backlog/r1-core.md#br-019). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/config/all-settings.ts) · A03 Configuration · [docs/PARITY.md](../../docs/PARITY.md) · Clean and upgraded profile roots with explicit trust modes.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A03 Configuration · [docs/PARITY.md](../../docs/PARITY.md) · Clean and upgraded profile roots with explicit trust modes.
 
 **Output** Account for literal settings, generated toggles, reset controls, overlays, validation and migration. Record the boundary, changes, explicit exclusions and case IDs in `spec/config/settings.md`. Keep restricted evidence outside the repository.
 
@@ -235,7 +235,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-019](../../docs/backlog/r1-core.md#br-019), [BR-011](../../docs/backlog/r1-baseline.md#br-011). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/config/all-settings.ts) · A03 Configuration · [docs/PARITY.md](../../docs/PARITY.md) · Clean and upgraded profile roots with explicit trust modes.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A03 Configuration · [docs/PARITY.md](../../docs/PARITY.md) · Clean and upgraded profile roots with explicit trust modes.
 
 **Output** Specify nested instructions, imports, rules, prompt templates, skills and supported foreign conventions. Record the boundary, changes, explicit exclusions and case IDs in `spec/config/discovery.md`. Keep restricted evidence outside the repository.
 
@@ -266,7 +266,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-008](../../docs/backlog/r1-baseline.md#br-008), [BR-009](../../docs/backlog/r1-baseline.md#br-009), [BR-019](../../docs/backlog/r1-core.md#br-019). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/cli-commands.ts) · A02 CLI · [docs/PARITY.md](../../docs/PARITY.md) · PTY and pipe fixtures on every applicable OS.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A02 CLI · [docs/PARITY.md](../../docs/PARITY.md) · PTY and pipe fixtures on every applicable OS.
 
 **Output** Cover the dispatch table, aliases, reserved words, bootstrap, root cases, native-shell passthrough, arguments and help. Record the boundary, changes, explicit exclusions and case IDs in `spec/cli/dispatch.md`. Keep restricted evidence outside the repository.
 
@@ -297,7 +297,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-022](../../docs/backlog/r1-core.md#br-022), [BR-014](../../docs/backlog/r1-core.md#br-014), [BR-012](../../docs/backlog/r1-baseline.md#br-012). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/cli-commands.ts) · A02 CLI · [docs/PARITY.md](../../docs/PARITY.md) · PTY and pipe fixtures on every applicable OS.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A02 CLI · [docs/PARITY.md](../../docs/PARITY.md) · PTY and pipe fixtures on every applicable OS.
 
 **Output** Implement text and JSONL streams, stdin, attachment input, JTD and JSON Schema yield validation and budget exits. Record the boundary, changes, explicit exclusions and case IDs in `spec/cli/print.md`. Keep restricted evidence outside the repository.
 
@@ -328,7 +328,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-010](../../docs/backlog/r1-baseline.md#br-010), [BR-012](../../docs/backlog/r1-baseline.md#br-012), [BR-014](../../docs/backlog/r1-core.md#br-014). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/agent/src/agent-loop.ts) · A05 Runtime · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Local synthetic provider, injected clock and interruption.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A05 Runtime · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Local synthetic provider, injected clock and interruption.
 
 **Output** Translate text, tool and usage deltas into ordered events with per-turn budgets and cancellation. Record the boundary, changes, explicit exclusions and case IDs in `spec/runtime/turn.md`. Keep restricted evidence outside the repository.
 
@@ -359,7 +359,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-024](../../docs/backlog/r1-core.md#br-024). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/agent/src/agent-loop.ts) · A05 Runtime · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Local synthetic provider, injected clock and interruption.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A05 Runtime · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Local synthetic provider, injected clock and interruption.
 
 **Output** Support priority, queue removal, restoration, promotion, abort-and-prompt, pause and safe retry. Record the boundary, changes, explicit exclusions and case IDs in `spec/runtime/queue.md`. Keep restricted evidence outside the repository.
 
@@ -390,7 +390,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-025](../../docs/backlog/r1-core.md#br-025), [BR-012](../../docs/backlog/r1-baseline.md#br-012). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/agent/src/agent-loop.ts) · A05 Runtime · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Local synthetic provider, injected clock and interruption.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A05 Runtime · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Local synthetic provider, injected clock and interruption.
 
 **Output** Implement local scheduled prompts, notifications, wait, job wake, tangents and final settlement. Record the boundary, changes, explicit exclusions and case IDs in `spec/runtime/schedule.md`. Keep restricted evidence outside the repository.
 
@@ -421,7 +421,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-015](../../docs/backlog/r1-core.md#br-015), [BR-017](../../docs/backlog/r1-core.md#br-017), [BR-024](../../docs/backlog/r1-core.md#br-024). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/agent/src/agent-loop.ts) · A05 Runtime · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Local synthetic provider, injected clock and interruption.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A05 Runtime · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Local synthetic provider, injected clock and interruption.
 
 **Output** Support context accounting, all seven compaction methods, handoff, notes, reset and attachment retention. Record the boundary, changes, explicit exclusions and case IDs in `spec/runtime/context.md`. Keep restricted evidence outside the repository.
 
@@ -452,7 +452,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-016](../../docs/backlog/r1-core.md#br-016), [BR-025](../../docs/backlog/r1-core.md#br-025), [BR-027](../../docs/backlog/r1-core.md#br-027). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/agent/src/agent-loop.ts) · A05 Runtime · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Local synthetic provider, injected clock and interruption.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A05 Runtime · [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) · Local synthetic provider, injected clock and interruption.
 
 **Output** Implement rewind, branch summary, side questions and tangent handoff with visible effect history. Record the boundary, changes, explicit exclusions and case IDs in `spec/runtime/checkpoints.md`. Keep restricted evidence outside the repository.
 
@@ -483,7 +483,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-013](../../docs/backlog/r1-baseline.md#br-013), [BR-019](../../docs/backlog/r1-core.md#br-019), [BR-024](../../docs/backlog/r1-core.md#br-024). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/tools/registry.ts) · A16 Policy · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Explicit capability and revocation fixtures.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A16 Policy · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Explicit capability and revocation fixtures.
 
 **Output** Represent built-in, hidden, special and conditional names, aliases, dynamic schemas, mounted commands and permission callbacks. Record the boundary, changes, explicit exclusions and case IDs in `spec/runtime/tools.md`. Keep restricted evidence outside the repository.
 
@@ -514,7 +514,7 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Prerequisites** [BR-029](../../docs/backlog/r1-core.md#br-029), [BR-012](../../docs/backlog/r1-baseline.md#br-012). Use each accepted output at its reviewed revision.
 
-**Inputs** [OMP v19.9.1 at a1f4b2567db4f911da9f62486a7c2030d35055d2](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/coding-agent/src/tools/registry.ts) · A16 Policy · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Explicit capability and revocation fixtures.
+**Inputs** [Pinned verification baseline](../../docs/PARITY.md#family-register) · A16 Policy · [docs/SECURITY-PRIVACY.md](../../docs/SECURITY-PRIVACY.md) · Explicit capability and revocation fixtures.
 
 **Output** Support read, write and execute tiers, prompt decisions, per-resource caches, tool overrides and revoke. Record the boundary, changes, explicit exclusions and case IDs in `spec/runtime/approvals.md`. Keep restricted evidence outside the repository.
 

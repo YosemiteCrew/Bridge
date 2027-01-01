@@ -22,6 +22,8 @@ BLOCKED_REMOTE_REVIEW · Complete the reviewed planning diff, remote readback an
 
 **Output** Inspect the exact repository and diff, refs, history, metadata, issue text, public links, Actions state, artifacts, licenses and ownership under PUBLIC-READINESS. Record the boundary, changes, explicit exclusions and case IDs in `spec/publication/readiness.md`. Keep restricted evidence outside the repository.
 
+**Rights check** Check the published AGPL-3.0-only decision for original Bridge material and the separate upstream MIT attribution policy. No upstream implementation is included. Review future binary and store arrangements at their respective release gates. See [licensing](../../docs/LICENSING.md).
+
 **Independent acceptance**
 
 - [ ] BR-151-P · Two independent reviewers compare remote readback with the approved manifest and record the exact reviewed head and evidence timestamp.

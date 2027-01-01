@@ -84,6 +84,8 @@ PLANNED_HOLD · All listed dependencies must have accepted evidence. Separate au
 
 **Output** Define isolated signing, distribution profile checks, IPA export, App Store Connect validation, TestFlight and separate App Store review receipts. Record the boundary, changes, explicit exclusions and case IDs in `spec/distribution/ios.md`. Keep restricted evidence outside the repository.
 
+**Rights check** Review the exact IPA, source bundle and distribution terms for TestFlight and App Store separately. Require matching revision, digest, notices and applicable installation material. A configurable custom EULA does not establish compatibility. Assume no exception or dual license. See [licensing](../../docs/LICENSING.md).
+
 **Independent acceptance**
 
 - [ ] BR-137-P · Match signed IPA metadata, team authorization, build number, device smoke and processed beta receipt for one revision.
@@ -146,6 +148,8 @@ PLANNED_HOLD · All listed dependencies must have accepted evidence. Separate au
 
 **Output** Separate upload signing from Play App Signing. Record bundle identity, generated split verification, internal track and production review. Record the boundary, changes, explicit exclusions and case IDs in `spec/distribution/android.md`. Keep restricted evidence outside the repository.
 
+**Rights check** Review the exact AAB, generated APK variants, signing path and channel terms against the matching source bundle, build and applicable installation material and notices. An approved internal track cannot establish production distribution rights. See [licensing](../../docs/LICENSING.md).
+
 **Independent acceptance**
 
 - [ ] BR-139-P · Compare delivered APK signer and version code with the approved internal-track build.
@@ -177,6 +181,8 @@ PLANNED_HOLD · All listed dependencies must have accepted evidence. Separate au
 
 **Output** Specify locked web build, asset digest index, accessibility, service worker versioning and offline stale-state behavior. Record the boundary, changes, explicit exclusions and case IDs in `spec/clients/web.md`. Keep restricted evidence outside the repository.
 
+**Rights check** Bind every delivered web or PWA bundle and running revision to its digest, matching Corresponding Source, applicable build and installation material and notices. Test §6 and §13 where applicable. A working URL serving another build fails. Exclude credentials, user data and environment dumps. See [licensing](../../docs/LICENSING.md).
+
 **Independent acceptance**
 
 - [ ] BR-140-P · Test clean install, reload, controlled cache invalidation and rollback to the previous immutable bundle in local browsers.
@@ -207,6 +213,8 @@ PLANNED_HOLD · All listed dependencies must have accepted evidence. Separate au
 **Inputs** Bridge design requirement · A29 Companions · [docs/PLATFORMS.md](../../docs/PLATFORMS.md) · Approved device, channel and signing evidence where applicable.
 
 **Output** Prepare a content-addressed bundle, headers, health assertions, previous manifest and independent rollback receipt. Record the boundary, changes, explicit exclusions and case IDs in `spec/distribution/web.md`. Keep restricted evidence outside the repository.
+
+**Rights check** Verify that the live source offer matches the active revision and artifact digest after promotion. Roll back both the deployed bundle and source link, then compare the previous source digest and notices. A successful response with stale source fails. See [licensing](../../docs/LICENSING.md).
 
 **Independent acceptance**
 
@@ -270,6 +278,8 @@ PLANNED_HOLD · All listed dependencies must have accepted evidence. Separate au
 
 **Output** Test touch, variable scaling, suspend and reconnect on selected supported hardware. Check signed MSIX and Store evidence if native, or controlled PWA installation if web. Record the boundary, changes, explicit exclusions and case IDs in `spec/distribution/windows.md`. Keep restricted evidence outside the repository.
 
+**Rights check** Check the chosen MSIX, Store or PWA delivery terms for the exact bundle and source revision, applicable build and installation material and notices. Hold any unreviewed distribution route. See [licensing](../../docs/LICENSING.md).
+
 **Independent acceptance**
 
 - [ ] BR-143-P · Reinstall and roll back the chosen package on named hardware with independent accessibility observations.
@@ -300,6 +310,8 @@ PLANNED_HOLD · All listed dependencies must have accepted evidence. Separate au
 **Inputs** Bridge design requirement · A29 Companions · [docs/PLATFORMS.md](../../docs/PLATFORMS.md) · Approved device, channel and signing evidence where applicable.
 
 **Output** Reconcile exact releases, independent approvals, availability, crash thresholds, stop and forward recovery across channels. Record the boundary, changes, explicit exclusions and case IDs in `spec/distribution/channels.md`. Keep restricted evidence outside the repository.
+
+**Rights check** Require an independent rights review per exact binary and distribution channel, including source availability and rollback proof. Never infer cross-channel permission, dual licensing or a future exception. See [licensing](../../docs/LICENSING.md).
 
 **Independent acceptance**
 

@@ -20,9 +20,7 @@ Persist proposed, awaiting approval, executing, verifying, settled, paused, fail
 
 ## Rust ownership
 
-Evaluate the pinned [workspace](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/Cargo.toml) and [lock](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/Cargo.lock). Direct-link candidates are ast, builtins, edit, iso, predict, shell, vcs, vfs, voice, web and xfs. Check feature flags, native dependencies, build scripts, upstream patches and rights per crate. Extract useful logic from the natives addon behind plain Rust interfaces. Trace every [declared native export](https://github.com/can1357/oh-my-pi/blob/a1f4b2567db4f911da9f62486a7c2030d35055d2/packages/natives/native/index.d.ts) to a direct link, extracted unit, rewritten unit or named gap.
-
-Replace the TypeScript launch path, discovery, agent loop, session handling, policy, model adapters, tools, RPC and renderer in measured slices. Use the upstream build only as a future isolated comparison reference after review. Test local operation in an image without Node, Bun, package-manager bootstrap, N-API or embedded JS orchestration. Inspect linked payloads, child processes and startup traces. JS and Python Eval and JS extension semantics require optional scoped guest processes with IPC, cancellation, bounded I/O and revocation. An unavailable required guest capability remains a gap.
+The core owns policy, scheduling, model routing, tools, session durability and terminal rendering. Optional language workers run behind explicit grants and revocable IPC. See [native reuse and verification](PARITY.md#rust-ownership) for source provenance and the tests that establish this boundary.
 
 ## Later workers
 

@@ -21,3 +21,7 @@ Compute the exact set of required IDs minus independently accepted passes for th
 - [ ] Record reviewer, scope, UTC decision, immutable evidence and residual risk. Release operations require separate authority.
 
 The synthetic multi-worker reconnect drill and expanded companions belong after R1. No post-R1 requirement can silently move the R1 target.
+
+## License acceptance for exact releases
+
+Apply the [source delivery rules](LICENSING.md) to the exact package or running build. Inspect the channel's distribution terms and verify the approved source bundle, notices and applicable build and installation material by digest. A stale source link must block promotion even if the server responds successfully. During rollback restore and verify the prior source offer with the prior executable. Channel-specific reviews are release requirements for future artifacts.
