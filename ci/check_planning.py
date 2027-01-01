@@ -51,9 +51,43 @@ def verify_links():
                 require(anchor in anchors, "broken heading link in " + file.name)
 
 
+def verify_authorization(row, number):
+    """Only BR-001 can be reserved in this checkpoint. A snapshot never renews a claim."""
+    key = row["id"]
+    require(row["acceptance"].get("reviewer_required") is True or number == 0, "missing reviewer " + key)
+    if number == 1:
+        expected = {
+            "owner_role": "reference-maintainer",
+            "epoch": 1,
+            "expires_at_utc": "2027-01-02T21:15:00Z",
+            "base_sha": "4869af51add89365fd9bcd7cc6392fe22dee946a",
+            "branch": "r1/br-001-reference",
+            "concurrency_group": "scope/baseline",
+            "write_scope": ["spec/baseline/pin.md", "tests/acceptance/BR-001/"],
+        }
+        require(row["status"] == "claimed" and row["blocked_by"] == [] and not row["depends_on"],
+                "invalid reference claim")
+        require(row["priority"] == "P0" and row["release"] == "R1" and row["wave"] == 1,
+                "wrong claim priority or release")
+        require(row["claim"] == expected and type(row["claim"]["epoch"]) is int,
+                "unreviewed claim change")
+        require(all(row[k] == expected[k] for k in ("write_scope", "concurrency_group")),
+                "reference scope mismatch")
+        return
+    expected_state = "blocked" if 2 <= number <= 107 or number == 151 else "planned"
+    require(row["status"] == expected_state and row["claim"] is None, "unsafe state " + key)
+    if 2 <= number <= 150:
+        barriers = ["execution-authorization"]
+        if number > 107:
+            barriers.append("active-release")
+        require(row["blocked_by"] == barriers + row["depends_on"], "invalid blockers " + key)
+
+
 def verify_index():
     data = json.loads(tracked_file("docs/BACKLOG.json").read_text(encoding="utf-8"))
-    require(data["active_release"] is None and data["execution_enabled"] is False, "execution must stay disabled")
+    require(data["schema_version"] == 2 and data["active_release"] == "R1", "wrong release")
+    require(data["execution_enabled"] is True and data["authorized_items"] == ["BR-001"],
+            "only the reference freeze is authorized")
     ids = [f"BR-{n:03d}" for n in range(152)]
     rows = {item["id"]: item for item in data["items"]}
     require(len(data["items"]) == len(rows) == 152 and list(rows) == ids, "invalid record set")
@@ -70,7 +104,7 @@ def verify_index():
         row = rows[key]
         expected = "https://github.com/YosemiteCrew/Bridge/issues/" + str(number + 1)
         require(row["issue_url"] == expected and row["title"].startswith("[" + key + "] "), "binding " + key)
-        require(row["status"] in {"planned", "blocked"} and row["claim"] is None, "unsafe state " + key)
+        verify_authorization(row, number)
         require(row["acceptance"]["accepted"] is False, "unexpected acceptance " + key)
         if number == 0:
             require(not row["depends_on"] and row["wave"] == 0, "tracker is outside the graph")

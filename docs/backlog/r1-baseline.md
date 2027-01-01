@@ -6,15 +6,15 @@
 
 **Freeze the public reference and comparison rules**
 
-BLOCKED_AUTHORIZATION · Await explicit authorization for the execution phase.
+CLAIMED · Reference evidence only. See the [claim record](../BACKLOG.json) and [live issue](https://github.com/YosemiteCrew/Bridge/issues/2). Acceptance is pending.
 
-**Queue** R1 · P0 · wave 1 · blocked · baseline/pin
+**Queue** R1 · P0 · wave 1 · claimed · baseline/pin
 
 **Dependents** BR-002, BR-003, BR-004, BR-005
 
 **Write scope** `spec/baseline/pin.md`, `tests/acceptance/BR-001/`
 
-**Exclusive group** scope/baseline. No claim or execution authority is granted.
+**Exclusive group** scope/baseline. The recorded reservation excludes concurrent edits.
 
 **Prerequisites** No predecessor issue.
 
