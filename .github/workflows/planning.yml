@@ -1,18 +1,45 @@
 name: Bridge planning validation
 'on':
+  pull_request:
+    types: [opened, reopened, synchronize, edited, ready_for_review]
   workflow_dispatch:
 permissions: {}
 concurrency:
-  group: bridge-planning-main
+  group: bridge-planning-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 jobs:
   planning:
-    name: Documentation and backlog verdict
-    if: github.repository == 'YosemiteCrew/Bridge' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+    name: ${{ github.event_name == 'pull_request' && 'Documentation and backlog verdict' || 'Manual planning snapshot' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     steps:
-      - name: Fetch the public reviewed revision anonymously
+      - name: Check destination and revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -I -B - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_bytes())
+          repo = event["repository"]
+          if repo["id"] != 1520493442 or repo["full_name"] != "YosemiteCrew/Bridge" or repo["private"] is not False:
+              raise SystemExit("Unexpected repository")
+          if os.environ["GITHUB_EVENT_NAME"] == "pull_request":
+              pr = event["pull_request"]
+              base, head = pr["base"], pr["head"]
+              if base["repo"]["id"] != repo["id"] or not head["repo"]:
+                  raise SystemExit("Missing or unexpected repository")
+              if base["ref"] == "main":
+                  if head["ref"] != "dev" or head["repo"]["id"] != repo["id"]:
+                      raise SystemExit("Only a promotion from this repository's dev can target main")
+              elif base["ref"] != "dev":
+                  raise SystemExit("Target dev for ordinary changes")
+          elif os.environ["GITHUB_EVENT_NAME"] != "workflow_dispatch" or os.environ["GITHUB_REF"] not in {"refs/heads/dev", "refs/heads/main"}:
+              raise SystemExit("Unexpected event or branch")
+          PY
+      - name: Fetch the public revision anonymously
         shell: bash
         env:
           GIT_TERMINAL_PROMPT: '0'

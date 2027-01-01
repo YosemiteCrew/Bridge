@@ -1,12 +1,23 @@
 # Planning validation and future CI
 
+## Branch policy
+
+Open ordinary PRs against `dev`, the default branch. Only an explicit promotion PR from `YosemiteCrew/Bridge:dev` may target `main`. Preserve both long-lived branches. Use a merge commit for promotions to preserve ancestry. Never push directly, force-push, delete either branch or bypass review. GitHub can still display a PR with a different base. Retarget it to `dev` before review.
+
+Require one independent approval on each branch. Dismiss approvals after new commits and require approval of the latest reviewable push by someone other than the pusher. Check the exact head, base, changed files and workflow origin before approval. Reconcile any changed base before merging. No bypass actors, including administrators. Keep policy edits subject to the same process.
+
+| Required check from GitHub Actions | Destination | Evidence |
+| --- | --- | --- |
+| Documentation and backlog verdict | `dev` and `main` | [Planning validation](../.github/workflows/planning.yml) uses the PR merge revision, with no path exemptions and no token permissions. It rejects other destinations. |
+| Bridge promotion from dev | `main` | [Promotion policy](../.github/workflows/promotion.yml) uses the trusted base repository's `pull_request_target` definition. It checks repository IDs, full names, exact refs, open state and head SHA format using event metadata alone. No checkout, token permissions, network requests, third-party actions or execution of proposed code. |
+
+Exercise opening, reopening, editing the base and pushing a revision. A contributor branch or fork targeting `dev` can pass planning. A feature branch, fork named `dev`, missing source repository or invalid head must fail promotion. Only a same-repository `dev` to `main` PR can pass both. Treat missing, skipped, superseded, stale or canceled evidence as a hold. Inspect the actual check origin and PR refs even when a status name matches. Require fresh review for changes to this policy, the checker or workflow pins. Merge queues require a separate design and verification before use.
+
 ## Current planning check
 
-[Planning validation](../.github/workflows/planning.yml) is a manual, public-repository-only check for the main branch. It has no push, pull-request or scheduled trigger. It cannot schedule its job while the repository is private. Dispatch only after checking the public branch, reviewed commit and included standard runner availability. A skipped or canceled job provides no evidence. Do not register a manual-only workflow as a required PR check.
+The planning job fetches the exact public revision anonymously on a bounded standard Linux runner. No stored credentials, package installation, cache or artifact upload is used. A manual snapshot on `dev` or `main` is diagnostic only. Keep the project public and verify included runner eligibility before use. Neither workflow authorizes a release or product execution.
 
 Run `python3 -I -B ci/check_planning.py` from the root for the same offline verdict with Python 3.10 or later. The [checker](../ci/check_planning.py) verifies the license digest, local links, reviewed workflow bytes, issue bindings, graph, scope and evidence markers. It does not query GitHub or validate a product. Reconcile changed issue bindings against live GitHub records before accepting a new snapshot.
-
-The workflow has one bounded job. It fetches the exact public revision anonymously with read-only Git operations and checks the complete planning snapshot. No marketplace action, stored credential, package installation, cache, external service or artifact upload is required. A nonzero check fails the single verdict. Compare the workflow run's SHA and conclusion with the approved revision before citing it.
 
 ## Activation matrix
 
