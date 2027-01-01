@@ -2,7 +2,7 @@
 
 [Comparison rules](../../../spec/baseline/pin.md) · [Case receipts](receipt.json) · [Evidence policy](../../../docs/QA.md)
 
-The receipts bind the candidate `ad936477eba2c63b16a37f60eceb84db94dc85ce` before this evidence-only change. The artifact digest covers `verify.py`. The fixture digest covers `reference.lock.json`. The timestamp records assembly of the local observations in UTC. Each case remains **BLOCKED** for independent reproduction and acceptance. A green hosted job does not sign the receipt.
+The receipts bind the candidate `ad936477eba2c63b16a37f60eceb84db94dc85ce` before the evidence-only commit. The subsequent CI guard checks that candidate’s files and receipt without changing the verifier or either measured suite. The artifact digest covers `verify.py`. The fixture digest covers `reference.lock.json`. The timestamp records assembly of the local observations in UTC. Each case remains **BLOCKED** for independent reproduction and acceptance. A green hosted job does not sign the receipt.
 
 | Observation | Scope and result |
 | --- | --- |
@@ -14,7 +14,7 @@ The receipts bind the candidate `ad936477eba2c63b16a37f60eceb84db94dc85ce` befor
 
 ## Reviewer replay
 
-1. Check the three receipt IDs and candidate tree. Compare the candidate and proposed tip to confirm that only the evidence files changed. Recompute both file digests and verify the source links and cutoff in the [reference freeze](../../../spec/baseline/pin.md).
+1. Check the three receipt IDs and candidate tree. Compare the candidate and proposed tip to confirm that only evidence and its CI guard changed. Empty suites, missing records, unreviewed acceptance and changed digests must fail the complete CI entry point. Recompute both file digests and verify the source links and cutoff in the [reference freeze](../../../spec/baseline/pin.md).
 2. Run the offline entry points from a clean checkout. Collect new independent metadata outside the repository and compare the public archive and checksum list. Recheck each target against its own file and the recorded commit. Never execute an input or reuse a cached addon. Keep capture files private.
 3. Repeat the refusal and recovery cases from the comparison rules. Record all mismatches, unresolved provenance and effect counts. A missing host or changed source is a hold. Keep signature validation, runtime behavior, native host testing and licensing review separate.
 4. Only an independent verifier can record accepted results. Leave issue and downstream acceptance unchanged until the evidence is reconciled and reviewed.

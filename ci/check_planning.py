@@ -149,11 +149,40 @@ def verify_contract():
         require(digest(active / name) == expected, "review workflow change " + name)
 
 
+def verify_reference_inputs(directory):
+    # These two suites define the reviewed inventory for this candidate. A blank
+    # Python file exits successfully, so check the inputs before launching it.
+    suites = {
+        "test_reference.py": "3d8ea80de974fab9e42a6c52c9b3e8d181fc91e78d0569cfc12f5c5b736e0c02",
+        "test_gate.py": "5e7d9350ef7a2ec316e0150f0bd4f8982b531e226705d7df43ef7bb79e436171",
+    }
+    for name, expected in suites.items():
+        require(digest(tracked_file(directory / name)) == expected, "reference test inventory " + name)
+
+    artifact = "sha256:" + digest(tracked_file(directory / "verify.py"))
+    fixture = "sha256:" + digest(tracked_file(directory / "reference.lock.json"))
+    receipt = tracked_file(directory / "receipt.json")
+    require(0 < receipt.stat().st_size <= 65536, "invalid receipt size")
+    cases = json.loads(receipt.read_text(encoding="utf-8"))
+    require(isinstance(cases, list) and len(cases) == 3, "missing case evidence")
+    for suffix, case in zip(("P", "N", "R"), cases):
+        require(case["schema"] == 1 and case["issue"] == "BR-001" and
+                case["case"] == "BR-001-" + suffix, "wrong evidence identity")
+        require(case["candidate_sha"] == "ad936477eba2c63b16a37f60eceb84db94dc85ce"
+                and case["source"] == "a1f4b2567db4f911da9f62486a7c2030d35055d2"
+                and case["artifact_digest"] == artifact and case["fixture_digest"] == fixture,
+                "stale reference evidence")
+        require(case["outcome"] == "BLOCKED" and case["gaps"] and case["verifier_role"] is None,
+                "reference acceptance requires a separate review")
+        require(case["expected"] and case["observed"] == case["expected"] and
+                case["observed"]["execution_allowed"] is False, "reference observation mismatch")
+    return suites
+
+
 def verify_reference():
     # Keep these checks on the existing unprivileged, anonymous planning job.
-    # A skipped, missing or empty suite must fail the verdict.
     directory = ROOT / "tests/acceptance/BR-001"
-    for filename in ("test_reference.py", "test_gate.py"):
+    for filename in verify_reference_inputs(directory):
         script = tracked_file(directory / filename)
         subprocess.run([sys.executable, "-I", "-B", str(script)], cwd=ROOT, check=True, timeout=60)
 
