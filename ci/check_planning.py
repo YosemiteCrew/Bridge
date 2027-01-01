@@ -104,8 +104,13 @@ def verify_contract():
     for name, expected in TEMPLATES.items():
         require(digest(templates / name) == expected, "review template change " + name)
     active = ROOT / ".github/workflows"
-    require({p.name for p in active.iterdir()} == {"planning.yml"}, "unexpected workflow")
-    require(digest(active / "planning.yml") == "b3d7d84cb6bf9cb99baa298c1e1eca99e9e03062c3ab63321f8783aa243f6e78", "review planning workflow change")
+    reviewed = {
+        "planning.yml": "c3b9dab1550fc92b581dad51c8a45276eec658d5327179acffabf10f5eaaed2e",
+        "promotion.yml": "59bc78d2ac77cfc82cde12e1b0307f0006af2df3bb29dab13ea423c1776a268b"
+    }
+    require({p.name for p in active.iterdir()} == set(reviewed), "unexpected workflow")
+    for name, expected in reviewed.items():
+        require(digest(active / name) == expected, "review workflow change " + name)
 
 
 if __name__ == "__main__":

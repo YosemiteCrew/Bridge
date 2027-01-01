@@ -1,0 +1,42 @@
+name: Bridge promotion policy
+'on':
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, synchronize, edited, ready_for_review]
+permissions: {}
+concurrency:
+  group: bridge-promotion-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  source:
+    name: Bridge promotion from dev
+    runs-on: ubuntu-24.04
+    timeout-minutes: 1
+    steps:
+      - name: Verify trusted event metadata only
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -I -B - <<'PY'
+          import json
+          import os
+          import re
+          from pathlib import Path
+
+          def bridge(repo):
+              return bool(repo and repo["id"] == 1520493442 and repo["full_name"] == "YosemiteCrew/Bridge")
+
+          event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_bytes())
+          pr = event["pull_request"]
+          base, head = pr["base"], pr["head"]
+          if not (
+              os.environ["GITHUB_EVENT_NAME"] == "pull_request_target"
+              and bridge(event["repository"]) and event["repository"]["private"] is False
+              and pr["state"] == "open"
+              and bridge(base["repo"]) and base["ref"] == "main"
+              and bridge(head["repo"]) and head["ref"] == "dev"
+              and re.fullmatch("[0-9a-f]{40}", head["sha"])
+          ):
+              raise SystemExit("Only a same-repository dev to main promotion is eligible")
+          print("Verified the promotion source. Independent approval remains required.")
+          PY
