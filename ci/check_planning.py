@@ -3,6 +3,8 @@
 import hashlib
 import json
 import re
+import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -147,8 +149,18 @@ def verify_contract():
         require(digest(active / name) == expected, "review workflow change " + name)
 
 
+def verify_reference():
+    # Keep these checks on the existing unprivileged, anonymous planning job.
+    # A skipped, missing or empty suite must fail the verdict.
+    directory = ROOT / "tests/acceptance/BR-001"
+    for filename in ("test_reference.py", "test_gate.py"):
+        script = tracked_file(directory / filename)
+        subprocess.run([sys.executable, "-I", "-B", str(script)], cwd=ROOT, check=True, timeout=60)
+
+
 if __name__ == "__main__":
     verify_contract()
     verify_links()
     verify_index()
+    verify_reference()
     print("Planning snapshot verified: 152 issue bindings, 377 edges, 107 R1 records, 18 R1 layers.")
