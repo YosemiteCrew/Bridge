@@ -1,6 +1,6 @@
 # Bridge
 
-Bridge is a Rust-native agent harness in the planning stage. The goal is to let a person describe an outcome, review what an agent proposes to change and verify what happened. A mission keeps its decisions, files and evidence together, even across interruptions.
+Bridge is a Rust-native agent harness in early development. The goal is to let a person describe an outcome, review what an agent proposes to change and verify what happened. A mission keeps its decisions, files and evidence together, even across interruptions.
 
 **There is no installable release yet.** The [roadmap tracker](https://github.com/YosemiteCrew/Bridge/issues/1) links the entire backlog. Every work item has a stable ID, prerequisites, a proposed write scope and independent acceptance criteria.
 

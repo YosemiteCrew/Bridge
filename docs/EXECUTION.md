@@ -1,12 +1,12 @@
 # Execution waves
 
-**No active release. No ready work.** [Machine-readable snapshot](BACKLOG.json) · [Claim and priority rules](../AGENTS.md)
+**R1 · BR-001 reserved for the reference freeze. No other work is ready.** [Machine-readable snapshot](BACKLOG.json) · [Claim and priority rules](../AGENTS.md)
 
 The table is topologically ordered. Select only after the active release, dependency, evidence, scope and claim checks. An independent lane need not wait for unrelated work in an earlier wave. The proposal reserves logical paths before source files exist. Review actual paths before claiming. Shared scaffolding, parent manifests or cross-slice edits require a separately reconciled scope. A planned item remains ineligible until explicitly promoted to ready. All 152 issue URLs in the [structured backlog](BACKLOG.json) are bound to verified stable IDs. The [tracker](https://github.com/YosemiteCrew/Bridge/issues/1) includes the full map. A URL is a reference, not permission to work.
 
 | Wave | Release | Priority | Stable ID | State | Scope | Depends on | Unlocks |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | R1 | P0 | [BR-001](https://github.com/YosemiteCrew/Bridge/issues/2) · [spec](backlog/r1-baseline.md#br-001) | blocked | baseline/pin | None | BR-002, BR-003, BR-004, BR-005 |
+| 1 | R1 | P0 | [BR-001](https://github.com/YosemiteCrew/Bridge/issues/2) · [spec](backlog/r1-baseline.md#br-001) | claimed | baseline/pin | None | BR-002, BR-003, BR-004, BR-005 |
 | 2 | R1 | P0 | [BR-002](https://github.com/YosemiteCrew/Bridge/issues/3) · [spec](backlog/r1-baseline.md#br-002) | blocked | baseline/rights | BR-001 | BR-006, BR-009, BR-034, BR-065, BR-071, BR-086, BR-088, BR-093 |
 | 2 | R1 | P0 | [BR-003](https://github.com/YosemiteCrew/Bridge/issues/4) · [spec](backlog/r1-baseline.md#br-003) | blocked | baseline/surfaces | BR-001 | BR-007, BR-087, BR-089 |
 | 2 | R1 | P0 | [BR-004](https://github.com/YosemiteCrew/Bridge/issues/5) · [spec](backlog/r1-baseline.md#br-004) | blocked | baseline/suites | BR-001 | BR-006, BR-007 |

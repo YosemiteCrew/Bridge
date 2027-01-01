@@ -1,6 +1,6 @@
 # Instructions for contributors and agents
 
-This tree is a specification. A work item or CI template grants no authority to execute, contact services, publish, sign, modify settings or incur charges.
+This tree contains the delivery specification and the first R1 verification work. A work item or CI template grants no authority to execute, contact services, publish, sign, modify settings or incur charges.
 
 Target `dev` for every ordinary PR. Reserve `main` for an explicit promotion from this repository’s `dev` with fresh independent approval. Check both refs and required [branch checks](docs/CI.md#branch-policy) before review. No direct updates or bypass.
 
@@ -15,6 +15,8 @@ Target `dev` for every ordinary PR. Reserve `main` for an explicit promotion fro
 ## How to select work
 
 Read the [structured backlog](docs/BACKLOG.json) and [execution waves](docs/EXECUTION.md). Reconcile both with the live issue, evidence and claim records. Null issue URLs, unknown remote state, disabled execution or a missing active release mean stop. BR-000 tracks progress. BR-151 is an owner review. Neither is eligible for engineering selection.
+
+Snapshot version 2 also requires explicit membership in `authorized_items`. The first reservation uses the unique branch `r1/br-001-reference` created at the coordination commit with the recorded `dev` parent. Check [issue 2](https://github.com/YosemiteCrew/Bridge/issues/2), exact ancestry and the recorded claim together. Only the current owner may continue an unexpired matching reservation. Verify expiry against UTC before each write. CI validates recorded facts offline and grants no live lease. Drift, expiration, lost branch or an ambiguous owner fences the entire group until reconciliation. Moving from reserved to accepted requires separate evidence review and a reviewed change to the index and its guard. Never auto-renew or release by branch deletion.
 
 1. Select only **ready** work in the active release at the approved revision. Verify every predecessor is done with independently accepted evidence. A closed issue or completed percentage cannot replace proof. Enforce earlier release gates. Planned, blocked, claimed and done entries are ineligible.
 2. Check scope, authority, available host, eligible route and independent reviewer. Block a lane with unavailable resources and continue evaluating other independent eligible lanes. Do not bypass an earlier required gate.

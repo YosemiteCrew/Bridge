@@ -1,7 +1,10 @@
 {
-  "schema_version": 1,
-  "active_release": null,
-  "execution_enabled": false,
+  "schema_version": 2,
+  "authorized_items": [
+    "BR-001"
+  ],
+  "active_release": "R1",
+  "execution_enabled": true,
   "tracker": "BR-000",
   "owner_gate": "BR-151",
   "priority_order": [
@@ -60,18 +63,26 @@
         "BR-005"
       ],
       "wave": 1,
-      "status": "blocked",
-      "blocked_by": [
-        "execution-authorization",
-        "active-release"
-      ],
+      "status": "claimed",
+      "blocked_by": [],
       "workstream": "baseline/pin",
       "write_scope": [
         "spec/baseline/pin.md",
         "tests/acceptance/BR-001/"
       ],
       "concurrency_group": "scope/baseline",
-      "claim": null,
+      "claim": {
+        "owner_role": "reference-maintainer",
+        "epoch": 1,
+        "expires_at_utc": "2027-01-02T21:15:00Z",
+        "base_sha": "4869af51add89365fd9bcd7cc6392fe22dee946a",
+        "branch": "r1/br-001-reference",
+        "concurrency_group": "scope/baseline",
+        "write_scope": [
+          "spec/baseline/pin.md",
+          "tests/acceptance/BR-001/"
+        ]
+      },
       "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/2",
       "acceptance": {
         "cases": [
@@ -108,7 +119,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-001"
       ],
       "workstream": "baseline/rights",
@@ -149,7 +159,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-001"
       ],
       "workstream": "baseline/surfaces",
@@ -189,7 +198,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-001"
       ],
       "workstream": "baseline/suites",
@@ -232,7 +240,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-001"
       ],
       "workstream": "baseline/targets",
@@ -273,7 +280,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-002",
         "BR-004",
         "BR-005"
@@ -318,7 +324,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-003",
         "BR-004",
         "BR-005"
@@ -366,7 +371,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-006",
         "BR-007"
       ],
@@ -412,7 +416,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-002",
         "BR-005"
       ],
@@ -459,7 +462,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-007"
       ],
       "workstream": "core/mission",
@@ -503,7 +505,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-010"
       ],
       "workstream": "core/policy",
@@ -550,7 +551,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-010",
         "BR-011"
       ],
@@ -596,7 +596,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-010",
         "BR-011"
       ],
@@ -644,7 +643,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-008",
         "BR-009",
         "BR-010"
@@ -687,7 +685,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-014"
       ],
       "workstream": "session/migrations",
@@ -730,7 +727,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-014"
       ],
       "workstream": "session/tree",
@@ -775,7 +771,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-014",
         "BR-011"
       ],
@@ -818,7 +813,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-015",
         "BR-016",
         "BR-017"
@@ -870,7 +864,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-008",
         "BR-009",
         "BR-011"
@@ -912,7 +905,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-019"
       ],
       "workstream": "config/settings",
@@ -957,7 +949,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-019",
         "BR-011"
       ],
@@ -1004,7 +995,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-008",
         "BR-009",
         "BR-019"
@@ -1048,7 +1038,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-022",
         "BR-014",
         "BR-012"
@@ -1097,7 +1086,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-010",
         "BR-012",
         "BR-014"
@@ -1145,7 +1133,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-024"
       ],
       "workstream": "runtime/queue",
@@ -1190,7 +1177,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-025",
         "BR-012"
       ],
@@ -1234,7 +1220,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-015",
         "BR-017",
         "BR-024"
@@ -1280,7 +1265,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-016",
         "BR-025",
         "BR-027"
@@ -1338,7 +1322,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-013",
         "BR-019",
         "BR-024"
@@ -1396,7 +1379,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-029",
         "BR-012"
       ],
@@ -1442,7 +1424,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-029",
         "BR-009"
       ],
@@ -1487,7 +1468,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-031",
         "BR-017"
       ],
@@ -1529,7 +1509,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-031",
         "BR-012"
       ],
@@ -1571,7 +1550,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-031",
         "BR-002"
       ],
@@ -1613,7 +1591,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-032",
         "BR-029"
       ],
@@ -1658,7 +1635,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-035",
         "BR-030",
         "BR-012"
@@ -1702,7 +1678,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-029",
         "BR-030",
         "BR-031"
@@ -1750,7 +1725,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-037",
         "BR-026"
       ],
@@ -1792,7 +1766,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-038",
         "BR-029"
       ],
@@ -1835,7 +1808,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-038",
         "BR-029"
       ],
@@ -1878,7 +1850,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-039",
         "BR-040",
         "BR-026"
@@ -1921,7 +1892,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-032",
         "BR-029"
       ],
@@ -1963,7 +1933,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-042",
         "BR-036"
       ],
@@ -2005,7 +1974,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-029",
         "BR-038"
       ],
@@ -2048,7 +2016,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-031",
         "BR-030"
       ],
@@ -2093,7 +2060,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-045",
         "BR-036"
       ],
@@ -2135,7 +2101,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-046",
         "BR-013"
       ],
@@ -2177,7 +2142,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-046",
         "BR-013"
       ],
@@ -2220,7 +2184,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-046",
         "BR-030",
         "BR-012"
@@ -2265,7 +2228,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-023",
         "BR-024",
         "BR-036",
@@ -2309,7 +2271,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-012",
         "BR-019",
         "BR-024"
@@ -2356,7 +2317,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-051",
         "BR-030"
       ],
@@ -2398,7 +2358,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-052",
         "BR-025"
       ],
@@ -2443,7 +2402,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-053",
         "BR-026",
         "BR-027"
@@ -2488,7 +2446,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-008",
         "BR-022",
         "BR-024"
@@ -2533,7 +2490,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-055",
         "BR-025",
         "BR-028"
@@ -2580,7 +2536,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-056",
         "BR-029",
         "BR-030"
@@ -2630,7 +2585,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-056",
         "BR-057"
       ],
@@ -2672,7 +2626,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-055",
         "BR-016",
         "BR-030"
@@ -2716,7 +2669,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-059",
         "BR-025",
         "BR-032"
@@ -2760,7 +2712,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-013",
         "BR-019",
         "BR-038"
@@ -2804,7 +2755,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-061",
         "BR-029",
         "BR-030"
@@ -2849,7 +2799,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-021",
         "BR-029",
         "BR-030"
@@ -2893,7 +2842,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-063",
         "BR-040",
         "BR-057"
@@ -2938,7 +2886,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-063",
         "BR-002",
         "BR-021"
@@ -2983,7 +2930,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-028",
         "BR-030",
         "BR-021"
@@ -3027,7 +2973,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-066",
         "BR-054",
         "BR-026"
@@ -3072,7 +3017,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-021",
         "BR-045",
         "BR-052",
@@ -3119,7 +3063,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-068",
         "BR-025",
         "BR-028"
@@ -3163,7 +3106,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-069",
         "BR-046",
         "BR-049"
@@ -3207,7 +3149,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-067",
         "BR-069",
         "BR-002"
@@ -3251,7 +3192,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-017",
         "BR-032",
         "BR-029"
@@ -3295,7 +3235,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-072",
         "BR-052",
         "BR-013"
@@ -3339,7 +3278,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-029",
         "BR-030",
         "BR-038"
@@ -3383,7 +3321,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-030",
         "BR-029",
         "BR-005"
@@ -3427,7 +3364,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-052",
         "BR-041",
         "BR-017"
@@ -3471,7 +3407,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-076",
         "BR-057",
         "BR-030"
@@ -3515,7 +3450,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-014",
         "BR-019",
         "BR-030"
@@ -3559,7 +3493,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-078",
         "BR-065",
         "BR-052"
@@ -3604,7 +3537,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-022",
         "BR-021",
         "BR-025"
@@ -3649,7 +3581,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-080",
         "BR-066",
         "BR-069",
@@ -3700,7 +3631,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-081",
         "BR-075"
       ],
@@ -3743,7 +3673,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-018",
         "BR-030",
         "BR-013"
@@ -3787,7 +3716,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-083",
         "BR-038",
         "BR-026"
@@ -3831,7 +3759,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-019",
         "BR-014",
         "BR-054"
@@ -3876,7 +3803,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-022",
         "BR-019",
         "BR-002",
@@ -3921,7 +3847,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-003",
         "BR-011",
         "BR-030"
@@ -3965,7 +3890,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-022",
         "BR-009",
         "BR-002",
@@ -4019,7 +3943,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-003",
         "BR-080",
         "BR-065",
@@ -4065,7 +3988,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-050",
         "BR-008",
         "BR-054"
@@ -4109,7 +4031,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-009",
         "BR-007"
       ],
@@ -4154,7 +4075,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-091",
         "BR-008"
       ],
@@ -4199,7 +4119,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-091",
         "BR-002"
       ],
@@ -4242,7 +4161,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-092",
         "BR-093"
       ],
@@ -4285,7 +4203,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-092",
         "BR-093"
       ],
@@ -4329,7 +4246,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-088",
         "BR-091",
         "BR-093"
@@ -4380,7 +4296,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-096",
         "BR-008"
       ],
@@ -4425,7 +4340,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-097",
         "BR-082",
         "BR-089",
@@ -4470,7 +4384,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-097",
         "BR-082",
         "BR-089",
@@ -4515,7 +4428,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-097",
         "BR-082",
         "BR-089",
@@ -4560,7 +4472,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-097",
         "BR-082",
         "BR-089",
@@ -4605,7 +4516,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-097",
         "BR-082",
         "BR-089",
@@ -4650,7 +4560,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-097",
         "BR-082",
         "BR-089",
@@ -4696,7 +4605,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-097",
         "BR-082",
         "BR-089",
@@ -4742,7 +4650,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-097",
         "BR-082",
         "BR-089",
@@ -4811,7 +4718,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-020",
         "BR-033",
         "BR-034",
@@ -4880,7 +4786,6 @@
       "status": "blocked",
       "blocked_by": [
         "execution-authorization",
-        "active-release",
         "BR-106"
       ],
       "workstream": "validation/r1",

@@ -2,7 +2,7 @@
 
 [Live tracker](https://github.com/YosemiteCrew/Bridge/issues/1) · [152 linked issues](docs/BACKLOG.json) · [Dependency order](docs/EXECUTION.md)
 
-**Planning only.** 150 engineering and quality slices, one independent publication review and one tracking issue. All implementation and activation work is on hold. IDs are stable across migrations. Use each verified issue URL in the backlog. Recheck its marker before editing.
+**R1 reference freeze.** 150 engineering and quality slices, one independent publication review and one tracking issue. Only BR-001 is reserved. All later implementation and product workflows remain on hold. IDs are stable across migrations. Use each verified issue URL in the backlog. Recheck its marker before editing.
 
 ## Sequence
 
@@ -37,4 +37,4 @@ See [QA](docs/QA.md), [decision gates](docs/RELEASE-GATES.md) and the [source an
 
 ## Selection and ownership
 
-Read [execution waves](docs/EXECUTION.md), the [structured backlog](docs/BACKLOG.json) and [claim rules](AGENTS.md) before selecting any item. No execution is enabled.
+Read [execution waves](docs/EXECUTION.md), the [structured backlog](docs/BACKLOG.json) and [claim rules](AGENTS.md) before selecting any item. See the explicit authorization list and live claim before work. A release selection alone grants no execution rights.
