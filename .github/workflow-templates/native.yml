@@ -1,0 +1,310 @@
+# Staged only. See docs/CI.md for prerequisites and activation gates.
+name: Native verification
+'on':
+  workflow_dispatch:
+    inputs:
+      reviewed_sha:
+        description: Exact reviewed default branch commit
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: bridge-native-verification
+  cancel-in-progress: false
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    environment: candidate-review
+    steps:
+    - name: Require the approved repository, default branch and selected commit
+      shell: bash
+      run: |-
+        set -euo pipefail
+        test "$REPOSITORY" = "YosemiteCrew/Bridge"
+        test "$BRANCH" = "refs/heads/$DEFAULT_BRANCH"
+        test "$REVIEWED" = "$GITHUB_SHA"
+        test "$PROTECTED" = true
+        test "$GITHUB_RUN_ATTEMPT" = 1
+      env:
+        REPOSITORY: ${{ github.repository }}
+        BRANCH: ${{ github.ref }}
+        DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        REVIEWED: ${{ inputs.reviewed_sha }}
+        PROTECTED: ${{ github.ref_protected }}
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      with:
+        ref: ${{ github.sha }}
+        persist-credentials: false
+        fetch-depth: 1
+    - name: Verify approved tool image and inputs
+      shell: bash
+      run: |-
+        set -euo pipefail
+        bridge-ci doctor --profile release --revision "$GITHUB_SHA" --require-included
+    - name: Confirm approved target and gate inventory
+      shell: bash
+      run: |-
+        set -euo pipefail
+        bridge-ci preflight --all-native --require-reviewed-checks --require-licensed-hosts --revision "$GITHUB_SHA"
+  build:
+    runs-on: ${{ matrix.host }}
+    timeout-minutes: 60
+    environment: candidate-review
+    strategy:
+      max-parallel: 2
+      fail-fast: false
+      matrix:
+        include:
+        - target: x86_64-unknown-linux-gnu
+          host: ubuntu-24.04
+        - target: aarch64-unknown-linux-gnu
+          host: ubuntu-24.04-arm
+        - target: x86_64-unknown-linux-musl
+          host: ubuntu-24.04
+        - target: aarch64-unknown-linux-musl
+          host: ubuntu-24.04-arm
+        - target: x86_64-apple-darwin
+          host: macos-15-intel
+        - target: aarch64-apple-darwin
+          host: macos-15
+        - target: x86_64-pc-windows-msvc
+          host: windows-2025
+        - target: aarch64-pc-windows-msvc
+          host: windows-11-arm
+    env:
+      TARGET: ${{ matrix.target }}
+      CARGO_NET_OFFLINE: 'true'
+      CARGO_BUILD_JOBS: '2'
+    needs: preflight
+    steps:
+    - name: Require the approved repository, default branch and selected commit
+      shell: bash
+      run: |-
+        set -euo pipefail
+        test "$REPOSITORY" = "YosemiteCrew/Bridge"
+        test "$BRANCH" = "refs/heads/$DEFAULT_BRANCH"
+        test "$REVIEWED" = "$GITHUB_SHA"
+        test "$PROTECTED" = true
+        test "$GITHUB_RUN_ATTEMPT" = 1
+      env:
+        REPOSITORY: ${{ github.repository }}
+        BRANCH: ${{ github.ref }}
+        DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        REVIEWED: ${{ inputs.reviewed_sha }}
+        PROTECTED: ${{ github.ref_protected }}
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      with:
+        ref: ${{ github.sha }}
+        persist-credentials: false
+        fetch-depth: 1
+    - name: Verify approved tool image and inputs
+      shell: bash
+      run: |-
+        set -euo pipefail
+        bridge-ci doctor --profile native --revision "$GITHUB_SHA" --require-included
+    - name: Build locked native product and assemble candidate
+      shell: bash
+      run: |-
+        set -euo pipefail
+        bridge-ci host --require-native "$TARGET" --check-toolchain
+        cargo build --frozen --release --target "$TARGET" -p bridge
+        cargo test --frozen --release --target "$TARGET" -p bridge
+        bridge-ci package --target "$TARGET" --revision "$GITHUB_SHA" --notices --sbom --require-approved-signatures --output out
+        test -s out/bundle.tar
+        test -s out/manifest.json
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: bundle-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.target }}
+        path: out/
+        retention-days: 3
+        if-no-files-found: error
+        overwrite: false
+  verify:
+    runs-on: ${{ matrix.host }}
+    timeout-minutes: 40
+    strategy:
+      max-parallel: 2
+      fail-fast: false
+      matrix:
+        include:
+        - target: x86_64-unknown-linux-gnu
+          host: ubuntu-24.04
+        - target: aarch64-unknown-linux-gnu
+          host: ubuntu-24.04-arm
+        - target: x86_64-unknown-linux-musl
+          host: ubuntu-24.04
+        - target: aarch64-unknown-linux-musl
+          host: ubuntu-24.04-arm
+        - target: x86_64-apple-darwin
+          host: macos-15-intel
+        - target: aarch64-apple-darwin
+          host: macos-15
+        - target: x86_64-pc-windows-msvc
+          host: windows-2025
+        - target: aarch64-pc-windows-msvc
+          host: windows-11-arm
+    env:
+      TARGET: ${{ matrix.target }}
+      CARGO_NET_OFFLINE: 'true'
+      CARGO_BUILD_JOBS: '2'
+    needs: build
+    environment: independent-verification
+    steps:
+    - name: Require the approved repository, default branch and selected commit
+      shell: bash
+      run: |-
+        set -euo pipefail
+        test "$REPOSITORY" = "YosemiteCrew/Bridge"
+        test "$BRANCH" = "refs/heads/$DEFAULT_BRANCH"
+        test "$REVIEWED" = "$GITHUB_SHA"
+        test "$PROTECTED" = true
+        test "$GITHUB_RUN_ATTEMPT" = 1
+      env:
+        REPOSITORY: ${{ github.repository }}
+        BRANCH: ${{ github.ref }}
+        DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        REVIEWED: ${{ inputs.reviewed_sha }}
+        PROTECTED: ${{ github.ref_protected }}
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: bundle-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.target }}
+        path: candidate
+        digest-mismatch: error
+    - name: Verify with independent installed verifier on a fresh host
+      shell: bash
+      run: |-
+        set -euo pipefail
+        bridge-ci doctor --profile clean-host --require-included --revision "$GITHUB_SHA"
+        bridge-ci verify --input candidate --revision "$GITHUB_SHA" --target "$TARGET" --signature --sbom --no-rebuild
+        bridge-ci installer --input candidate --target "$TARGET" --fresh --upgrade --offline --rollback --uninstall --output receipt.json
+        test -s receipt.json
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: receipt-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.target }}
+        path: receipt.json
+        retention-days: 3
+        if-no-files-found: error
+        overwrite: false
+  attest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    environment: provenance-review
+    needs: verify
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+    - name: Require the approved repository, default branch and selected commit
+      shell: bash
+      run: |-
+        set -euo pipefail
+        test "$REPOSITORY" = "YosemiteCrew/Bridge"
+        test "$BRANCH" = "refs/heads/$DEFAULT_BRANCH"
+        test "$REVIEWED" = "$GITHUB_SHA"
+        test "$PROTECTED" = true
+        test "$GITHUB_RUN_ATTEMPT" = 1
+      env:
+        REPOSITORY: ${{ github.repository }}
+        BRANCH: ${{ github.ref }}
+        DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        REVIEWED: ${{ inputs.reviewed_sha }}
+        PROTECTED: ${{ github.ref_protected }}
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: bundle-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-x86_64-unknown-linux-gnu
+        path: verified/x86_64-unknown-linux-gnu
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: receipt-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-x86_64-unknown-linux-gnu
+        path: verified/x86_64-unknown-linux-gnu
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: bundle-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-aarch64-unknown-linux-gnu
+        path: verified/aarch64-unknown-linux-gnu
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: receipt-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-aarch64-unknown-linux-gnu
+        path: verified/aarch64-unknown-linux-gnu
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: bundle-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-x86_64-unknown-linux-musl
+        path: verified/x86_64-unknown-linux-musl
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: receipt-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-x86_64-unknown-linux-musl
+        path: verified/x86_64-unknown-linux-musl
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: bundle-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-aarch64-unknown-linux-musl
+        path: verified/aarch64-unknown-linux-musl
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: receipt-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-aarch64-unknown-linux-musl
+        path: verified/aarch64-unknown-linux-musl
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: bundle-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-x86_64-apple-darwin
+        path: verified/x86_64-apple-darwin
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: receipt-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-x86_64-apple-darwin
+        path: verified/x86_64-apple-darwin
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: bundle-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-aarch64-apple-darwin
+        path: verified/aarch64-apple-darwin
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: receipt-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-aarch64-apple-darwin
+        path: verified/aarch64-apple-darwin
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: bundle-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-x86_64-pc-windows-msvc
+        path: verified/x86_64-pc-windows-msvc
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: receipt-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-x86_64-pc-windows-msvc
+        path: verified/x86_64-pc-windows-msvc
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: bundle-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-aarch64-pc-windows-msvc
+        path: verified/aarch64-pc-windows-msvc
+        digest-mismatch: error
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: receipt-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}-aarch64-pc-windows-msvc
+        path: verified/aarch64-pc-windows-msvc
+        digest-mismatch: error
+    - name: Join all subjects to signed independent receipts
+      shell: bash
+      run: |-
+        set -euo pipefail
+        bridge-ci subjects --root verified --revision "$GITHUB_SHA" --require-eight --output SHA256SUMS
+        test -s SHA256SUMS
+    - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6
+      with:
+        subject-checksums: SHA256SUMS
+        push-to-registry: false
+        create-storage-record: false
+    - name: Check attestation identity and evidence coverage
+      shell: bash
+      run: |-
+        set -euo pipefail
+        bridge-ci provenance --verify --subjects SHA256SUMS --revision "$GITHUB_SHA" --require-approved-issuer

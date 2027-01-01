@@ -1,0 +1,123 @@
+# Staged only. See docs/CI.md for prerequisites and activation gates.
+name: Sonar review
+'on':
+  workflow_dispatch:
+    inputs:
+      reviewed_sha:
+        description: Exact reviewed default branch commit
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: bridge-sonar-review
+  cancel-in-progress: false
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    environment: candidate-review
+    env:
+      CARGO_HOME: ${{ github.workspace }}/.ci-cargo
+      CARGO_NET_OFFLINE: 'true'
+      CARGO_BUILD_JOBS: '2'
+      RUST_BACKTRACE: '0'
+    steps:
+    - name: Require the approved repository, default branch and selected commit
+      shell: bash
+      run: |-
+        set -euo pipefail
+        test "$REPOSITORY" = "YosemiteCrew/Bridge"
+        test "$BRANCH" = "refs/heads/$DEFAULT_BRANCH"
+        test "$REVIEWED" = "$GITHUB_SHA"
+        test "$PROTECTED" = true
+        test "$GITHUB_RUN_ATTEMPT" = 1
+      env:
+        REPOSITORY: ${{ github.repository }}
+        BRANCH: ${{ github.ref }}
+        DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        REVIEWED: ${{ inputs.reviewed_sha }}
+        PROTECTED: ${{ github.ref_protected }}
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      with:
+        ref: ${{ github.sha }}
+        persist-credentials: false
+        fetch-depth: 1
+    - name: Verify approved tool image and inputs
+      shell: bash
+      run: |-
+        set -euo pipefail
+        bridge-ci doctor --profile coverage --revision "$GITHUB_SHA" --require-included
+    - name: Produce and inspect LCOV
+      shell: bash
+      run: |-
+        set -euo pipefail
+        mkdir -p evidence
+        cargo llvm-cov --locked --workspace --lcov --output-path evidence/rust.info
+        test -s evidence/rust.info
+        bridge-ci coverage --lcov evidence/rust.info --enforce-policy --redact
+        cargo clippy --frozen --workspace --all-targets --message-format=json -- -D warnings > evidence/clippy.json
+        test -s evidence/clippy.json
+        bridge-ci sonar-inputs --verify-redacted --revision "$GITHUB_SHA" --path evidence
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: rust-lcov-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |-
+          evidence/rust.info
+          evidence/clippy.json
+        retention-days: 3
+        if-no-files-found: error
+        overwrite: false
+  scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    needs: measure
+    environment: sonar-review
+    env:
+      SONAR_HOST_URL: ${{ vars.SONAR_HOST_URL }}
+    steps:
+    - name: Require the approved repository, default branch and selected commit
+      shell: bash
+      run: |-
+        set -euo pipefail
+        test "$REPOSITORY" = "YosemiteCrew/Bridge"
+        test "$BRANCH" = "refs/heads/$DEFAULT_BRANCH"
+        test "$REVIEWED" = "$GITHUB_SHA"
+        test "$PROTECTED" = true
+        test "$GITHUB_RUN_ATTEMPT" = 1
+      env:
+        REPOSITORY: ${{ github.repository }}
+        BRANCH: ${{ github.ref }}
+        DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        REVIEWED: ${{ inputs.reviewed_sha }}
+        PROTECTED: ${{ github.ref_protected }}
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      with:
+        ref: ${{ github.sha }}
+        persist-credentials: false
+        fetch-depth: 0
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+      with:
+        name: rust-lcov-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+        path: evidence
+        digest-mismatch: error
+    - name: Check trusted server, project and source mapping
+      shell: bash
+      run: |-
+        set -euo pipefail
+        test -s evidence/rust.info
+        test -n "$SONAR_HOST_URL"
+        bridge-ci sonar-policy --require-approved-origin --check-project --require-lcov evidence/rust.info --forbid-build-hooks
+        test -s evidence/clippy.json
+    - uses: SonarSource/sonarqube-scan-action@c7ee0f9df90b7aa20e8dcf9695dcfe2e7da5b4f2
+      with:
+        scannerVersion: 8.0.1.6346
+        skipSignatureVerification: false
+        args: -Dsonar.rust.lcov.reportPaths=evidence/rust.info -Dsonar.qualitygate.wait=true -Dsonar.qualitygate.timeout=300 -Dsonar.rust.clippyReport.reportPaths=evidence/clippy.json
+      env:
+        SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+    - name: Verify the gate for this exact revision
+      shell: bash
+      run: |-
+        set -euo pipefail
+        bridge-ci sonar-receipt --revision "$GITHUB_SHA" --require-passed --require-rust-measures --require-clippy-import

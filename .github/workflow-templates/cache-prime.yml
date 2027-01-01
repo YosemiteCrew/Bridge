@@ -1,0 +1,68 @@
+# Staged only. See docs/CI.md for prerequisites and activation gates.
+name: Cargo cache prime
+'on':
+  workflow_dispatch:
+    inputs:
+      reviewed_sha:
+        description: Exact reviewed default branch commit
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: bridge-cargo-cache-prime
+  cancel-in-progress: false
+jobs:
+  populate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    environment: candidate-review
+    steps:
+    - name: Require the approved repository, default branch and selected commit
+      shell: bash
+      run: |-
+        set -euo pipefail
+        test "$REPOSITORY" = "YosemiteCrew/Bridge"
+        test "$BRANCH" = "refs/heads/$DEFAULT_BRANCH"
+        test "$REVIEWED" = "$GITHUB_SHA"
+        test "$PROTECTED" = true
+        test "$GITHUB_RUN_ATTEMPT" = 1
+      env:
+        REPOSITORY: ${{ github.repository }}
+        BRANCH: ${{ github.ref }}
+        DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        REVIEWED: ${{ inputs.reviewed_sha }}
+        PROTECTED: ${{ github.ref_protected }}
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      with:
+        ref: ${{ github.sha }}
+        persist-credentials: false
+        fetch-depth: 1
+    - name: Fail closed on missing workspace
+      shell: bash
+      run: |-
+        set -euo pipefail
+        for f in Cargo.toml Cargo.lock rust-toolchain.toml ci/toolchain.lock .cargo/config.toml; do test -s "$f"; done
+        bridge-ci doctor --profile rust --revision "$GITHUB_SHA" --require-included
+    - uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25
+      with:
+        key: cargo-archives-v1-${{ runner.os }}-${{ runner.arch }}-x86_64-unknown-linux-gnu-${{ hashFiles('rust-toolchain.toml', 'Cargo.lock', '.cargo/config.toml',
+          'ci/toolchain.lock') }}
+        path: .ci-cargo/registry/cache
+      id: prior
+    - name: Import only verified dependency archives
+      shell: bash
+      run: |-
+        set -euo pipefail
+        bridge-ci dependencies --verify-locked --offline --archives-only
+    - uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25
+      with:
+        key: cargo-archives-v1-${{ runner.os }}-${{ runner.arch }}-x86_64-unknown-linux-gnu-${{ hashFiles('rust-toolchain.toml', 'Cargo.lock', '.cargo/config.toml',
+          'ci/toolchain.lock') }}
+        path: .ci-cargo/registry/cache
+      if: ${{ steps.prior.outputs.cache-hit != 'true' }}
+env:
+  CARGO_HOME: ${{ github.workspace }}/.ci-cargo
+  CARGO_NET_OFFLINE: 'true'
+  CARGO_BUILD_JOBS: '2'
+  RUST_BACKTRACE: '0'

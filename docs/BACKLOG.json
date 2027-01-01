@@ -1,0 +1,7162 @@
+{
+  "schema_version": 1,
+  "active_release": null,
+  "execution_enabled": false,
+  "tracker": "BR-000",
+  "owner_gate": "BR-151",
+  "priority_order": [
+    "P0",
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "tie_break": [
+    "wave",
+    "id"
+  ],
+  "allowed_states": [
+    "ready",
+    "blocked",
+    "planned",
+    "done",
+    "claimed"
+  ],
+  "items": [
+    {
+      "id": "BR-000",
+      "title": "[BR-000] Track Bridge releases and independent publication review",
+      "milestone": "TRACKER",
+      "release": "TRACKER",
+      "priority": "P0",
+      "depends_on": [],
+      "dependents": [],
+      "wave": 0,
+      "status": "planned",
+      "blocked_by": [],
+      "workstream": "tracker/index",
+      "write_scope": [],
+      "concurrency_group": null,
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [],
+        "receipt": null,
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "ROADMAP.md"
+    },
+    {
+      "id": "BR-001",
+      "title": "[BR-001] Freeze the public reference and comparison rules",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [],
+      "dependents": [
+        "BR-002",
+        "BR-003",
+        "BR-004",
+        "BR-005"
+      ],
+      "wave": 1,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release"
+      ],
+      "workstream": "baseline/pin",
+      "write_scope": [
+        "spec/baseline/pin.md",
+        "tests/acceptance/BR-001/"
+      ],
+      "concurrency_group": "scope/baseline",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-001-P",
+          "BR-001-N",
+          "BR-001-R"
+        ],
+        "receipt": "BR-001/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-001"
+    },
+    {
+      "id": "BR-002",
+      "title": "[BR-002] Build a component rights and attribution ledger",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-001"
+      ],
+      "dependents": [
+        "BR-006",
+        "BR-009",
+        "BR-034",
+        "BR-065",
+        "BR-071",
+        "BR-086",
+        "BR-088",
+        "BR-093"
+      ],
+      "wave": 2,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-001"
+      ],
+      "workstream": "baseline/rights",
+      "write_scope": [
+        "spec/baseline/rights.md",
+        "tests/acceptance/BR-002/"
+      ],
+      "concurrency_group": "scope/baseline",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-002-P",
+          "BR-002-N",
+          "BR-002-R"
+        ],
+        "receipt": "BR-002/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-002"
+    },
+    {
+      "id": "BR-003",
+      "title": "[BR-003] Inventory public entry points and conditional registrations",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-001"
+      ],
+      "dependents": [
+        "BR-007",
+        "BR-087",
+        "BR-089"
+      ],
+      "wave": 2,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-001"
+      ],
+      "workstream": "baseline/surfaces",
+      "write_scope": [
+        "spec/baseline/surfaces.md",
+        "tests/acceptance/BR-003/"
+      ],
+      "concurrency_group": "scope/baseline",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-003-P",
+          "BR-003-N",
+          "BR-003-R"
+        ],
+        "receipt": "BR-003/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-003"
+    },
+    {
+      "id": "BR-004",
+      "title": "[BR-004] Reconcile all fixture and test selectors",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-001"
+      ],
+      "dependents": [
+        "BR-006",
+        "BR-007"
+      ],
+      "wave": 2,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-001"
+      ],
+      "workstream": "baseline/suites",
+      "write_scope": [
+        "spec/baseline/suites.md",
+        "tests/acceptance/BR-004/"
+      ],
+      "concurrency_group": "scope/baseline",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-004-P",
+          "BR-004-N",
+          "BR-004-R"
+        ],
+        "receipt": "BR-004/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-004"
+    },
+    {
+      "id": "BR-005",
+      "title": "[BR-005] Define the target and channel matrix",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-001"
+      ],
+      "dependents": [
+        "BR-006",
+        "BR-007",
+        "BR-009",
+        "BR-075",
+        "BR-088"
+      ],
+      "wave": 2,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-001"
+      ],
+      "workstream": "baseline/targets",
+      "write_scope": [
+        "spec/baseline/targets.md",
+        "tests/acceptance/BR-005/"
+      ],
+      "concurrency_group": "scope/baseline",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-005-P",
+          "BR-005-N",
+          "BR-005-R"
+        ],
+        "receipt": "BR-005/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-005"
+    },
+    {
+      "id": "BR-006",
+      "title": "[BR-006] Prepare a hermetic comparison laboratory",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-002",
+        "BR-004",
+        "BR-005"
+      ],
+      "dependents": [
+        "BR-008"
+      ],
+      "wave": 3,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-002",
+        "BR-004",
+        "BR-005"
+      ],
+      "workstream": "qa/reference",
+      "write_scope": [
+        "spec/qa/reference.md",
+        "tests/acceptance/BR-006/"
+      ],
+      "concurrency_group": "scope/qa",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-006-P",
+          "BR-006-N",
+          "BR-006-R"
+        ],
+        "receipt": "BR-006/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-006"
+    },
+    {
+      "id": "BR-007",
+      "title": "[BR-007] Freeze the parity requirement graph",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-003",
+        "BR-004",
+        "BR-005"
+      ],
+      "dependents": [
+        "BR-008",
+        "BR-010",
+        "BR-091"
+      ],
+      "wave": 3,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-003",
+        "BR-004",
+        "BR-005"
+      ],
+      "workstream": "qa/coverage",
+      "write_scope": [
+        "spec/qa/coverage.md",
+        "tests/acceptance/BR-007/"
+      ],
+      "concurrency_group": "scope/qa",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-007-P",
+          "BR-007-N",
+          "BR-007-R"
+        ],
+        "receipt": "BR-007/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-007"
+    },
+    {
+      "id": "BR-008",
+      "title": "[BR-008] Define golden evidence and differential reporting",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-006",
+        "BR-007"
+      ],
+      "dependents": [
+        "BR-014",
+        "BR-019",
+        "BR-022",
+        "BR-055",
+        "BR-090",
+        "BR-092",
+        "BR-097"
+      ],
+      "wave": 4,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-006",
+        "BR-007"
+      ],
+      "workstream": "qa/oracles",
+      "write_scope": [
+        "spec/qa/oracles.md",
+        "tests/acceptance/BR-008/"
+      ],
+      "concurrency_group": "scope/qa",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-008-P",
+          "BR-008-N",
+          "BR-008-R"
+        ],
+        "receipt": "BR-008/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-008"
+    },
+    {
+      "id": "BR-009",
+      "title": "[BR-009] Lock the Rust dependency and build boundary",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-002",
+        "BR-005"
+      ],
+      "dependents": [
+        "BR-014",
+        "BR-019",
+        "BR-022",
+        "BR-031",
+        "BR-088",
+        "BR-091"
+      ],
+      "wave": 3,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-002",
+        "BR-005"
+      ],
+      "workstream": "runtime/build",
+      "write_scope": [
+        "spec/runtime/build.md",
+        "tests/acceptance/BR-009/",
+        "Cargo.toml",
+        "Cargo.lock",
+        "rust-toolchain.toml"
+      ],
+      "concurrency_group": "scope/runtime",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-009-P",
+          "BR-009-N",
+          "BR-009-R"
+        ],
+        "receipt": "BR-009/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-009"
+    },
+    {
+      "id": "BR-010",
+      "title": "[BR-010] Specify the mission and event lifecycle",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-007"
+      ],
+      "dependents": [
+        "BR-011",
+        "BR-012",
+        "BR-013",
+        "BR-014",
+        "BR-024"
+      ],
+      "wave": 4,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-007"
+      ],
+      "workstream": "core/mission",
+      "write_scope": [
+        "spec/core/mission.md",
+        "tests/acceptance/BR-010/"
+      ],
+      "concurrency_group": "scope/core",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-010-P",
+          "BR-010-N",
+          "BR-010-R"
+        ],
+        "receipt": "BR-010/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-010"
+    },
+    {
+      "id": "BR-011",
+      "title": "[BR-011] Define permission and consent decisions",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-010"
+      ],
+      "dependents": [
+        "BR-012",
+        "BR-013",
+        "BR-017",
+        "BR-019",
+        "BR-021",
+        "BR-087"
+      ],
+      "wave": 5,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-010"
+      ],
+      "workstream": "core/policy",
+      "write_scope": [
+        "spec/core/policy.md",
+        "tests/acceptance/BR-011/"
+      ],
+      "concurrency_group": "scope/core",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-011-P",
+          "BR-011-N",
+          "BR-011-R"
+        ],
+        "receipt": "BR-011/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-011"
+    },
+    {
+      "id": "BR-012",
+      "title": "[BR-012] Define execution eligibility and cost boundaries",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-010",
+        "BR-011"
+      ],
+      "dependents": [
+        "BR-023",
+        "BR-024",
+        "BR-026",
+        "BR-030",
+        "BR-033",
+        "BR-036",
+        "BR-049",
+        "BR-051"
+      ],
+      "wave": 6,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-010",
+        "BR-011"
+      ],
+      "workstream": "core/routing",
+      "write_scope": [
+        "spec/core/routing.md",
+        "tests/acceptance/BR-012/"
+      ],
+      "concurrency_group": "scope/core",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-012-P",
+          "BR-012-N",
+          "BR-012-R"
+        ],
+        "receipt": "BR-012/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-012"
+    },
+    {
+      "id": "BR-013",
+      "title": "[BR-013] Define the connector and tool effect contract",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-010",
+        "BR-011"
+      ],
+      "dependents": [
+        "BR-029",
+        "BR-047",
+        "BR-048",
+        "BR-061",
+        "BR-073",
+        "BR-083"
+      ],
+      "wave": 6,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-010",
+        "BR-011"
+      ],
+      "workstream": "core/effects",
+      "write_scope": [
+        "spec/core/effects.md",
+        "tests/acceptance/BR-013/"
+      ],
+      "concurrency_group": "scope/core",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-013-P",
+          "BR-013-N",
+          "BR-013-R"
+        ],
+        "receipt": "BR-013/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-baseline.md#br-013"
+    },
+    {
+      "id": "BR-014",
+      "title": "[BR-014] Implement durable session records and recovery",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-008",
+        "BR-009",
+        "BR-010"
+      ],
+      "dependents": [
+        "BR-015",
+        "BR-016",
+        "BR-017",
+        "BR-023",
+        "BR-024",
+        "BR-078",
+        "BR-085"
+      ],
+      "wave": 5,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-008",
+        "BR-009",
+        "BR-010"
+      ],
+      "workstream": "session/journal",
+      "write_scope": [
+        "spec/session/journal.md",
+        "tests/acceptance/BR-014/",
+        "crates/bridge-session/src/journal.rs"
+      ],
+      "concurrency_group": "scope/session",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-014-P",
+          "BR-014-N",
+          "BR-014-R"
+        ],
+        "receipt": "BR-014/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-014"
+    },
+    {
+      "id": "BR-015",
+      "title": "[BR-015] Import and migrate session copies",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-014"
+      ],
+      "dependents": [
+        "BR-018",
+        "BR-027"
+      ],
+      "wave": 6,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-014"
+      ],
+      "workstream": "session/migrations",
+      "write_scope": [
+        "spec/session/migrations.md",
+        "tests/acceptance/BR-015/",
+        "crates/bridge-session/src/migrations.rs"
+      ],
+      "concurrency_group": "scope/session",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-015-P",
+          "BR-015-N",
+          "BR-015-R"
+        ],
+        "receipt": "BR-015/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-015"
+    },
+    {
+      "id": "BR-016",
+      "title": "[BR-016] Restore branch, fork and history operations",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-014"
+      ],
+      "dependents": [
+        "BR-018",
+        "BR-028",
+        "BR-050",
+        "BR-059"
+      ],
+      "wave": 6,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-014"
+      ],
+      "workstream": "session/tree",
+      "write_scope": [
+        "spec/session/tree.md",
+        "tests/acceptance/BR-016/",
+        "crates/bridge-session/src/tree.rs"
+      ],
+      "concurrency_group": "scope/session",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-016-P",
+          "BR-016-N",
+          "BR-016-R"
+        ],
+        "receipt": "BR-016/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-016"
+    },
+    {
+      "id": "BR-017",
+      "title": "[BR-017] Separate blob storage from session artifacts",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-014",
+        "BR-011"
+      ],
+      "dependents": [
+        "BR-018",
+        "BR-027",
+        "BR-032",
+        "BR-072",
+        "BR-076"
+      ],
+      "wave": 6,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-014",
+        "BR-011"
+      ],
+      "workstream": "session/artifacts",
+      "write_scope": [
+        "spec/session/artifacts.md",
+        "tests/acceptance/BR-017/",
+        "crates/bridge-session/src/artifacts.rs"
+      ],
+      "concurrency_group": "scope/session",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-017-P",
+          "BR-017-N",
+          "BR-017-R"
+        ],
+        "receipt": "BR-017/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-017"
+    },
+    {
+      "id": "BR-018",
+      "title": "[BR-018] Preserve session maintenance and export",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-015",
+        "BR-016",
+        "BR-017"
+      ],
+      "dependents": [
+        "BR-083"
+      ],
+      "wave": 7,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-015",
+        "BR-016",
+        "BR-017"
+      ],
+      "workstream": "session/transfer",
+      "write_scope": [
+        "spec/session/transfer.md",
+        "tests/acceptance/BR-018/",
+        "crates/bridge-session/src/transfer.rs"
+      ],
+      "concurrency_group": "scope/session",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-018-P",
+          "BR-018-N",
+          "BR-018-R"
+        ],
+        "receipt": "BR-018/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-018"
+    },
+    {
+      "id": "BR-019",
+      "title": "[BR-019] Resolve configuration and workspace trust",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-008",
+        "BR-009",
+        "BR-011"
+      ],
+      "dependents": [
+        "BR-020",
+        "BR-021",
+        "BR-022",
+        "BR-029",
+        "BR-051",
+        "BR-061",
+        "BR-078",
+        "BR-085",
+        "BR-086"
+      ],
+      "wave": 6,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-008",
+        "BR-009",
+        "BR-011"
+      ],
+      "workstream": "config/resolution",
+      "write_scope": [
+        "spec/config/resolution.md",
+        "tests/acceptance/BR-019/",
+        "crates/bridge-config/src/resolution.rs"
+      ],
+      "concurrency_group": "scope/config",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-019-P",
+          "BR-019-N",
+          "BR-019-R"
+        ],
+        "receipt": "BR-019/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-019"
+    },
+    {
+      "id": "BR-020",
+      "title": "[BR-020] Cover setting types, defaults and environment precedence",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-019"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 7,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-019"
+      ],
+      "workstream": "config/settings",
+      "write_scope": [
+        "spec/config/settings.md",
+        "tests/acceptance/BR-020/",
+        "crates/bridge-config/src/settings.rs"
+      ],
+      "concurrency_group": "scope/config",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-020-P",
+          "BR-020-N",
+          "BR-020-R"
+        ],
+        "receipt": "BR-020/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-020"
+    },
+    {
+      "id": "BR-021",
+      "title": "[BR-021] Resolve instructions and discovery sources",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-019",
+        "BR-011"
+      ],
+      "dependents": [
+        "BR-063",
+        "BR-065",
+        "BR-066",
+        "BR-068",
+        "BR-080"
+      ],
+      "wave": 7,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-019",
+        "BR-011"
+      ],
+      "workstream": "config/discovery",
+      "write_scope": [
+        "spec/config/discovery.md",
+        "tests/acceptance/BR-021/",
+        "crates/bridge-config/src/discovery.rs"
+      ],
+      "concurrency_group": "scope/config",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-021-P",
+          "BR-021-N",
+          "BR-021-R"
+        ],
+        "receipt": "BR-021/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-021"
+    },
+    {
+      "id": "BR-022",
+      "title": "[BR-022] Reproduce launch and subcommand dispatch",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-008",
+        "BR-009",
+        "BR-019"
+      ],
+      "dependents": [
+        "BR-023",
+        "BR-055",
+        "BR-080",
+        "BR-086",
+        "BR-088"
+      ],
+      "wave": 7,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-008",
+        "BR-009",
+        "BR-019"
+      ],
+      "workstream": "cli/dispatch",
+      "write_scope": [
+        "spec/cli/dispatch.md",
+        "tests/acceptance/BR-022/",
+        "crates/bridge-cli/src/dispatch.rs"
+      ],
+      "concurrency_group": "scope/cli",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-022-P",
+          "BR-022-N",
+          "BR-022-R"
+        ],
+        "receipt": "BR-022/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-022"
+    },
+    {
+      "id": "BR-023",
+      "title": "[BR-023] Support headless and structured results",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-022",
+        "BR-014",
+        "BR-012"
+      ],
+      "dependents": [
+        "BR-050"
+      ],
+      "wave": 8,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-022",
+        "BR-014",
+        "BR-012"
+      ],
+      "workstream": "cli/print",
+      "write_scope": [
+        "spec/cli/print.md",
+        "tests/acceptance/BR-023/",
+        "crates/bridge-cli/src/print.rs"
+      ],
+      "concurrency_group": "scope/cli",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-023-P",
+          "BR-023-N",
+          "BR-023-R"
+        ],
+        "receipt": "BR-023/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-023"
+    },
+    {
+      "id": "BR-024",
+      "title": "[BR-024] Drive one model turn with a deterministic peer",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-010",
+        "BR-012",
+        "BR-014"
+      ],
+      "dependents": [
+        "BR-025",
+        "BR-027",
+        "BR-029",
+        "BR-050",
+        "BR-051",
+        "BR-055"
+      ],
+      "wave": 7,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-010",
+        "BR-012",
+        "BR-014"
+      ],
+      "workstream": "runtime/turn",
+      "write_scope": [
+        "spec/runtime/turn.md",
+        "tests/acceptance/BR-024/",
+        "crates/bridge-runtime/src/turn.rs"
+      ],
+      "concurrency_group": "scope/runtime",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-024-P",
+          "BR-024-N",
+          "BR-024-R"
+        ],
+        "receipt": "BR-024/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-024"
+    },
+    {
+      "id": "BR-025",
+      "title": "[BR-025] Handle steering, follow-ups and interruption",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-024"
+      ],
+      "dependents": [
+        "BR-026",
+        "BR-028",
+        "BR-053",
+        "BR-056",
+        "BR-060",
+        "BR-069",
+        "BR-080"
+      ],
+      "wave": 8,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-024"
+      ],
+      "workstream": "runtime/queue",
+      "write_scope": [
+        "spec/runtime/queue.md",
+        "tests/acceptance/BR-025/",
+        "crates/bridge-runtime/src/queue.rs"
+      ],
+      "concurrency_group": "scope/runtime",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-025-P",
+          "BR-025-N",
+          "BR-025-R"
+        ],
+        "receipt": "BR-025/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-025"
+    },
+    {
+      "id": "BR-026",
+      "title": "[BR-026] Schedule prompts and settle background work",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-025",
+        "BR-012"
+      ],
+      "dependents": [
+        "BR-038",
+        "BR-041",
+        "BR-054",
+        "BR-067",
+        "BR-084"
+      ],
+      "wave": 9,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-025",
+        "BR-012"
+      ],
+      "workstream": "runtime/schedule",
+      "write_scope": [
+        "spec/runtime/schedule.md",
+        "tests/acceptance/BR-026/",
+        "crates/bridge-runtime/src/schedule.rs"
+      ],
+      "concurrency_group": "scope/runtime",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-026-P",
+          "BR-026-N",
+          "BR-026-R"
+        ],
+        "receipt": "BR-026/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-026"
+    },
+    {
+      "id": "BR-027",
+      "title": "[BR-027] Preserve context and compaction strategies",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-015",
+        "BR-017",
+        "BR-024"
+      ],
+      "dependents": [
+        "BR-028",
+        "BR-054"
+      ],
+      "wave": 8,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-015",
+        "BR-017",
+        "BR-024"
+      ],
+      "workstream": "runtime/context",
+      "write_scope": [
+        "spec/runtime/context.md",
+        "tests/acceptance/BR-027/",
+        "crates/bridge-runtime/src/context.rs"
+      ],
+      "concurrency_group": "scope/runtime",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-027-P",
+          "BR-027-N",
+          "BR-027-R"
+        ],
+        "receipt": "BR-027/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-027"
+    },
+    {
+      "id": "BR-028",
+      "title": "[BR-028] Implement checkpoints and side conversations",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-016",
+        "BR-025",
+        "BR-027"
+      ],
+      "dependents": [
+        "BR-056",
+        "BR-066",
+        "BR-069"
+      ],
+      "wave": 9,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-016",
+        "BR-025",
+        "BR-027"
+      ],
+      "workstream": "runtime/checkpoints",
+      "write_scope": [
+        "spec/runtime/checkpoints.md",
+        "tests/acceptance/BR-028/",
+        "crates/bridge-runtime/src/checkpoints.rs"
+      ],
+      "concurrency_group": "scope/runtime",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-028-P",
+          "BR-028-N",
+          "BR-028-R"
+        ],
+        "receipt": "BR-028/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-028"
+    },
+    {
+      "id": "BR-029",
+      "title": "[BR-029] Build a typed Rust tool broker",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-013",
+        "BR-019",
+        "BR-024"
+      ],
+      "dependents": [
+        "BR-030",
+        "BR-031",
+        "BR-035",
+        "BR-037",
+        "BR-039",
+        "BR-040",
+        "BR-042",
+        "BR-044",
+        "BR-057",
+        "BR-062",
+        "BR-063",
+        "BR-068",
+        "BR-072",
+        "BR-074",
+        "BR-075"
+      ],
+      "wave": 8,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-013",
+        "BR-019",
+        "BR-024"
+      ],
+      "workstream": "runtime/tools",
+      "write_scope": [
+        "spec/runtime/tools.md",
+        "tests/acceptance/BR-029/",
+        "crates/bridge-runtime/src/tools.rs"
+      ],
+      "concurrency_group": "scope/runtime",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-029-P",
+          "BR-029-N",
+          "BR-029-R"
+        ],
+        "receipt": "BR-029/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-029"
+    },
+    {
+      "id": "BR-030",
+      "title": "[BR-030] Enforce approvals and safe secret references",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-029",
+        "BR-012"
+      ],
+      "dependents": [
+        "BR-036",
+        "BR-037",
+        "BR-045",
+        "BR-049",
+        "BR-052",
+        "BR-057",
+        "BR-059",
+        "BR-062",
+        "BR-063",
+        "BR-066",
+        "BR-074",
+        "BR-075",
+        "BR-077",
+        "BR-078",
+        "BR-083",
+        "BR-087"
+      ],
+      "wave": 9,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-029",
+        "BR-012"
+      ],
+      "workstream": "runtime/approvals",
+      "write_scope": [
+        "spec/runtime/approvals.md",
+        "tests/acceptance/BR-030/",
+        "crates/bridge-runtime/src/approvals.rs"
+      ],
+      "concurrency_group": "scope/runtime",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-030-P",
+          "BR-030-N",
+          "BR-030-R"
+        ],
+        "receipt": "BR-030/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-core.md#br-030"
+    },
+    {
+      "id": "BR-031",
+      "title": "[BR-031] Extract filesystem and scan libraries",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-029",
+        "BR-009"
+      ],
+      "dependents": [
+        "BR-032",
+        "BR-033",
+        "BR-034",
+        "BR-037",
+        "BR-045"
+      ],
+      "wave": 9,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-029",
+        "BR-009"
+      ],
+      "workstream": "native/files",
+      "write_scope": [
+        "spec/native/files.md",
+        "tests/acceptance/BR-031/",
+        "crates/bridge-native/src/files.rs"
+      ],
+      "concurrency_group": "scope/native",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-031-P",
+          "BR-031-N",
+          "BR-031-R"
+        ],
+        "receipt": "BR-031/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-031"
+    },
+    {
+      "id": "BR-032",
+      "title": "[BR-032] Restore file read and write semantics",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-031",
+        "BR-017"
+      ],
+      "dependents": [
+        "BR-035",
+        "BR-042",
+        "BR-060",
+        "BR-072"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-031",
+        "BR-017"
+      ],
+      "workstream": "tools/files",
+      "write_scope": [
+        "spec/tools/files.md",
+        "tests/acceptance/BR-032/",
+        "crates/bridge-tools/src/files.rs"
+      ],
+      "concurrency_group": "scope/tools",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-032-P",
+          "BR-032-N",
+          "BR-032-R"
+        ],
+        "receipt": "BR-032/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-032"
+    },
+    {
+      "id": "BR-033",
+      "title": "[BR-033] Match lexical and semantic search",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-031",
+        "BR-012"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-031",
+        "BR-012"
+      ],
+      "workstream": "tools/search",
+      "write_scope": [
+        "spec/tools/search.md",
+        "tests/acceptance/BR-033/",
+        "crates/bridge-tools/src/search.rs"
+      ],
+      "concurrency_group": "scope/tools",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-033-P",
+          "BR-033-N",
+          "BR-033-R"
+        ],
+        "receipt": "BR-033/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-033"
+    },
+    {
+      "id": "BR-034",
+      "title": "[BR-034] Support syntax-aware matching and rewrite",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-031",
+        "BR-002"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-031",
+        "BR-002"
+      ],
+      "workstream": "native/syntax",
+      "write_scope": [
+        "spec/native/syntax.md",
+        "tests/acceptance/BR-034/",
+        "crates/bridge-native/src/syntax.rs"
+      ],
+      "concurrency_group": "scope/native",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-034-P",
+          "BR-034-N",
+          "BR-034-R"
+        ],
+        "receipt": "BR-034/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-034"
+    },
+    {
+      "id": "BR-035",
+      "title": "[BR-035] Port deterministic edit strategies",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-032",
+        "BR-029"
+      ],
+      "dependents": [
+        "BR-036"
+      ],
+      "wave": 11,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-032",
+        "BR-029"
+      ],
+      "workstream": "native/edit",
+      "write_scope": [
+        "spec/native/edit.md",
+        "tests/acceptance/BR-035/",
+        "crates/bridge-native/src/edit.rs"
+      ],
+      "concurrency_group": "scope/native",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-035-P",
+          "BR-035-N",
+          "BR-035-R"
+        ],
+        "receipt": "BR-035/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-035"
+    },
+    {
+      "id": "BR-036",
+      "title": "[BR-036] Stage previews, conflicts and model-assisted edits",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-035",
+        "BR-030",
+        "BR-012"
+      ],
+      "dependents": [
+        "BR-043",
+        "BR-046",
+        "BR-050"
+      ],
+      "wave": 12,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-035",
+        "BR-030",
+        "BR-012"
+      ],
+      "workstream": "tools/preview",
+      "write_scope": [
+        "spec/tools/preview.md",
+        "tests/acceptance/BR-036/",
+        "crates/bridge-tools/src/preview.rs"
+      ],
+      "concurrency_group": "scope/tools",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-036-P",
+          "BR-036-N",
+          "BR-036-R"
+        ],
+        "receipt": "BR-036/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-036"
+    },
+    {
+      "id": "BR-037",
+      "title": "[BR-037] Integrate embedded shell and utility dispatch",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-029",
+        "BR-030",
+        "BR-031"
+      ],
+      "dependents": [
+        "BR-038"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-029",
+        "BR-030",
+        "BR-031"
+      ],
+      "workstream": "native/shell",
+      "write_scope": [
+        "spec/native/shell.md",
+        "tests/acceptance/BR-037/",
+        "crates/bridge-native/src/shell.rs"
+      ],
+      "concurrency_group": "scope/native",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-037-P",
+          "BR-037-N",
+          "BR-037-R"
+        ],
+        "receipt": "BR-037/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-037"
+    },
+    {
+      "id": "BR-038",
+      "title": "[BR-038] Supervise PTYs, jobs and subprocess cleanup",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-037",
+        "BR-026"
+      ],
+      "dependents": [
+        "BR-039",
+        "BR-040",
+        "BR-044",
+        "BR-061",
+        "BR-074",
+        "BR-084"
+      ],
+      "wave": 11,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-037",
+        "BR-026"
+      ],
+      "workstream": "runtime/jobs",
+      "write_scope": [
+        "spec/runtime/jobs.md",
+        "tests/acceptance/BR-038/",
+        "crates/bridge-runtime/src/jobs.rs"
+      ],
+      "concurrency_group": "scope/runtime",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-038-P",
+          "BR-038-N",
+          "BR-038-R"
+        ],
+        "receipt": "BR-038/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-038"
+    },
+    {
+      "id": "BR-039",
+      "title": "[BR-039] Support isolated Python Eval",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-038",
+        "BR-029"
+      ],
+      "dependents": [
+        "BR-041"
+      ],
+      "wave": 12,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-038",
+        "BR-029"
+      ],
+      "workstream": "guests/python",
+      "write_scope": [
+        "spec/guests/python.md",
+        "tests/acceptance/BR-039/",
+        "crates/bridge-guests/src/python.rs"
+      ],
+      "concurrency_group": "scope/guests",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-039-P",
+          "BR-039-N",
+          "BR-039-R"
+        ],
+        "receipt": "BR-039/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-039"
+    },
+    {
+      "id": "BR-040",
+      "title": "[BR-040] Support isolated JavaScript Eval",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-038",
+        "BR-029"
+      ],
+      "dependents": [
+        "BR-041",
+        "BR-064"
+      ],
+      "wave": 12,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-038",
+        "BR-029"
+      ],
+      "workstream": "guests/javascript",
+      "write_scope": [
+        "spec/guests/javascript.md",
+        "tests/acceptance/BR-040/",
+        "crates/bridge-guests/src/javascript.rs"
+      ],
+      "concurrency_group": "scope/guests",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-040-P",
+          "BR-040-N",
+          "BR-040-R"
+        ],
+        "receipt": "BR-040/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-040"
+    },
+    {
+      "id": "BR-041",
+      "title": "[BR-041] Align cross-language helper behavior",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-039",
+        "BR-040",
+        "BR-026"
+      ],
+      "dependents": [
+        "BR-076"
+      ],
+      "wave": 13,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-039",
+        "BR-040",
+        "BR-026"
+      ],
+      "workstream": "guests/helpers",
+      "write_scope": [
+        "spec/guests/helpers.md",
+        "tests/acceptance/BR-041/",
+        "crates/bridge-guests/src/helpers.rs"
+      ],
+      "concurrency_group": "scope/guests",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-041-P",
+          "BR-041-N",
+          "BR-041-R"
+        ],
+        "receipt": "BR-041/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-041"
+    },
+    {
+      "id": "BR-042",
+      "title": "[BR-042] Preserve language-server discovery and reads",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-032",
+        "BR-029"
+      ],
+      "dependents": [
+        "BR-043"
+      ],
+      "wave": 11,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-032",
+        "BR-029"
+      ],
+      "workstream": "editor/lsp-read",
+      "write_scope": [
+        "spec/editor/lsp-read.md",
+        "tests/acceptance/BR-042/",
+        "crates/bridge-editor/src/lsp_read.rs"
+      ],
+      "concurrency_group": "scope/editor",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-042-P",
+          "BR-042-N",
+          "BR-042-R"
+        ],
+        "receipt": "BR-042/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-042"
+    },
+    {
+      "id": "BR-043",
+      "title": "[BR-043] Validate editor mutations and diagnostics",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-042",
+        "BR-036"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 13,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-042",
+        "BR-036"
+      ],
+      "workstream": "editor/lsp-write",
+      "write_scope": [
+        "spec/editor/lsp-write.md",
+        "tests/acceptance/BR-043/",
+        "crates/bridge-editor/src/lsp_write.rs"
+      ],
+      "concurrency_group": "scope/editor",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-043-P",
+          "BR-043-N",
+          "BR-043-R"
+        ],
+        "receipt": "BR-043/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-043"
+    },
+    {
+      "id": "BR-044",
+      "title": "[BR-044] Handle debug adapters with inert test peers",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-029",
+        "BR-038"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 12,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-029",
+        "BR-038"
+      ],
+      "workstream": "editor/dap",
+      "write_scope": [
+        "spec/editor/dap.md",
+        "tests/acceptance/BR-044/",
+        "crates/bridge-editor/src/dap.rs"
+      ],
+      "concurrency_group": "scope/editor",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-044-P",
+          "BR-044-N",
+          "BR-044-R"
+        ],
+        "receipt": "BR-044/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-044"
+    },
+    {
+      "id": "BR-045",
+      "title": "[BR-045] Extract isolation and worktree operations",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-031",
+        "BR-030"
+      ],
+      "dependents": [
+        "BR-046",
+        "BR-068"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-031",
+        "BR-030"
+      ],
+      "workstream": "workspace/isolation",
+      "write_scope": [
+        "spec/workspace/isolation.md",
+        "tests/acceptance/BR-045/",
+        "crates/bridge-workspace/src/isolation.rs"
+      ],
+      "concurrency_group": "scope/workspace",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-045-P",
+          "BR-045-N",
+          "BR-045-R"
+        ],
+        "receipt": "BR-045/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-045"
+    },
+    {
+      "id": "BR-046",
+      "title": "[BR-046] Port local Git and JJ behavior",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-045",
+        "BR-036"
+      ],
+      "dependents": [
+        "BR-047",
+        "BR-048",
+        "BR-049",
+        "BR-070"
+      ],
+      "wave": 13,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-045",
+        "BR-036"
+      ],
+      "workstream": "workspace/vcs",
+      "write_scope": [
+        "spec/workspace/vcs.md",
+        "tests/acceptance/BR-046/",
+        "crates/bridge-workspace/src/vcs.rs"
+      ],
+      "concurrency_group": "scope/workspace",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-046-P",
+          "BR-046-N",
+          "BR-046-R"
+        ],
+        "receipt": "BR-046/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-046"
+    },
+    {
+      "id": "BR-047",
+      "title": "[BR-047] Verify GitHub tool and URI semantics",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-046",
+        "BR-013"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 14,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-046",
+        "BR-013"
+      ],
+      "workstream": "connectors/github",
+      "write_scope": [
+        "spec/connectors/github.md",
+        "tests/acceptance/BR-047/",
+        "crates/bridge-connectors/src/github.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-047-P",
+          "BR-047-N",
+          "BR-047-R"
+        ],
+        "receipt": "BR-047/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-047"
+    },
+    {
+      "id": "BR-048",
+      "title": "[BR-048] Verify GitLab tool and URI semantics",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-046",
+        "BR-013"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 14,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-046",
+        "BR-013"
+      ],
+      "workstream": "connectors/gitlab",
+      "write_scope": [
+        "spec/connectors/gitlab.md",
+        "tests/acceptance/BR-048/",
+        "crates/bridge-connectors/src/gitlab.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-048-P",
+          "BR-048-N",
+          "BR-048-R"
+        ],
+        "receipt": "BR-048/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-048"
+    },
+    {
+      "id": "BR-049",
+      "title": "[BR-049] Produce reviewed change and commit proposals",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-046",
+        "BR-030",
+        "BR-012"
+      ],
+      "dependents": [
+        "BR-070"
+      ],
+      "wave": 14,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-046",
+        "BR-030",
+        "BR-012"
+      ],
+      "workstream": "review/changes",
+      "write_scope": [
+        "spec/review/changes.md",
+        "tests/acceptance/BR-049/",
+        "crates/bridge-review/src/changes.rs"
+      ],
+      "concurrency_group": "scope/review",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-049-P",
+          "BR-049-N",
+          "BR-049-R"
+        ],
+        "receipt": "BR-049/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-049"
+    },
+    {
+      "id": "BR-050",
+      "title": "[BR-050] Prove the first end-to-end vertical slice",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-023",
+        "BR-024",
+        "BR-036",
+        "BR-016"
+      ],
+      "dependents": [
+        "BR-090"
+      ],
+      "wave": 13,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-023",
+        "BR-024",
+        "BR-036",
+        "BR-016"
+      ],
+      "workstream": "validation/first-turn",
+      "write_scope": [
+        "spec/validation/first-turn.md",
+        "tests/acceptance/BR-050/"
+      ],
+      "concurrency_group": "scope/validation",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-050-P",
+          "BR-050-N",
+          "BR-050-R"
+        ],
+        "receipt": "BR-050/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-tools.md#br-050"
+    },
+    {
+      "id": "BR-051",
+      "title": "[BR-051] Resolve models and capabilities offline",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-012",
+        "BR-019",
+        "BR-024"
+      ],
+      "dependents": [
+        "BR-052"
+      ],
+      "wave": 8,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-012",
+        "BR-019",
+        "BR-024"
+      ],
+      "workstream": "providers/catalog",
+      "write_scope": [
+        "spec/providers/catalog.md",
+        "tests/acceptance/BR-051/",
+        "crates/bridge-providers/src/catalog.rs"
+      ],
+      "concurrency_group": "scope/providers",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-051-P",
+          "BR-051-N",
+          "BR-051-R"
+        ],
+        "receipt": "BR-051/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-051"
+    },
+    {
+      "id": "BR-052",
+      "title": "[BR-052] Enforce provider route preflight",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-051",
+        "BR-030"
+      ],
+      "dependents": [
+        "BR-053",
+        "BR-068",
+        "BR-073",
+        "BR-076",
+        "BR-079"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-051",
+        "BR-030"
+      ],
+      "workstream": "providers/eligibility",
+      "write_scope": [
+        "spec/providers/eligibility.md",
+        "tests/acceptance/BR-052/",
+        "crates/bridge-providers/src/eligibility.rs"
+      ],
+      "concurrency_group": "scope/providers",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-052-P",
+          "BR-052-N",
+          "BR-052-R"
+        ],
+        "receipt": "BR-052/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-052"
+    },
+    {
+      "id": "BR-053",
+      "title": "[BR-053] Verify transport adapters against local peers",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-052",
+        "BR-025"
+      ],
+      "dependents": [
+        "BR-054"
+      ],
+      "wave": 11,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-052",
+        "BR-025"
+      ],
+      "workstream": "providers/adapters",
+      "write_scope": [
+        "spec/providers/adapters.md",
+        "tests/acceptance/BR-053/",
+        "crates/bridge-providers/src/adapters.rs"
+      ],
+      "concurrency_group": "scope/providers",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-053-P",
+          "BR-053-N",
+          "BR-053-R"
+        ],
+        "receipt": "BR-053/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-053"
+    },
+    {
+      "id": "BR-054",
+      "title": "[BR-054] Reconcile retries and accounting",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-053",
+        "BR-026",
+        "BR-027"
+      ],
+      "dependents": [
+        "BR-067",
+        "BR-085",
+        "BR-090"
+      ],
+      "wave": 12,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-053",
+        "BR-026",
+        "BR-027"
+      ],
+      "workstream": "providers/recovery",
+      "write_scope": [
+        "spec/providers/recovery.md",
+        "tests/acceptance/BR-054/",
+        "crates/bridge-providers/src/recovery.rs"
+      ],
+      "concurrency_group": "scope/providers",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-054-P",
+          "BR-054-N",
+          "BR-054-R"
+        ],
+        "receipt": "BR-054/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-054"
+    },
+    {
+      "id": "BR-055",
+      "title": "[BR-055] Negotiate RPC framing and version limits",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-008",
+        "BR-022",
+        "BR-024"
+      ],
+      "dependents": [
+        "BR-056",
+        "BR-059"
+      ],
+      "wave": 8,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-008",
+        "BR-022",
+        "BR-024"
+      ],
+      "workstream": "protocol/rpc-wire",
+      "write_scope": [
+        "spec/protocol/rpc-wire.md",
+        "tests/acceptance/BR-055/",
+        "crates/bridge-protocol/src/rpc_wire.rs"
+      ],
+      "concurrency_group": "scope/protocol",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-055-P",
+          "BR-055-N",
+          "BR-055-R"
+        ],
+        "receipt": "BR-055/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-055"
+    },
+    {
+      "id": "BR-056",
+      "title": "[BR-056] Dispatch RPC and order settlement events",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-055",
+        "BR-025",
+        "BR-028"
+      ],
+      "dependents": [
+        "BR-057",
+        "BR-058"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-055",
+        "BR-025",
+        "BR-028"
+      ],
+      "workstream": "protocol/rpc-commands",
+      "write_scope": [
+        "spec/protocol/rpc-commands.md",
+        "tests/acceptance/BR-056/",
+        "crates/bridge-protocol/src/rpc_commands.rs"
+      ],
+      "concurrency_group": "scope/protocol",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-056-P",
+          "BR-056-N",
+          "BR-056-R"
+        ],
+        "receipt": "BR-056/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-056"
+    },
+    {
+      "id": "BR-057",
+      "title": "[BR-057] Bridge RPC UI and host capabilities",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-056",
+        "BR-029",
+        "BR-030"
+      ],
+      "dependents": [
+        "BR-058",
+        "BR-064",
+        "BR-077",
+        "BR-081"
+      ],
+      "wave": 11,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-056",
+        "BR-029",
+        "BR-030"
+      ],
+      "workstream": "protocol/rpc-host",
+      "write_scope": [
+        "spec/protocol/rpc-host.md",
+        "tests/acceptance/BR-057/",
+        "crates/bridge-protocol/src/rpc_host.rs"
+      ],
+      "concurrency_group": "scope/protocol",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-057-P",
+          "BR-057-N",
+          "BR-057-R"
+        ],
+        "receipt": "BR-057/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-057"
+    },
+    {
+      "id": "BR-058",
+      "title": "[BR-058] Run independent SDK consumers",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-056",
+        "BR-057"
+      ],
+      "dependents": [
+        "BR-098",
+        "BR-099",
+        "BR-100",
+        "BR-101",
+        "BR-102",
+        "BR-103",
+        "BR-104",
+        "BR-105"
+      ],
+      "wave": 12,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-056",
+        "BR-057"
+      ],
+      "workstream": "protocol/clients",
+      "write_scope": [
+        "spec/protocol/clients.md",
+        "tests/acceptance/BR-058/"
+      ],
+      "concurrency_group": "scope/protocol",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-058-P",
+          "BR-058-N",
+          "BR-058-R"
+        ],
+        "receipt": "BR-058/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-058"
+    },
+    {
+      "id": "BR-059",
+      "title": "[BR-059] Implement ACP session lifecycle",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-055",
+        "BR-016",
+        "BR-030"
+      ],
+      "dependents": [
+        "BR-060"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-055",
+        "BR-016",
+        "BR-030"
+      ],
+      "workstream": "protocol/acp-sessions",
+      "write_scope": [
+        "spec/protocol/acp-sessions.md",
+        "tests/acceptance/BR-059/",
+        "crates/bridge-protocol/src/acp_sessions.rs"
+      ],
+      "concurrency_group": "scope/protocol",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-059-P",
+          "BR-059-N",
+          "BR-059-R"
+        ],
+        "receipt": "BR-059/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-059"
+    },
+    {
+      "id": "BR-060",
+      "title": "[BR-060] Cover ACP updates and client requests",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-059",
+        "BR-025",
+        "BR-032"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 11,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-059",
+        "BR-025",
+        "BR-032"
+      ],
+      "workstream": "protocol/acp-updates",
+      "write_scope": [
+        "spec/protocol/acp-updates.md",
+        "tests/acceptance/BR-060/",
+        "crates/bridge-protocol/src/acp_updates.rs"
+      ],
+      "concurrency_group": "scope/protocol",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-060-P",
+          "BR-060-N",
+          "BR-060-R"
+        ],
+        "receipt": "BR-060/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-060"
+    },
+    {
+      "id": "BR-061",
+      "title": "[BR-061] Negotiate MCP transports and lifecycle",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-013",
+        "BR-019",
+        "BR-038"
+      ],
+      "dependents": [
+        "BR-062"
+      ],
+      "wave": 12,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-013",
+        "BR-019",
+        "BR-038"
+      ],
+      "workstream": "protocol/mcp-host",
+      "write_scope": [
+        "spec/protocol/mcp-host.md",
+        "tests/acceptance/BR-061/",
+        "crates/bridge-protocol/src/mcp_host.rs"
+      ],
+      "concurrency_group": "scope/protocol",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-061-P",
+          "BR-061-N",
+          "BR-061-R"
+        ],
+        "receipt": "BR-061/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-061"
+    },
+    {
+      "id": "BR-062",
+      "title": "[BR-062] Expose MCP tools, resources and prompts",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-061",
+        "BR-029",
+        "BR-030"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 13,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-061",
+        "BR-029",
+        "BR-030"
+      ],
+      "workstream": "protocol/mcp-surfaces",
+      "write_scope": [
+        "spec/protocol/mcp-surfaces.md",
+        "tests/acceptance/BR-062/",
+        "crates/bridge-protocol/src/mcp_surfaces.rs"
+      ],
+      "concurrency_group": "scope/protocol",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-062-P",
+          "BR-062-N",
+          "BR-062-R"
+        ],
+        "receipt": "BR-062/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-062"
+    },
+    {
+      "id": "BR-063",
+      "title": "[BR-063] Restore extension registration and hooks",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-021",
+        "BR-029",
+        "BR-030"
+      ],
+      "dependents": [
+        "BR-064",
+        "BR-065"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-021",
+        "BR-029",
+        "BR-030"
+      ],
+      "workstream": "extensions/registry",
+      "write_scope": [
+        "spec/extensions/registry.md",
+        "tests/acceptance/BR-063/",
+        "crates/bridge-extensions/src/registry.rs"
+      ],
+      "concurrency_group": "scope/extensions",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-063-P",
+          "BR-063-N",
+          "BR-063-R"
+        ],
+        "receipt": "BR-063/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-063"
+    },
+    {
+      "id": "BR-064",
+      "title": "[BR-064] Isolate guest extension compatibility",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-063",
+        "BR-040",
+        "BR-057"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 13,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-063",
+        "BR-040",
+        "BR-057"
+      ],
+      "workstream": "extensions/guest",
+      "write_scope": [
+        "spec/extensions/guest.md",
+        "tests/acceptance/BR-064/",
+        "crates/bridge-extensions/src/guest.rs"
+      ],
+      "concurrency_group": "scope/extensions",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-064-P",
+          "BR-064-N",
+          "BR-064-R"
+        ],
+        "receipt": "BR-064/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-064"
+    },
+    {
+      "id": "BR-065",
+      "title": "[BR-065] Resolve skills, prompts and package lifecycle",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-063",
+        "BR-002",
+        "BR-021"
+      ],
+      "dependents": [
+        "BR-079",
+        "BR-089"
+      ],
+      "wave": 11,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-063",
+        "BR-002",
+        "BR-021"
+      ],
+      "workstream": "extensions/packages",
+      "write_scope": [
+        "spec/extensions/packages.md",
+        "tests/acceptance/BR-065/",
+        "crates/bridge-extensions/src/packages.rs"
+      ],
+      "concurrency_group": "scope/extensions",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-065-P",
+          "BR-065-N",
+          "BR-065-R"
+        ],
+        "receipt": "BR-065/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-interfaces.md#br-065"
+    },
+    {
+      "id": "BR-066",
+      "title": "[BR-066] Implement plans and structured interaction",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-028",
+        "BR-030",
+        "BR-021"
+      ],
+      "dependents": [
+        "BR-067",
+        "BR-081"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-028",
+        "BR-030",
+        "BR-021"
+      ],
+      "workstream": "coordination/plans",
+      "write_scope": [
+        "spec/coordination/plans.md",
+        "tests/acceptance/BR-066/",
+        "crates/bridge-coordination/src/plans.rs"
+      ],
+      "concurrency_group": "scope/coordination",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-066-P",
+          "BR-066-N",
+          "BR-066-R"
+        ],
+        "receipt": "BR-066/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-066"
+    },
+    {
+      "id": "BR-067",
+      "title": "[BR-067] Bound goals, loops and advisor modes",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-066",
+        "BR-054",
+        "BR-026"
+      ],
+      "dependents": [
+        "BR-071"
+      ],
+      "wave": 13,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-066",
+        "BR-054",
+        "BR-026"
+      ],
+      "workstream": "coordination/goals",
+      "write_scope": [
+        "spec/coordination/goals.md",
+        "tests/acceptance/BR-067/",
+        "crates/bridge-coordination/src/goals.rs"
+      ],
+      "concurrency_group": "scope/coordination",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-067-P",
+          "BR-067-N",
+          "BR-067-R"
+        ],
+        "receipt": "BR-067/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-067"
+    },
+    {
+      "id": "BR-068",
+      "title": "[BR-068] Load agents and admit scoped tasks",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-021",
+        "BR-045",
+        "BR-052",
+        "BR-029"
+      ],
+      "dependents": [
+        "BR-069"
+      ],
+      "wave": 11,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-021",
+        "BR-045",
+        "BR-052",
+        "BR-029"
+      ],
+      "workstream": "delegation/admit",
+      "write_scope": [
+        "spec/delegation/admit.md",
+        "tests/acceptance/BR-068/",
+        "crates/bridge-delegation/src/admit.rs"
+      ],
+      "concurrency_group": "scope/delegation",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-068-P",
+          "BR-068-N",
+          "BR-068-R"
+        ],
+        "receipt": "BR-068/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-068"
+    },
+    {
+      "id": "BR-069",
+      "title": "[BR-069] Supervise pooled and speculative tasks",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-068",
+        "BR-025",
+        "BR-028"
+      ],
+      "dependents": [
+        "BR-070",
+        "BR-071",
+        "BR-081"
+      ],
+      "wave": 12,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-068",
+        "BR-025",
+        "BR-028"
+      ],
+      "workstream": "delegation/pool",
+      "write_scope": [
+        "spec/delegation/pool.md",
+        "tests/acceptance/BR-069/",
+        "crates/bridge-delegation/src/pool.rs"
+      ],
+      "concurrency_group": "scope/delegation",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-069-P",
+          "BR-069-N",
+          "BR-069-R"
+        ],
+        "receipt": "BR-069/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-069"
+    },
+    {
+      "id": "BR-070",
+      "title": "[BR-070] Reconcile isolated child changes",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-069",
+        "BR-046",
+        "BR-049"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 15,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-069",
+        "BR-046",
+        "BR-049"
+      ],
+      "workstream": "delegation/merge",
+      "write_scope": [
+        "spec/delegation/merge.md",
+        "tests/acceptance/BR-070/",
+        "crates/bridge-delegation/src/merge.rs"
+      ],
+      "concurrency_group": "scope/delegation",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-070-P",
+          "BR-070-N",
+          "BR-070-R"
+        ],
+        "receipt": "BR-070/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-070"
+    },
+    {
+      "id": "BR-071",
+      "title": "[BR-071] Restore Vibe and autoresearch controls",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-067",
+        "BR-069",
+        "BR-002"
+      ],
+      "dependents": [
+        "BR-089"
+      ],
+      "wave": 14,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-067",
+        "BR-069",
+        "BR-002"
+      ],
+      "workstream": "coordination/experiments",
+      "write_scope": [
+        "spec/coordination/experiments.md",
+        "tests/acceptance/BR-071/",
+        "crates/bridge-coordination/src/experiments.rs"
+      ],
+      "concurrency_group": "scope/coordination",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-071-P",
+          "BR-071-N",
+          "BR-071-R"
+        ],
+        "receipt": "BR-071/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-071"
+    },
+    {
+      "id": "BR-072",
+      "title": "[BR-072] Implement typed readers and URI routing",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-017",
+        "BR-032",
+        "BR-029"
+      ],
+      "dependents": [
+        "BR-073"
+      ],
+      "wave": 11,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-017",
+        "BR-032",
+        "BR-029"
+      ],
+      "workstream": "retrieval/readers",
+      "write_scope": [
+        "spec/retrieval/readers.md",
+        "tests/acceptance/BR-072/",
+        "crates/bridge-retrieval/src/readers.rs"
+      ],
+      "concurrency_group": "scope/retrieval",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-072-P",
+          "BR-072-N",
+          "BR-072-R"
+        ],
+        "receipt": "BR-072/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-072"
+    },
+    {
+      "id": "BR-073",
+      "title": "[BR-073] Route web search and grounded retrieval",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-072",
+        "BR-052",
+        "BR-013"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 12,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-072",
+        "BR-052",
+        "BR-013"
+      ],
+      "workstream": "retrieval/search",
+      "write_scope": [
+        "spec/retrieval/search.md",
+        "tests/acceptance/BR-073/",
+        "crates/bridge-retrieval/src/search.rs"
+      ],
+      "concurrency_group": "scope/retrieval",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-073-P",
+          "BR-073-N",
+          "BR-073-R"
+        ],
+        "receipt": "BR-073/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-073"
+    },
+    {
+      "id": "BR-074",
+      "title": "[BR-074] Integrate browser host adapters",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-029",
+        "BR-030",
+        "BR-038"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 12,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-029",
+        "BR-030",
+        "BR-038"
+      ],
+      "workstream": "interaction/browser",
+      "write_scope": [
+        "spec/interaction/browser.md",
+        "tests/acceptance/BR-074/",
+        "crates/bridge-interaction/src/browser.rs"
+      ],
+      "concurrency_group": "scope/interaction",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-074-P",
+          "BR-074-N",
+          "BR-074-R"
+        ],
+        "receipt": "BR-074/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-074"
+    },
+    {
+      "id": "BR-075",
+      "title": "[BR-075] Check native desktop and accessibility",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-030",
+        "BR-029",
+        "BR-005"
+      ],
+      "dependents": [
+        "BR-082"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-030",
+        "BR-029",
+        "BR-005"
+      ],
+      "workstream": "interaction/desktop",
+      "write_scope": [
+        "spec/interaction/desktop.md",
+        "tests/acceptance/BR-075/",
+        "crates/bridge-interaction/src/desktop.rs"
+      ],
+      "concurrency_group": "scope/interaction",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-075-P",
+          "BR-075-N",
+          "BR-075-R"
+        ],
+        "receipt": "BR-075/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-075"
+    },
+    {
+      "id": "BR-076",
+      "title": "[BR-076] Preserve media method contracts",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-052",
+        "BR-041",
+        "BR-017"
+      ],
+      "dependents": [
+        "BR-077"
+      ],
+      "wave": 14,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-052",
+        "BR-041",
+        "BR-017"
+      ],
+      "workstream": "media/methods",
+      "write_scope": [
+        "spec/media/methods.md",
+        "tests/acceptance/BR-076/",
+        "crates/bridge-media/src/methods.rs"
+      ],
+      "concurrency_group": "scope/media",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-076-P",
+          "BR-076-N",
+          "BR-076-R"
+        ],
+        "receipt": "BR-076/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-076"
+    },
+    {
+      "id": "BR-077",
+      "title": "[BR-077] Verify live audio and dictation",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-076",
+        "BR-057",
+        "BR-030"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 15,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-076",
+        "BR-057",
+        "BR-030"
+      ],
+      "workstream": "media/live",
+      "write_scope": [
+        "spec/media/live.md",
+        "tests/acceptance/BR-077/",
+        "crates/bridge-media/src/live.rs"
+      ],
+      "concurrency_group": "scope/media",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-077-P",
+          "BR-077-N",
+          "BR-077-R"
+        ],
+        "receipt": "BR-077/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-077"
+    },
+    {
+      "id": "BR-078",
+      "title": "[BR-078] Separate memory modes and retention",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-014",
+        "BR-019",
+        "BR-030"
+      ],
+      "dependents": [
+        "BR-079"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-014",
+        "BR-019",
+        "BR-030"
+      ],
+      "workstream": "memory/policy",
+      "write_scope": [
+        "spec/memory/policy.md",
+        "tests/acceptance/BR-078/",
+        "crates/bridge-memory/src/policy.rs"
+      ],
+      "concurrency_group": "scope/memory",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-078-P",
+          "BR-078-N",
+          "BR-078-R"
+        ],
+        "receipt": "BR-078/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-078"
+    },
+    {
+      "id": "BR-079",
+      "title": "[BR-079] Implement memory stores and learning",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-078",
+        "BR-065",
+        "BR-052"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 12,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-078",
+        "BR-065",
+        "BR-052"
+      ],
+      "workstream": "memory/backends",
+      "write_scope": [
+        "spec/memory/backends.md",
+        "tests/acceptance/BR-079/",
+        "crates/bridge-memory/src/backends.rs"
+      ],
+      "concurrency_group": "scope/memory",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-079-P",
+          "BR-079-N",
+          "BR-079-R"
+        ],
+        "receipt": "BR-079/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-079"
+    },
+    {
+      "id": "BR-080",
+      "title": "[BR-080] Build keyboard-first composer and navigation",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-022",
+        "BR-021",
+        "BR-025"
+      ],
+      "dependents": [
+        "BR-081",
+        "BR-089"
+      ],
+      "wave": 9,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-022",
+        "BR-021",
+        "BR-025"
+      ],
+      "workstream": "terminal/composer",
+      "write_scope": [
+        "spec/terminal/composer.md",
+        "tests/acceptance/BR-080/",
+        "crates/bridge-terminal/src/composer.rs"
+      ],
+      "concurrency_group": "scope/terminal",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-080-P",
+          "BR-080-N",
+          "BR-080-R"
+        ],
+        "receipt": "BR-080/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-080"
+    },
+    {
+      "id": "BR-081",
+      "title": "[BR-081] Render tool, session and task views",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-080",
+        "BR-066",
+        "BR-069",
+        "BR-057"
+      ],
+      "dependents": [
+        "BR-082"
+      ],
+      "wave": 13,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-080",
+        "BR-066",
+        "BR-069",
+        "BR-057"
+      ],
+      "workstream": "terminal/views",
+      "write_scope": [
+        "spec/terminal/views.md",
+        "tests/acceptance/BR-081/",
+        "crates/bridge-terminal/src/views.rs"
+      ],
+      "concurrency_group": "scope/terminal",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-081-P",
+          "BR-081-N",
+          "BR-081-R"
+        ],
+        "receipt": "BR-081/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-081"
+    },
+    {
+      "id": "BR-082",
+      "title": "[BR-082] Verify accessible terminal presentation",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-081",
+        "BR-075"
+      ],
+      "dependents": [
+        "BR-098",
+        "BR-099",
+        "BR-100",
+        "BR-101",
+        "BR-102",
+        "BR-103",
+        "BR-104",
+        "BR-105"
+      ],
+      "wave": 14,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-081",
+        "BR-075"
+      ],
+      "workstream": "terminal/access",
+      "write_scope": [
+        "spec/terminal/access.md",
+        "tests/acceptance/BR-082/",
+        "crates/bridge-terminal/src/access.rs"
+      ],
+      "concurrency_group": "scope/terminal",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-082-P",
+          "BR-082-N",
+          "BR-082-R"
+        ],
+        "receipt": "BR-082/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-082"
+    },
+    {
+      "id": "BR-083",
+      "title": "[BR-083] Support session sharing and guest views",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-018",
+        "BR-030",
+        "BR-013"
+      ],
+      "dependents": [
+        "BR-084"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-018",
+        "BR-030",
+        "BR-013"
+      ],
+      "workstream": "collaboration/share",
+      "write_scope": [
+        "spec/collaboration/share.md",
+        "tests/acceptance/BR-083/",
+        "crates/bridge-collaboration/src/share.rs"
+      ],
+      "concurrency_group": "scope/collaboration",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-083-P",
+          "BR-083-N",
+          "BR-083-R"
+        ],
+        "receipt": "BR-083/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-083"
+    },
+    {
+      "id": "BR-084",
+      "title": "[BR-084] Separate broadcast and recording lifecycle",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-083",
+        "BR-038",
+        "BR-026"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 12,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-083",
+        "BR-038",
+        "BR-026"
+      ],
+      "workstream": "collaboration/broadcast",
+      "write_scope": [
+        "spec/collaboration/broadcast.md",
+        "tests/acceptance/BR-084/",
+        "crates/bridge-collaboration/src/broadcast.rs"
+      ],
+      "concurrency_group": "scope/collaboration",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-084-P",
+          "BR-084-N",
+          "BR-084-R"
+        ],
+        "receipt": "BR-084/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-084"
+    },
+    {
+      "id": "BR-085",
+      "title": "[BR-085] Reconcile local statistics and observability",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-019",
+        "BR-014",
+        "BR-054"
+      ],
+      "dependents": [
+        "BR-086"
+      ],
+      "wave": 13,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-019",
+        "BR-014",
+        "BR-054"
+      ],
+      "workstream": "operations/stats",
+      "write_scope": [
+        "spec/operations/stats.md",
+        "tests/acceptance/BR-085/",
+        "crates/bridge-operations/src/stats.rs"
+      ],
+      "concurrency_group": "scope/operations",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-085-P",
+          "BR-085-N",
+          "BR-085-R"
+        ],
+        "receipt": "BR-085/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-085"
+    },
+    {
+      "id": "BR-086",
+      "title": "[BR-086] Match supporting command families",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-022",
+        "BR-019",
+        "BR-002",
+        "BR-085"
+      ],
+      "dependents": [
+        "BR-089"
+      ],
+      "wave": 14,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-022",
+        "BR-019",
+        "BR-002",
+        "BR-085"
+      ],
+      "workstream": "operations/utilities",
+      "write_scope": [
+        "spec/operations/utilities.md",
+        "tests/acceptance/BR-086/",
+        "crates/bridge-operations/src/utilities.rs"
+      ],
+      "concurrency_group": "scope/operations",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-086-P",
+          "BR-086-N",
+          "BR-086-R"
+        ],
+        "receipt": "BR-086/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-086"
+    },
+    {
+      "id": "BR-087",
+      "title": "[BR-087] Document defensive-only boundary",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-003",
+        "BR-011",
+        "BR-030"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-003",
+        "BR-011",
+        "BR-030"
+      ],
+      "workstream": "policy/restrictions",
+      "write_scope": [
+        "spec/policy/restrictions.md",
+        "tests/acceptance/BR-087/"
+      ],
+      "concurrency_group": "scope/policy",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-087-P",
+          "BR-087-N",
+          "BR-087-R"
+        ],
+        "receipt": "BR-087/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-087"
+    },
+    {
+      "id": "BR-088",
+      "title": "[BR-088] Restore installation and recovery channels",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-022",
+        "BR-009",
+        "BR-002",
+        "BR-005"
+      ],
+      "dependents": [
+        "BR-096"
+      ],
+      "wave": 8,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-022",
+        "BR-009",
+        "BR-002",
+        "BR-005"
+      ],
+      "workstream": "distribution/channel",
+      "write_scope": [
+        "spec/distribution/channel.md",
+        "tests/acceptance/BR-088/",
+        "crates/bridge-distribution/src/channel.rs"
+      ],
+      "concurrency_group": "scope/distribution",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-088-P",
+          "BR-088-N",
+          "BR-088-R"
+        ],
+        "receipt": "BR-088/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-088"
+    },
+    {
+      "id": "BR-089",
+      "title": "[BR-089] Close command discovery and help discrepancies",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-003",
+        "BR-080",
+        "BR-065",
+        "BR-071",
+        "BR-086"
+      ],
+      "dependents": [
+        "BR-098",
+        "BR-099",
+        "BR-100",
+        "BR-101",
+        "BR-102",
+        "BR-103",
+        "BR-104",
+        "BR-105"
+      ],
+      "wave": 15,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-003",
+        "BR-080",
+        "BR-065",
+        "BR-071",
+        "BR-086"
+      ],
+      "workstream": "cli/discovery",
+      "write_scope": [
+        "spec/cli/discovery.md",
+        "tests/acceptance/BR-089/",
+        "crates/bridge-cli/src/discovery.rs"
+      ],
+      "concurrency_group": "scope/cli",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-089-P",
+          "BR-089-N",
+          "BR-089-R"
+        ],
+        "receipt": "BR-089/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-089"
+    },
+    {
+      "id": "BR-090",
+      "title": "[BR-090] Measure like-for-like runtime performance",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-050",
+        "BR-008",
+        "BR-054"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 14,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-050",
+        "BR-008",
+        "BR-054"
+      ],
+      "workstream": "validation/speed",
+      "write_scope": [
+        "spec/validation/speed.md",
+        "tests/acceptance/BR-090/"
+      ],
+      "concurrency_group": "scope/validation",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-090-P",
+          "BR-090-N",
+          "BR-090-R"
+        ],
+        "receipt": "BR-090/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-experience.md#br-090"
+    },
+    {
+      "id": "BR-091",
+      "title": "[BR-091] Provision reproducible CI inputs",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-009",
+        "BR-007"
+      ],
+      "dependents": [
+        "BR-092",
+        "BR-093",
+        "BR-096"
+      ],
+      "wave": 4,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-009",
+        "BR-007"
+      ],
+      "workstream": "ci/bootstrap",
+      "write_scope": [
+        "spec/ci/bootstrap.md",
+        "tests/acceptance/BR-091/",
+        "ci/toolchain.lock",
+        ".cargo/config.toml",
+        "tools/bridge-ci/src/bootstrap.rs"
+      ],
+      "concurrency_group": "scope/ci",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-091-P",
+          "BR-091-N",
+          "BR-091-R"
+        ],
+        "receipt": "BR-091/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-091"
+    },
+    {
+      "id": "BR-092",
+      "title": "[BR-092] Activate required Rust PR gates in isolation",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-091",
+        "BR-008"
+      ],
+      "dependents": [
+        "BR-094",
+        "BR-095"
+      ],
+      "wave": 5,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-091",
+        "BR-008"
+      ],
+      "workstream": "ci/checks",
+      "write_scope": [
+        "spec/ci/checks.md",
+        "tests/acceptance/BR-092/",
+        ".github/workflow-templates/rust-pr.yml",
+        "tools/bridge-ci/src/checks.rs"
+      ],
+      "concurrency_group": "scope/ci",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-092-P",
+          "BR-092-N",
+          "BR-092-R"
+        ],
+        "receipt": "BR-092/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-092"
+    },
+    {
+      "id": "BR-093",
+      "title": "[BR-093] Gate dependencies, license obligations and defensive checks",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-091",
+        "BR-002"
+      ],
+      "dependents": [
+        "BR-094",
+        "BR-095",
+        "BR-096"
+      ],
+      "wave": 5,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-091",
+        "BR-002"
+      ],
+      "workstream": "ci/supply",
+      "write_scope": [
+        "spec/ci/supply.md",
+        "tests/acceptance/BR-093/",
+        "deny.toml",
+        "tools/bridge-ci/src/supply.rs"
+      ],
+      "concurrency_group": "scope/ci",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-093-P",
+          "BR-093-N",
+          "BR-093-R"
+        ],
+        "receipt": "BR-093/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-093"
+    },
+    {
+      "id": "BR-094",
+      "title": "[BR-094] Stage protected Sonar and quality-gate evidence",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-092",
+        "BR-093"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 6,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-092",
+        "BR-093"
+      ],
+      "workstream": "ci/sonar",
+      "write_scope": [
+        "spec/ci/sonar.md",
+        "tests/acceptance/BR-094/",
+        ".github/workflow-templates/sonar.yml",
+        "tools/bridge-ci/src/sonar.rs"
+      ],
+      "concurrency_group": "scope/ci",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-094-P",
+          "BR-094-N",
+          "BR-094-R"
+        ],
+        "receipt": "BR-094/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-094"
+    },
+    {
+      "id": "BR-095",
+      "title": "[BR-095] Benchmark CI scheduling and caches",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-092",
+        "BR-093"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 6,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-092",
+        "BR-093"
+      ],
+      "workstream": "ci/latency",
+      "write_scope": [
+        "spec/ci/latency.md",
+        "tests/acceptance/BR-095/",
+        ".github/workflow-templates/cache-prime.yml",
+        "tools/bridge-ci/src/latency.rs"
+      ],
+      "concurrency_group": "scope/ci",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-095-P",
+          "BR-095-N",
+          "BR-095-R"
+        ],
+        "receipt": "BR-095/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-095"
+    },
+    {
+      "id": "BR-096",
+      "title": "[BR-096] Build native candidates and attest exact artifacts",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-088",
+        "BR-091",
+        "BR-093"
+      ],
+      "dependents": [
+        "BR-097"
+      ],
+      "wave": 9,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-088",
+        "BR-091",
+        "BR-093"
+      ],
+      "workstream": "ci/native",
+      "write_scope": [
+        "spec/ci/native.md",
+        "tests/acceptance/BR-096/",
+        ".github/workflow-templates/native.yml",
+        "tools/bridge-ci/src/native.rs"
+      ],
+      "concurrency_group": "scope/ci",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-096-P",
+          "BR-096-N",
+          "BR-096-R"
+        ],
+        "receipt": "BR-096/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-096"
+    },
+    {
+      "id": "BR-097",
+      "title": "[BR-097] Independently verify native installation and rollback",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-096",
+        "BR-008"
+      ],
+      "dependents": [
+        "BR-098",
+        "BR-099",
+        "BR-100",
+        "BR-101",
+        "BR-102",
+        "BR-103",
+        "BR-104",
+        "BR-105"
+      ],
+      "wave": 10,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-096",
+        "BR-008"
+      ],
+      "workstream": "ci/installer",
+      "write_scope": [
+        "spec/ci/installer.md",
+        "tests/acceptance/BR-097/",
+        ".github/workflow-templates/signed-rehearsal.yml",
+        "tools/bridge-ci/src/installer.rs"
+      ],
+      "concurrency_group": "scope/ci",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-097-P",
+          "BR-097-N",
+          "BR-097-R"
+        ],
+        "receipt": "BR-097/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-097"
+    },
+    {
+      "id": "BR-098",
+      "title": "[BR-098] Qualify Linux glibc x64 distribution",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 16,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "workstream": "targets/x86_64-unknown-linux-gnu",
+      "write_scope": [
+        "spec/targets/x86_64-unknown-linux-gnu.md",
+        "tests/acceptance/BR-098/"
+      ],
+      "concurrency_group": "scope/targets",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-098-P",
+          "BR-098-N",
+          "BR-098-R"
+        ],
+        "receipt": "BR-098/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-098"
+    },
+    {
+      "id": "BR-099",
+      "title": "[BR-099] Qualify Linux glibc arm64 distribution",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 16,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "workstream": "targets/aarch64-unknown-linux-gnu",
+      "write_scope": [
+        "spec/targets/aarch64-unknown-linux-gnu.md",
+        "tests/acceptance/BR-099/"
+      ],
+      "concurrency_group": "scope/targets",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-099-P",
+          "BR-099-N",
+          "BR-099-R"
+        ],
+        "receipt": "BR-099/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-099"
+    },
+    {
+      "id": "BR-100",
+      "title": "[BR-100] Qualify Linux musl x64 distribution",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 16,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "workstream": "targets/x86_64-unknown-linux-musl",
+      "write_scope": [
+        "spec/targets/x86_64-unknown-linux-musl.md",
+        "tests/acceptance/BR-100/"
+      ],
+      "concurrency_group": "scope/targets",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-100-P",
+          "BR-100-N",
+          "BR-100-R"
+        ],
+        "receipt": "BR-100/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-100"
+    },
+    {
+      "id": "BR-101",
+      "title": "[BR-101] Qualify Linux musl arm64 distribution",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 16,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "workstream": "targets/aarch64-unknown-linux-musl",
+      "write_scope": [
+        "spec/targets/aarch64-unknown-linux-musl.md",
+        "tests/acceptance/BR-101/"
+      ],
+      "concurrency_group": "scope/targets",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-101-P",
+          "BR-101-N",
+          "BR-101-R"
+        ],
+        "receipt": "BR-101/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-101"
+    },
+    {
+      "id": "BR-102",
+      "title": "[BR-102] Qualify macOS Intel distribution",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 16,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "workstream": "targets/x86_64-apple-darwin",
+      "write_scope": [
+        "spec/targets/x86_64-apple-darwin.md",
+        "tests/acceptance/BR-102/"
+      ],
+      "concurrency_group": "scope/targets",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-102-P",
+          "BR-102-N",
+          "BR-102-R"
+        ],
+        "receipt": "BR-102/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-102"
+    },
+    {
+      "id": "BR-103",
+      "title": "[BR-103] Qualify macOS Apple Silicon distribution",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "dependents": [
+        "BR-106"
+      ],
+      "wave": 16,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "workstream": "targets/aarch64-apple-darwin",
+      "write_scope": [
+        "spec/targets/aarch64-apple-darwin.md",
+        "tests/acceptance/BR-103/"
+      ],
+      "concurrency_group": "scope/targets",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-103-P",
+          "BR-103-N",
+          "BR-103-R"
+        ],
+        "receipt": "BR-103/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-103"
+    },
+    {
+      "id": "BR-104",
+      "title": "[BR-104] Qualify Windows x64 distribution",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "dependents": [
+        "BR-106",
+        "BR-142"
+      ],
+      "wave": 16,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "workstream": "targets/x86_64-pc-windows-msvc",
+      "write_scope": [
+        "spec/targets/x86_64-pc-windows-msvc.md",
+        "tests/acceptance/BR-104/"
+      ],
+      "concurrency_group": "scope/targets",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-104-P",
+          "BR-104-N",
+          "BR-104-R"
+        ],
+        "receipt": "BR-104/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-104"
+    },
+    {
+      "id": "BR-105",
+      "title": "[BR-105] Qualify Windows arm64 distribution",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P1",
+      "depends_on": [
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "dependents": [
+        "BR-106",
+        "BR-142"
+      ],
+      "wave": 16,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-097",
+        "BR-082",
+        "BR-089",
+        "BR-058"
+      ],
+      "workstream": "targets/aarch64-pc-windows-msvc",
+      "write_scope": [
+        "spec/targets/aarch64-pc-windows-msvc.md",
+        "tests/acceptance/BR-105/"
+      ],
+      "concurrency_group": "scope/targets",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-105-P",
+          "BR-105-N",
+          "BR-105-R"
+        ],
+        "receipt": "BR-105/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-105"
+    },
+    {
+      "id": "BR-106",
+      "title": "[BR-106] Reconcile all R1 evidence and unresolved scope",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-020",
+        "BR-033",
+        "BR-034",
+        "BR-043",
+        "BR-044",
+        "BR-047",
+        "BR-048",
+        "BR-060",
+        "BR-062",
+        "BR-064",
+        "BR-070",
+        "BR-073",
+        "BR-074",
+        "BR-077",
+        "BR-079",
+        "BR-084",
+        "BR-087",
+        "BR-090",
+        "BR-094",
+        "BR-095",
+        "BR-098",
+        "BR-099",
+        "BR-100",
+        "BR-101",
+        "BR-102",
+        "BR-103",
+        "BR-104",
+        "BR-105"
+      ],
+      "dependents": [
+        "BR-107"
+      ],
+      "wave": 17,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-020",
+        "BR-033",
+        "BR-034",
+        "BR-043",
+        "BR-044",
+        "BR-047",
+        "BR-048",
+        "BR-060",
+        "BR-062",
+        "BR-064",
+        "BR-070",
+        "BR-073",
+        "BR-074",
+        "BR-077",
+        "BR-079",
+        "BR-084",
+        "BR-087",
+        "BR-090",
+        "BR-094",
+        "BR-095",
+        "BR-098",
+        "BR-099",
+        "BR-100",
+        "BR-101",
+        "BR-102",
+        "BR-103",
+        "BR-104",
+        "BR-105"
+      ],
+      "workstream": "validation/closure",
+      "write_scope": [
+        "spec/validation/closure.md",
+        "tests/acceptance/BR-106/"
+      ],
+      "concurrency_group": "scope/validation",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-106-P",
+          "BR-106-N",
+          "BR-106-R"
+        ],
+        "receipt": "BR-106/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-106"
+    },
+    {
+      "id": "BR-107",
+      "title": "[BR-107] Decide whether to release the parity candidate",
+      "milestone": "R1",
+      "release": "R1",
+      "priority": "P0",
+      "depends_on": [
+        "BR-106"
+      ],
+      "dependents": [
+        "BR-108",
+        "BR-112",
+        "BR-127",
+        "BR-135"
+      ],
+      "wave": 18,
+      "status": "blocked",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-106"
+      ],
+      "workstream": "validation/r1",
+      "write_scope": [
+        "spec/validation/r1.md",
+        "tests/acceptance/BR-107/"
+      ],
+      "concurrency_group": "scope/validation",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-107-P",
+          "BR-107-N",
+          "BR-107-R"
+        ],
+        "receipt": "BR-107/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r1-release.md#br-107"
+    },
+    {
+      "id": "BR-108",
+      "title": "[BR-108] Persist governed mission leases",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P0",
+      "depends_on": [
+        "BR-107"
+      ],
+      "dependents": [
+        "BR-109",
+        "BR-110"
+      ],
+      "wave": 19,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-107"
+      ],
+      "workstream": "factory/leases",
+      "write_scope": [
+        "spec/factory/leases.md",
+        "tests/acceptance/BR-108/",
+        "crates/bridge-factory/src/leases.rs"
+      ],
+      "concurrency_group": "scope/factory",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-108-P",
+          "BR-108-N",
+          "BR-108-R"
+        ],
+        "receipt": "BR-108/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-factory.md#br-108"
+    },
+    {
+      "id": "BR-109",
+      "title": "[BR-109] Reconcile ambiguous remote acknowledgments",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P0",
+      "depends_on": [
+        "BR-108"
+      ],
+      "dependents": [
+        "BR-111",
+        "BR-113"
+      ],
+      "wave": 20,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-108"
+      ],
+      "workstream": "factory/reconcile",
+      "write_scope": [
+        "spec/factory/reconcile.md",
+        "tests/acceptance/BR-109/",
+        "crates/bridge-factory/src/reconcile.rs"
+      ],
+      "concurrency_group": "scope/factory",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-109-P",
+          "BR-109-N",
+          "BR-109-R"
+        ],
+        "receipt": "BR-109/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-factory.md#br-109"
+    },
+    {
+      "id": "BR-110",
+      "title": "[BR-110] Render mission state and evidence playback",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P1",
+      "depends_on": [
+        "BR-108"
+      ],
+      "dependents": [
+        "BR-111",
+        "BR-135"
+      ],
+      "wave": 20,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-108"
+      ],
+      "workstream": "experience/mission",
+      "write_scope": [
+        "spec/experience/mission.md",
+        "tests/acceptance/BR-110/",
+        "crates/bridge-experience/src/mission.rs"
+      ],
+      "concurrency_group": "scope/experience",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-110-P",
+          "BR-110-N",
+          "BR-110-R"
+        ],
+        "receipt": "BR-110/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-factory.md#br-110"
+    },
+    {
+      "id": "BR-111",
+      "title": "[BR-111] Operate bounded persistent workers",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P1",
+      "depends_on": [
+        "BR-109",
+        "BR-110"
+      ],
+      "dependents": [
+        "BR-145"
+      ],
+      "wave": 21,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-109",
+        "BR-110"
+      ],
+      "workstream": "factory/scheduler",
+      "write_scope": [
+        "spec/factory/scheduler.md",
+        "tests/acceptance/BR-111/",
+        "crates/bridge-factory/src/scheduler.rs"
+      ],
+      "concurrency_group": "scope/factory",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-111-P",
+          "BR-111-N",
+          "BR-111-R"
+        ],
+        "receipt": "BR-111/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-factory.md#br-111"
+    },
+    {
+      "id": "BR-112",
+      "title": "[BR-112] Register read-only enterprise connectors",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P0",
+      "depends_on": [
+        "BR-107"
+      ],
+      "dependents": [
+        "BR-113",
+        "BR-114",
+        "BR-115",
+        "BR-116",
+        "BR-117",
+        "BR-118",
+        "BR-119",
+        "BR-120",
+        "BR-121",
+        "BR-122",
+        "BR-123",
+        "BR-124",
+        "BR-125",
+        "BR-126"
+      ],
+      "wave": 19,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-107"
+      ],
+      "workstream": "connectors/registry",
+      "write_scope": [
+        "spec/connectors/registry.md",
+        "tests/acceptance/BR-112/",
+        "crates/bridge-connectors/src/registry.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-112-P",
+          "BR-112-N",
+          "BR-112-R"
+        ],
+        "receipt": "BR-112/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-112"
+    },
+    {
+      "id": "BR-113",
+      "title": "[BR-113] Control external write proposals",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P0",
+      "depends_on": [
+        "BR-112",
+        "BR-109"
+      ],
+      "dependents": [
+        "BR-114",
+        "BR-115",
+        "BR-116",
+        "BR-117",
+        "BR-118",
+        "BR-119",
+        "BR-120",
+        "BR-121",
+        "BR-122",
+        "BR-123",
+        "BR-124",
+        "BR-125",
+        "BR-126",
+        "BR-134",
+        "BR-145"
+      ],
+      "wave": 21,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-109"
+      ],
+      "workstream": "connectors/proposals",
+      "write_scope": [
+        "spec/connectors/proposals.md",
+        "tests/acceptance/BR-113/",
+        "crates/bridge-connectors/src/proposals.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-113-P",
+          "BR-113-N",
+          "BR-113-R"
+        ],
+        "receipt": "BR-113/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-113"
+    },
+    {
+      "id": "BR-114",
+      "title": "[BR-114] Qualify Teams and Microsoft 365 adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P2",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/teams",
+      "write_scope": [
+        "spec/connectors/teams.md",
+        "tests/acceptance/BR-114/",
+        "crates/bridge-connectors/src/teams.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-114-P",
+          "BR-114-N",
+          "BR-114-R"
+        ],
+        "receipt": "BR-114/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-114"
+    },
+    {
+      "id": "BR-115",
+      "title": "[BR-115] Qualify Jira adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P2",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/jira",
+      "write_scope": [
+        "spec/connectors/jira.md",
+        "tests/acceptance/BR-115/",
+        "crates/bridge-connectors/src/jira.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-115-P",
+          "BR-115-N",
+          "BR-115-R"
+        ],
+        "receipt": "BR-115/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-115"
+    },
+    {
+      "id": "BR-116",
+      "title": "[BR-116] Qualify Confluence adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P2",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/confluence",
+      "write_scope": [
+        "spec/connectors/confluence.md",
+        "tests/acceptance/BR-116/",
+        "crates/bridge-connectors/src/confluence.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-116-P",
+          "BR-116-N",
+          "BR-116-R"
+        ],
+        "receipt": "BR-116/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-116"
+    },
+    {
+      "id": "BR-117",
+      "title": "[BR-117] Qualify GitHub adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P2",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [
+        "BR-146"
+      ],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/github-app",
+      "write_scope": [
+        "spec/connectors/github-app.md",
+        "tests/acceptance/BR-117/",
+        "crates/bridge-connectors/src/github_app.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-117-P",
+          "BR-117-N",
+          "BR-117-R"
+        ],
+        "receipt": "BR-117/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-117"
+    },
+    {
+      "id": "BR-118",
+      "title": "[BR-118] Qualify GitLab adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P2",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [
+        "BR-146"
+      ],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/gitlab-events",
+      "write_scope": [
+        "spec/connectors/gitlab-events.md",
+        "tests/acceptance/BR-118/",
+        "crates/bridge-connectors/src/gitlab_events.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-118-P",
+          "BR-118-N",
+          "BR-118-R"
+        ],
+        "receipt": "BR-118/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-118"
+    },
+    {
+      "id": "BR-119",
+      "title": "[BR-119] Qualify Slack adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P2",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/slack",
+      "write_scope": [
+        "spec/connectors/slack.md",
+        "tests/acceptance/BR-119/",
+        "crates/bridge-connectors/src/slack.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-119-P",
+          "BR-119-N",
+          "BR-119-R"
+        ],
+        "receipt": "BR-119/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-119"
+    },
+    {
+      "id": "BR-120",
+      "title": "[BR-120] Qualify Google Workspace adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P2",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/workspace",
+      "write_scope": [
+        "spec/connectors/workspace.md",
+        "tests/acceptance/BR-120/",
+        "crates/bridge-connectors/src/workspace.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-120-P",
+          "BR-120-N",
+          "BR-120-R"
+        ],
+        "receipt": "BR-120/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-120"
+    },
+    {
+      "id": "BR-121",
+      "title": "[BR-121] Qualify Salesforce CRM adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P2",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/crm",
+      "write_scope": [
+        "spec/connectors/crm.md",
+        "tests/acceptance/BR-121/",
+        "crates/bridge-connectors/src/crm.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-121-P",
+          "BR-121-N",
+          "BR-121-R"
+        ],
+        "receipt": "BR-121/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-121"
+    },
+    {
+      "id": "BR-122",
+      "title": "[BR-122] Qualify SAP ERP adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P2",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/erp",
+      "write_scope": [
+        "spec/connectors/erp.md",
+        "tests/acceptance/BR-122/",
+        "crates/bridge-connectors/src/erp.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-122-P",
+          "BR-122-N",
+          "BR-122-R"
+        ],
+        "receipt": "BR-122/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-122"
+    },
+    {
+      "id": "BR-123",
+      "title": "[BR-123] Qualify ServiceNow ITSM adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P3",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/itsm",
+      "write_scope": [
+        "spec/connectors/itsm.md",
+        "tests/acceptance/BR-123/",
+        "crates/bridge-connectors/src/itsm.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-123-P",
+          "BR-123-N",
+          "BR-123-R"
+        ],
+        "receipt": "BR-123/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-123"
+    },
+    {
+      "id": "BR-124",
+      "title": "[BR-124] Qualify AWS and S3 adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P3",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/s3",
+      "write_scope": [
+        "spec/connectors/s3.md",
+        "tests/acceptance/BR-124/",
+        "crates/bridge-connectors/src/s3.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-124-P",
+          "BR-124-N",
+          "BR-124-R"
+        ],
+        "receipt": "BR-124/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-124"
+    },
+    {
+      "id": "BR-125",
+      "title": "[BR-125] Qualify Azure and Blob Storage adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P3",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/azure",
+      "write_scope": [
+        "spec/connectors/azure.md",
+        "tests/acceptance/BR-125/",
+        "crates/bridge-connectors/src/azure.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-125-P",
+          "BR-125-N",
+          "BR-125-R"
+        ],
+        "receipt": "BR-125/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-125"
+    },
+    {
+      "id": "BR-126",
+      "title": "[BR-126] Qualify Google Cloud Storage adapter",
+      "milestone": "R2",
+      "release": "R2",
+      "priority": "P3",
+      "depends_on": [
+        "BR-112",
+        "BR-113"
+      ],
+      "dependents": [],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-112",
+        "BR-113"
+      ],
+      "workstream": "connectors/gcs",
+      "write_scope": [
+        "spec/connectors/gcs.md",
+        "tests/acceptance/BR-126/",
+        "crates/bridge-connectors/src/gcs.rs"
+      ],
+      "concurrency_group": "scope/connectors",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-126-P",
+          "BR-126-N",
+          "BR-126-R"
+        ],
+        "receipt": "BR-126/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r2-connectors.md#br-126"
+    },
+    {
+      "id": "BR-127",
+      "title": "[BR-127] Define editable artifact graph and renderer contract",
+      "milestone": "R3",
+      "release": "R3",
+      "priority": "P0",
+      "depends_on": [
+        "BR-107"
+      ],
+      "dependents": [
+        "BR-128",
+        "BR-129",
+        "BR-130",
+        "BR-131",
+        "BR-133"
+      ],
+      "wave": 19,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-107"
+      ],
+      "workstream": "artifacts/graph",
+      "write_scope": [
+        "spec/artifacts/graph.md",
+        "tests/acceptance/BR-127/",
+        "crates/bridge-artifacts/src/graph.rs"
+      ],
+      "concurrency_group": "scope/artifacts",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-127-P",
+          "BR-127-N",
+          "BR-127-R"
+        ],
+        "receipt": "BR-127/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r3-artifacts.md#br-127"
+    },
+    {
+      "id": "BR-128",
+      "title": "[BR-128] Create sourced presentation packages",
+      "milestone": "R3",
+      "release": "R3",
+      "priority": "P2",
+      "depends_on": [
+        "BR-127"
+      ],
+      "dependents": [
+        "BR-134"
+      ],
+      "wave": 20,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-127"
+      ],
+      "workstream": "artifacts/slides",
+      "write_scope": [
+        "spec/artifacts/slides.md",
+        "tests/acceptance/BR-128/",
+        "crates/bridge-artifacts/src/slides.rs"
+      ],
+      "concurrency_group": "scope/artifacts",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-128-P",
+          "BR-128-N",
+          "BR-128-R"
+        ],
+        "receipt": "BR-128/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r3-artifacts.md#br-128"
+    },
+    {
+      "id": "BR-129",
+      "title": "[BR-129] Create structured documents",
+      "milestone": "R3",
+      "release": "R3",
+      "priority": "P2",
+      "depends_on": [
+        "BR-127"
+      ],
+      "dependents": [
+        "BR-134"
+      ],
+      "wave": 20,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-127"
+      ],
+      "workstream": "artifacts/documents",
+      "write_scope": [
+        "spec/artifacts/documents.md",
+        "tests/acceptance/BR-129/",
+        "crates/bridge-artifacts/src/documents.rs"
+      ],
+      "concurrency_group": "scope/artifacts",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-129-P",
+          "BR-129-N",
+          "BR-129-R"
+        ],
+        "receipt": "BR-129/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r3-artifacts.md#br-129"
+    },
+    {
+      "id": "BR-130",
+      "title": "[BR-130] Create auditable workbooks",
+      "milestone": "R3",
+      "release": "R3",
+      "priority": "P2",
+      "depends_on": [
+        "BR-127"
+      ],
+      "dependents": [
+        "BR-134"
+      ],
+      "wave": 20,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-127"
+      ],
+      "workstream": "artifacts/sheets",
+      "write_scope": [
+        "spec/artifacts/sheets.md",
+        "tests/acceptance/BR-130/",
+        "crates/bridge-artifacts/src/sheets.rs"
+      ],
+      "concurrency_group": "scope/artifacts",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-130-P",
+          "BR-130-N",
+          "BR-130-R"
+        ],
+        "receipt": "BR-130/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r3-artifacts.md#br-130"
+    },
+    {
+      "id": "BR-131",
+      "title": "[BR-131] Preserve image sources and alternatives",
+      "milestone": "R3",
+      "release": "R3",
+      "priority": "P2",
+      "depends_on": [
+        "BR-127"
+      ],
+      "dependents": [
+        "BR-132"
+      ],
+      "wave": 20,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-127"
+      ],
+      "workstream": "artifacts/images",
+      "write_scope": [
+        "spec/artifacts/images.md",
+        "tests/acceptance/BR-131/",
+        "crates/bridge-artifacts/src/images.rs"
+      ],
+      "concurrency_group": "scope/artifacts",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-131-P",
+          "BR-131-N",
+          "BR-131-R"
+        ],
+        "receipt": "BR-131/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r3-artifacts.md#br-131"
+    },
+    {
+      "id": "BR-132",
+      "title": "[BR-132] Render original motion and video",
+      "milestone": "R3",
+      "release": "R3",
+      "priority": "P2",
+      "depends_on": [
+        "BR-131"
+      ],
+      "dependents": [
+        "BR-134"
+      ],
+      "wave": 21,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-131"
+      ],
+      "workstream": "artifacts/motion",
+      "write_scope": [
+        "spec/artifacts/motion.md",
+        "tests/acceptance/BR-132/",
+        "crates/bridge-artifacts/src/motion.rs"
+      ],
+      "concurrency_group": "scope/artifacts",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-132-P",
+          "BR-132-N",
+          "BR-132-R"
+        ],
+        "receipt": "BR-132/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r3-artifacts.md#br-132"
+    },
+    {
+      "id": "BR-133",
+      "title": "[BR-133] Prepare consented speech and narration",
+      "milestone": "R3",
+      "release": "R3",
+      "priority": "P2",
+      "depends_on": [
+        "BR-127"
+      ],
+      "dependents": [
+        "BR-134"
+      ],
+      "wave": 20,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-127"
+      ],
+      "workstream": "artifacts/voice",
+      "write_scope": [
+        "spec/artifacts/voice.md",
+        "tests/acceptance/BR-133/",
+        "crates/bridge-artifacts/src/voice.rs"
+      ],
+      "concurrency_group": "scope/artifacts",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-133-P",
+          "BR-133-N",
+          "BR-133-R"
+        ],
+        "receipt": "BR-133/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r3-artifacts.md#br-133"
+    },
+    {
+      "id": "BR-134",
+      "title": "[BR-134] Verify multi-format review and publishing",
+      "milestone": "R3",
+      "release": "R3",
+      "priority": "P1",
+      "depends_on": [
+        "BR-128",
+        "BR-129",
+        "BR-130",
+        "BR-132",
+        "BR-133",
+        "BR-113"
+      ],
+      "dependents": [],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-128",
+        "BR-129",
+        "BR-130",
+        "BR-132",
+        "BR-133",
+        "BR-113"
+      ],
+      "workstream": "artifacts/publication",
+      "write_scope": [
+        "spec/artifacts/publication.md",
+        "tests/acceptance/BR-134/",
+        "crates/bridge-artifacts/src/publication.rs"
+      ],
+      "concurrency_group": "scope/artifacts",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-134-P",
+          "BR-134-N",
+          "BR-134-R"
+        ],
+        "receipt": "BR-134/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r3-artifacts.md#br-134"
+    },
+    {
+      "id": "BR-135",
+      "title": "[BR-135] Specify companion trust and synchronization",
+      "milestone": "R4",
+      "release": "R4",
+      "priority": "P0",
+      "depends_on": [
+        "BR-107",
+        "BR-110"
+      ],
+      "dependents": [
+        "BR-136",
+        "BR-138",
+        "BR-140",
+        "BR-142"
+      ],
+      "wave": 21,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-107",
+        "BR-110"
+      ],
+      "workstream": "clients/contract",
+      "write_scope": [
+        "spec/clients/contract.md",
+        "tests/acceptance/BR-135/",
+        "crates/bridge-clients/src/contract.rs"
+      ],
+      "concurrency_group": "scope/clients",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-135-P",
+          "BR-135-N",
+          "BR-135-R"
+        ],
+        "receipt": "BR-135/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r4-clients.md#br-135"
+    },
+    {
+      "id": "BR-136",
+      "title": "[BR-136] Qualify iOS simulator and physical-device builds",
+      "milestone": "R4",
+      "release": "R4",
+      "priority": "P2",
+      "depends_on": [
+        "BR-135"
+      ],
+      "dependents": [
+        "BR-137"
+      ],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-135"
+      ],
+      "workstream": "clients/ios",
+      "write_scope": [
+        "spec/clients/ios.md",
+        "tests/acceptance/BR-136/",
+        "crates/bridge-clients/src/ios.rs",
+        ".github/workflow-templates/companions.yml"
+      ],
+      "concurrency_group": "scope/companion-workflow",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-136-P",
+          "BR-136-N",
+          "BR-136-R"
+        ],
+        "receipt": "BR-136/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r4-clients.md#br-136"
+    },
+    {
+      "id": "BR-137",
+      "title": "[BR-137] Gate iOS signing and TestFlight review",
+      "milestone": "R4",
+      "release": "R4",
+      "priority": "P2",
+      "depends_on": [
+        "BR-136"
+      ],
+      "dependents": [
+        "BR-144"
+      ],
+      "wave": 23,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-136"
+      ],
+      "workstream": "distribution/ios",
+      "write_scope": [
+        "spec/distribution/ios.md",
+        "tests/acceptance/BR-137/",
+        "crates/bridge-distribution/src/ios.rs",
+        ".github/workflow-templates/companions.yml"
+      ],
+      "concurrency_group": "scope/companion-workflow",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-137-P",
+          "BR-137-N",
+          "BR-137-R"
+        ],
+        "receipt": "BR-137/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r4-clients.md#br-137"
+    },
+    {
+      "id": "BR-138",
+      "title": "[BR-138] Qualify Android host and emulator builds",
+      "milestone": "R4",
+      "release": "R4",
+      "priority": "P2",
+      "depends_on": [
+        "BR-135"
+      ],
+      "dependents": [
+        "BR-139"
+      ],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-135"
+      ],
+      "workstream": "clients/android",
+      "write_scope": [
+        "spec/clients/android.md",
+        "tests/acceptance/BR-138/",
+        "crates/bridge-clients/src/android.rs",
+        ".github/workflow-templates/companions.yml"
+      ],
+      "concurrency_group": "scope/companion-workflow",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-138-P",
+          "BR-138-N",
+          "BR-138-R"
+        ],
+        "receipt": "BR-138/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r4-clients.md#br-138"
+    },
+    {
+      "id": "BR-139",
+      "title": "[BR-139] Gate Android signing and Play testing",
+      "milestone": "R4",
+      "release": "R4",
+      "priority": "P2",
+      "depends_on": [
+        "BR-138"
+      ],
+      "dependents": [
+        "BR-144"
+      ],
+      "wave": 23,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-138"
+      ],
+      "workstream": "distribution/android",
+      "write_scope": [
+        "spec/distribution/android.md",
+        "tests/acceptance/BR-139/",
+        "crates/bridge-distribution/src/android.rs",
+        ".github/workflow-templates/companions.yml"
+      ],
+      "concurrency_group": "scope/companion-workflow",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-139-P",
+          "BR-139-N",
+          "BR-139-R"
+        ],
+        "receipt": "BR-139/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r4-clients.md#br-139"
+    },
+    {
+      "id": "BR-140",
+      "title": "[BR-140] Build immutable web and PWA distributions",
+      "milestone": "R4",
+      "release": "R4",
+      "priority": "P2",
+      "depends_on": [
+        "BR-135"
+      ],
+      "dependents": [
+        "BR-141",
+        "BR-143"
+      ],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-135"
+      ],
+      "workstream": "clients/web",
+      "write_scope": [
+        "spec/clients/web.md",
+        "tests/acceptance/BR-140/",
+        "crates/bridge-clients/src/web.rs",
+        ".github/workflow-templates/companions.yml"
+      ],
+      "concurrency_group": "scope/companion-workflow",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-140-P",
+          "BR-140-N",
+          "BR-140-R"
+        ],
+        "receipt": "BR-140/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r4-clients.md#br-140"
+    },
+    {
+      "id": "BR-141",
+      "title": "[BR-141] Rehearse web promotion and rollback",
+      "milestone": "R4",
+      "release": "R4",
+      "priority": "P2",
+      "depends_on": [
+        "BR-140"
+      ],
+      "dependents": [
+        "BR-144"
+      ],
+      "wave": 23,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-140"
+      ],
+      "workstream": "distribution/web",
+      "write_scope": [
+        "spec/distribution/web.md",
+        "tests/acceptance/BR-141/",
+        "crates/bridge-distribution/src/web.rs",
+        ".github/workflow-templates/companions.yml"
+      ],
+      "concurrency_group": "scope/companion-workflow",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-141-P",
+          "BR-141-N",
+          "BR-141-R"
+        ],
+        "receipt": "BR-141/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r4-clients.md#br-141"
+    },
+    {
+      "id": "BR-142",
+      "title": "[BR-142] Decide the supported Windows mobile experience",
+      "milestone": "R4",
+      "release": "R4",
+      "priority": "P3",
+      "depends_on": [
+        "BR-135",
+        "BR-104",
+        "BR-105"
+      ],
+      "dependents": [
+        "BR-143"
+      ],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-135",
+        "BR-104",
+        "BR-105"
+      ],
+      "workstream": "clients/windows-choice",
+      "write_scope": [
+        "spec/clients/windows-choice.md",
+        "tests/acceptance/BR-142/",
+        "crates/bridge-clients/src/windows_choice.rs",
+        ".github/workflow-templates/companions.yml"
+      ],
+      "concurrency_group": "scope/companion-workflow",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-142-P",
+          "BR-142-N",
+          "BR-142-R"
+        ],
+        "receipt": "BR-142/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r4-clients.md#br-142"
+    },
+    {
+      "id": "BR-143",
+      "title": "[BR-143] Verify Windows handheld delivery",
+      "milestone": "R4",
+      "release": "R4",
+      "priority": "P3",
+      "depends_on": [
+        "BR-142",
+        "BR-140"
+      ],
+      "dependents": [
+        "BR-144"
+      ],
+      "wave": 23,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-142",
+        "BR-140"
+      ],
+      "workstream": "distribution/windows",
+      "write_scope": [
+        "spec/distribution/windows.md",
+        "tests/acceptance/BR-143/",
+        "crates/bridge-distribution/src/windows.rs",
+        ".github/workflow-templates/companions.yml"
+      ],
+      "concurrency_group": "scope/companion-workflow",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-143-P",
+          "BR-143-N",
+          "BR-143-R"
+        ],
+        "receipt": "BR-143/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r4-clients.md#br-143"
+    },
+    {
+      "id": "BR-144",
+      "title": "[BR-144] Validate cross-platform promotion controls",
+      "milestone": "R4",
+      "release": "R4",
+      "priority": "P1",
+      "depends_on": [
+        "BR-137",
+        "BR-139",
+        "BR-141",
+        "BR-143"
+      ],
+      "dependents": [],
+      "wave": 24,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-137",
+        "BR-139",
+        "BR-141",
+        "BR-143"
+      ],
+      "workstream": "distribution/channels",
+      "write_scope": [
+        "spec/distribution/channels.md",
+        "tests/acceptance/BR-144/",
+        "crates/bridge-distribution/src/channels.rs",
+        ".github/workflow-templates/companions.yml"
+      ],
+      "concurrency_group": "scope/companion-workflow",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-144-P",
+          "BR-144-N",
+          "BR-144-R"
+        ],
+        "receipt": "BR-144/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r4-clients.md#br-144"
+    },
+    {
+      "id": "BR-145",
+      "title": "[BR-145] Define enterprise administration and isolation",
+      "milestone": "R5",
+      "release": "R5",
+      "priority": "P0",
+      "depends_on": [
+        "BR-111",
+        "BR-113"
+      ],
+      "dependents": [
+        "BR-146",
+        "BR-147"
+      ],
+      "wave": 22,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-111",
+        "BR-113"
+      ],
+      "workstream": "enterprise/governance",
+      "write_scope": [
+        "spec/enterprise/governance.md",
+        "tests/acceptance/BR-145/",
+        "crates/bridge-enterprise/src/governance.rs"
+      ],
+      "concurrency_group": "scope/enterprise",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-145-P",
+          "BR-145-N",
+          "BR-145-R"
+        ],
+        "receipt": "BR-145/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r5-quality.md#br-145"
+    },
+    {
+      "id": "BR-146",
+      "title": "[BR-146] Gate software factory delivery",
+      "milestone": "R5",
+      "release": "R5",
+      "priority": "P1",
+      "depends_on": [
+        "BR-145",
+        "BR-117",
+        "BR-118"
+      ],
+      "dependents": [
+        "BR-148"
+      ],
+      "wave": 23,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-145",
+        "BR-117",
+        "BR-118"
+      ],
+      "workstream": "enterprise/delivery",
+      "write_scope": [
+        "spec/enterprise/delivery.md",
+        "tests/acceptance/BR-146/",
+        "crates/bridge-enterprise/src/delivery.rs"
+      ],
+      "concurrency_group": "scope/enterprise",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-146-P",
+          "BR-146-N",
+          "BR-146-R"
+        ],
+        "receipt": "BR-146/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r5-quality.md#br-146"
+    },
+    {
+      "id": "BR-147",
+      "title": "[BR-147] Validate audit, recovery and retention",
+      "milestone": "R5",
+      "release": "R5",
+      "priority": "P1",
+      "depends_on": [
+        "BR-145"
+      ],
+      "dependents": [
+        "BR-148"
+      ],
+      "wave": 23,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-145"
+      ],
+      "workstream": "enterprise/records",
+      "write_scope": [
+        "spec/enterprise/records.md",
+        "tests/acceptance/BR-147/"
+      ],
+      "concurrency_group": "scope/enterprise",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-147-P",
+          "BR-147-N",
+          "BR-147-R"
+        ],
+        "receipt": "BR-147/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r5-quality.md#br-147"
+    },
+    {
+      "id": "BR-148",
+      "title": "[BR-148] Determine intended use and GxP scope",
+      "milestone": "R5",
+      "release": "R5",
+      "priority": "P0",
+      "depends_on": [
+        "BR-147",
+        "BR-146"
+      ],
+      "dependents": [
+        "BR-149"
+      ],
+      "wave": 24,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-147",
+        "BR-146"
+      ],
+      "workstream": "quality/intended-use",
+      "write_scope": [
+        "spec/quality/intended-use.md",
+        "tests/acceptance/BR-148/"
+      ],
+      "concurrency_group": "scope/quality",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-148-P",
+          "BR-148-N",
+          "BR-148-R"
+        ],
+        "receipt": "BR-148/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r5-quality.md#br-148"
+    },
+    {
+      "id": "BR-149",
+      "title": "[BR-149] Design deployment-specific qualification",
+      "milestone": "R5",
+      "release": "R5",
+      "priority": "P1",
+      "depends_on": [
+        "BR-148"
+      ],
+      "dependents": [
+        "BR-150"
+      ],
+      "wave": 25,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-148"
+      ],
+      "workstream": "quality/qualification",
+      "write_scope": [
+        "spec/quality/qualification.md",
+        "tests/acceptance/BR-149/"
+      ],
+      "concurrency_group": "scope/quality",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-149-P",
+          "BR-149-N",
+          "BR-149-R"
+        ],
+        "receipt": "BR-149/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r5-quality.md#br-149"
+    },
+    {
+      "id": "BR-150",
+      "title": "[BR-150] Control validated change and periodic review",
+      "milestone": "R5",
+      "release": "R5",
+      "priority": "P1",
+      "depends_on": [
+        "BR-149"
+      ],
+      "dependents": [],
+      "wave": 26,
+      "status": "planned",
+      "blocked_by": [
+        "execution-authorization",
+        "active-release",
+        "BR-149"
+      ],
+      "workstream": "quality/change",
+      "write_scope": [
+        "spec/quality/change.md",
+        "tests/acceptance/BR-150/"
+      ],
+      "concurrency_group": "scope/quality",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-150-P",
+          "BR-150-N",
+          "BR-150-R"
+        ],
+        "receipt": "BR-150/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/r5-quality.md#br-150"
+    },
+    {
+      "id": "BR-151",
+      "title": "[BR-151] Review the publication set before visibility changes",
+      "milestone": "SETUP",
+      "release": "SETUP",
+      "priority": "P0",
+      "depends_on": [],
+      "dependents": [],
+      "wave": 1,
+      "status": "blocked",
+      "blocked_by": [
+        "remote-review",
+        "owner-decision"
+      ],
+      "workstream": "publication/readiness",
+      "write_scope": [
+        "spec/publication/readiness.md"
+      ],
+      "concurrency_group": "scope/publication",
+      "claim": null,
+      "issue_url": null,
+      "acceptance": {
+        "cases": [
+          "BR-151-P",
+          "BR-151-N",
+          "BR-151-R"
+        ],
+        "receipt": "BR-151/receipt.json",
+        "accepted": false,
+        "reviewer_required": true
+      },
+      "specification": "docs/backlog/publication.md#br-151"
+    }
+  ],
+  "engineering_waves": [
+    {
+      "wave": 1,
+      "ids": [
+        "BR-001"
+      ]
+    },
+    {
+      "wave": 2,
+      "ids": [
+        "BR-002",
+        "BR-003",
+        "BR-004",
+        "BR-005"
+      ]
+    },
+    {
+      "wave": 3,
+      "ids": [
+        "BR-006",
+        "BR-007",
+        "BR-009"
+      ]
+    },
+    {
+      "wave": 4,
+      "ids": [
+        "BR-008",
+        "BR-010",
+        "BR-091"
+      ]
+    },
+    {
+      "wave": 5,
+      "ids": [
+        "BR-011",
+        "BR-014",
+        "BR-092",
+        "BR-093"
+      ]
+    },
+    {
+      "wave": 6,
+      "ids": [
+        "BR-012",
+        "BR-013",
+        "BR-016",
+        "BR-017",
+        "BR-019",
+        "BR-094",
+        "BR-015",
+        "BR-095"
+      ]
+    },
+    {
+      "wave": 7,
+      "ids": [
+        "BR-022",
+        "BR-024",
+        "BR-018",
+        "BR-020",
+        "BR-021"
+      ]
+    },
+    {
+      "wave": 8,
+      "ids": [
+        "BR-023",
+        "BR-029",
+        "BR-051",
+        "BR-055",
+        "BR-025",
+        "BR-027",
+        "BR-088"
+      ]
+    },
+    {
+      "wave": 9,
+      "ids": [
+        "BR-030",
+        "BR-031",
+        "BR-096",
+        "BR-026",
+        "BR-028",
+        "BR-080"
+      ]
+    },
+    {
+      "wave": 10,
+      "ids": [
+        "BR-032",
+        "BR-052",
+        "BR-087",
+        "BR-097",
+        "BR-033",
+        "BR-034",
+        "BR-037",
+        "BR-045",
+        "BR-056",
+        "BR-059",
+        "BR-063",
+        "BR-066",
+        "BR-075",
+        "BR-078",
+        "BR-083"
+      ]
+    },
+    {
+      "wave": 11,
+      "ids": [
+        "BR-035",
+        "BR-038",
+        "BR-042",
+        "BR-053",
+        "BR-057",
+        "BR-060",
+        "BR-065",
+        "BR-068",
+        "BR-072"
+      ]
+    },
+    {
+      "wave": 12,
+      "ids": [
+        "BR-036",
+        "BR-039",
+        "BR-040",
+        "BR-044",
+        "BR-054",
+        "BR-058",
+        "BR-061",
+        "BR-069",
+        "BR-073",
+        "BR-074",
+        "BR-079",
+        "BR-084"
+      ]
+    },
+    {
+      "wave": 13,
+      "ids": [
+        "BR-050",
+        "BR-041",
+        "BR-043",
+        "BR-046",
+        "BR-062",
+        "BR-064",
+        "BR-067",
+        "BR-081",
+        "BR-085"
+      ]
+    },
+    {
+      "wave": 14,
+      "ids": [
+        "BR-047",
+        "BR-048",
+        "BR-049",
+        "BR-071",
+        "BR-076",
+        "BR-082",
+        "BR-086",
+        "BR-090"
+      ]
+    },
+    {
+      "wave": 15,
+      "ids": [
+        "BR-070",
+        "BR-077",
+        "BR-089"
+      ]
+    },
+    {
+      "wave": 16,
+      "ids": [
+        "BR-098",
+        "BR-099",
+        "BR-100",
+        "BR-101",
+        "BR-102",
+        "BR-103",
+        "BR-104",
+        "BR-105"
+      ]
+    },
+    {
+      "wave": 17,
+      "ids": [
+        "BR-106"
+      ]
+    },
+    {
+      "wave": 18,
+      "ids": [
+        "BR-107"
+      ]
+    },
+    {
+      "wave": 19,
+      "ids": [
+        "BR-108",
+        "BR-112",
+        "BR-127"
+      ]
+    },
+    {
+      "wave": 20,
+      "ids": [
+        "BR-109",
+        "BR-110",
+        "BR-128",
+        "BR-129",
+        "BR-130",
+        "BR-131",
+        "BR-133"
+      ]
+    },
+    {
+      "wave": 21,
+      "ids": [
+        "BR-113",
+        "BR-135",
+        "BR-111",
+        "BR-132"
+      ]
+    },
+    {
+      "wave": 22,
+      "ids": [
+        "BR-145",
+        "BR-134",
+        "BR-114",
+        "BR-115",
+        "BR-116",
+        "BR-117",
+        "BR-118",
+        "BR-119",
+        "BR-120",
+        "BR-121",
+        "BR-122",
+        "BR-136",
+        "BR-138",
+        "BR-140",
+        "BR-123",
+        "BR-124",
+        "BR-125",
+        "BR-126",
+        "BR-142"
+      ]
+    },
+    {
+      "wave": 23,
+      "ids": [
+        "BR-146",
+        "BR-147",
+        "BR-137",
+        "BR-139",
+        "BR-141",
+        "BR-143"
+      ]
+    },
+    {
+      "wave": 24,
+      "ids": [
+        "BR-148",
+        "BR-144"
+      ]
+    },
+    {
+      "wave": 25,
+      "ids": [
+        "BR-149"
+      ]
+    },
+    {
+      "wave": 26,
+      "ids": [
+        "BR-150"
+      ]
+    }
+  ],
+  "fixture_defaults": "Synthetic cases only. Candidate resources and endpoints available, no conflicting claims, approved release and accepted predecessors unless overridden. No other candidates. Null means select none.",
+  "selection_fixtures": [
+    {
+      "name": "no active release",
+      "active_release": null,
+      "mock_candidates": {},
+      "expected": null
+    },
+    {
+      "name": "predecessor not accepted",
+      "active_release": "R1",
+      "mock_candidates": {
+        "BR-002": {
+          "status": "ready",
+          "unaccepted": [
+            "BR-001"
+          ]
+        }
+      },
+      "expected": null
+    },
+    {
+      "name": "same file already reserved",
+      "active_release": "R4",
+      "mock_candidates": {
+        "BR-136": {
+          "status": "ready",
+          "conflicting_path": ".github/workflow-templates/companions.yml"
+        }
+      },
+      "expected": null
+    },
+    {
+      "name": "expired claim is fenced",
+      "active_release": "R1",
+      "mock_candidates": {
+        "BR-003": {
+          "status": "ready",
+          "overlap_claim": "expired"
+        }
+      },
+      "expected": null
+    },
+    {
+      "name": "unknown claim is fenced",
+      "active_release": "R1",
+      "mock_candidates": {
+        "BR-004": {
+          "status": "ready",
+          "overlap_claim": "unknown"
+        }
+      },
+      "expected": null
+    },
+    {
+      "name": "priority before ID",
+      "active_release": "R1",
+      "mock_candidates": {
+        "BR-015": {
+          "status": "ready"
+        },
+        "BR-022": {
+          "status": "ready"
+        }
+      },
+      "expected": "BR-022"
+    },
+    {
+      "name": "stable ID breaks equal rank",
+      "active_release": "R1",
+      "mock_candidates": {
+        "BR-003": {
+          "status": "ready"
+        },
+        "BR-004": {
+          "status": "ready"
+        }
+      },
+      "expected": "BR-003"
+    },
+    {
+      "name": "unavailable lane does not block peers",
+      "active_release": "R1",
+      "mock_candidates": {
+        "BR-003": {
+          "status": "ready",
+          "available": false
+        },
+        "BR-004": {
+          "status": "ready"
+        }
+      },
+      "expected": "BR-004"
+    },
+    {
+      "name": "later release unavailable",
+      "active_release": "R1",
+      "mock_candidates": {
+        "BR-108": {
+          "status": "ready"
+        }
+      },
+      "expected": null
+    },
+    {
+      "name": "earlier wave first",
+      "active_release": "R1",
+      "mock_candidates": {
+        "BR-009": {
+          "status": "ready"
+        },
+        "BR-003": {
+          "status": "ready"
+        }
+      },
+      "expected": "BR-003"
+    },
+    {
+      "name": "group already reserved",
+      "active_release": "R1",
+      "mock_candidates": {
+        "BR-004": {
+          "status": "ready",
+          "conflicting_group": "scope/baseline"
+        }
+      },
+      "expected": null
+    },
+    {
+      "name": "claimed entry excluded",
+      "active_release": "R1",
+      "mock_candidates": {
+        "BR-003": {
+          "status": "claimed"
+        },
+        "BR-019": {
+          "status": "blocked"
+        }
+      },
+      "expected": null
+    }
+  ]
+}

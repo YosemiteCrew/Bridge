@@ -1,0 +1,68 @@
+# Staged only. See docs/CI.md for prerequisites and activation gates.
+name: Signing rehearsal
+'on':
+  workflow_dispatch:
+    inputs:
+      reviewed_sha:
+        description: Exact reviewed default branch commit
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: bridge-signing-rehearsal
+  cancel-in-progress: false
+jobs:
+  rehearse:
+    runs-on: ${{ matrix.host }}
+    timeout-minutes: 45
+    environment: offline-rehearsal
+    strategy:
+      max-parallel: 2
+      fail-fast: false
+      matrix:
+        include:
+        - host: macos-15
+          channel: ios
+        - host: ubuntu-24.04
+          channel: android
+        - host: windows-2025
+          channel: windows
+        - host: macos-15
+          channel: macos
+        - host: ubuntu-24.04
+          channel: linux
+    steps:
+    - name: Require the approved repository, default branch and selected commit
+      shell: bash
+      run: |-
+        set -euo pipefail
+        test "$REPOSITORY" = "YosemiteCrew/Bridge"
+        test "$BRANCH" = "refs/heads/$DEFAULT_BRANCH"
+        test "$REVIEWED" = "$GITHUB_SHA"
+        test "$PROTECTED" = true
+        test "$GITHUB_RUN_ATTEMPT" = 1
+      env:
+        REPOSITORY: ${{ github.repository }}
+        BRANCH: ${{ github.ref }}
+        DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        REVIEWED: ${{ inputs.reviewed_sha }}
+        PROTECTED: ${{ github.ref_protected }}
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      with:
+        ref: ${{ github.sha }}
+        persist-credentials: false
+        fetch-depth: 1
+    - name: Verify approved tool image and inputs
+      shell: bash
+      run: |-
+        set -euo pipefail
+        bridge-ci doctor --profile rehearsal --revision "$GITHUB_SHA" --require-included
+    - name: Require offline signing rehearsal and independent digest readback
+      shell: bash
+      run: |-
+        set -euo pipefail
+        bridge-ci rehearsal --require-egress-disabled --channel "$CHANNEL" --revision "$GITHUB_SHA" --require-preapproved-signed-input --no-publish --output "$RUNNER_TEMP/rehearsal"
+        bridge-ci verify-rehearsal --path "$RUNNER_TEMP/rehearsal" --revision "$GITHUB_SHA" --require-signature --require-zero-uploads --require-recovery
+      env:
+        CHANNEL: ${{ matrix.channel }}
