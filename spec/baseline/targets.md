@@ -1,6 +1,6 @@
 # BR-005 · Native target and channel decisions
 
-[A01 source register](../../docs/PARITY.md#family-register) · [Distribution gate](../../docs/RELEASE-GATES.md) · [Host obligations](../../docs/backlog/r1-release.md#br-098) · [Independent replay](../../tests/acceptance/BR-005/README.md)
+[A01 source register](../../docs/PARITY.md#family-register) · [Distribution gate](../../docs/RELEASE-GATES.md) · [Host obligations](../../docs/backlog/r1-release.md#br-098) · [Replay files](../../tests/acceptance/BR-005/)
 
 ## Decision
 
@@ -44,7 +44,7 @@ The eight issues share `scope/targets`. Reserve them serially when individually 
 
 These **70 review rows** separate obligations and proposals. All remain blocked. They do not authorize channel activation. Compare target IDs in `BUILD.bazel` lines 16–51, `MODULE.bazel` lines 58–67, `scripts/ci-release-build-binaries.ts` lines 20–77 and `.github/workflows/ci.yml` lines 780–842 and 961–1145. Compare leaf metadata in `packages/natives/scripts/gen-npm-packages.ts` lines 51–58 and 81–103 with the loader, updater and actual CI tags at lines 1209 and 1244. Check `scripts/ci-build-upload.ts` lines 64–78, `scripts/ci-update-brew-formula.ts` lines 33–38, `nix/release.nix` lines 58–118 and CI lines 1348–1353 and 1501–1511.
 
-The build job uses one Linux host. The separate installer job at lines 724–738 stages only linux-x64. The CLI smoke path declares 15 smoke calls, including worker probes. This is insufficient evidence of every installer, desktop session, microphone, entitlement or hardware path. Cross-check ELF interpreter detection in `scripts/host-detect.ts` against the OS markers used by the shell installer and build-service updater. Distinguish CPU as reported by the process from the physical architecture. Keep separate GNU and musl artifact directories, caches and receipts even when the addon basenames collide.
+All eight build legs declare the same Ubuntu 22.04 runner label. This says nothing about the number or identity of physical hosts. The separate installer job at lines 724–738 stages only linux-x64. The CLI smoke path declares 15 smoke calls, including worker probes. This is insufficient evidence of every installer, desktop session, microphone, entitlement or hardware path. Cross-check ELF interpreter detection in `scripts/host-detect.ts` against the OS markers used by the shell installer and build-service updater. Distinguish CPU as reported by the process from the physical architecture. Keep separate GNU and musl artifact directories, caches and receipts even when the addon basenames collide.
 
 ## Evidence to collect later
 
