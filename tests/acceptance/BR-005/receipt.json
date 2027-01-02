@@ -1,0 +1,132 @@
+[
+  {
+    "schema": 1,
+    "issue": "BR-005",
+    "case": "BR-005-P",
+    "requirement": "Reconcile eight build, smoke and service targets and six native package leaves",
+    "source": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "candidate_sha": "08c17b18f9fb73a02b337484d059130960c34033",
+    "artifact_digest": "sha256:401eeb39a29a64a4d0e0650b75839c918f2b1d40838e1b80d9490d758ca18da4",
+    "fixture_digest": "sha256:e75c46a7f8e786ef7bf88ea956738aba6e6d8d64dd5a79b8b6b5bc9ccc7c9718",
+    "environment": {
+      "target": "linux-x86_64",
+      "channel": "offline-static-source",
+      "python": "3.12.16",
+      "policy_revision": 3
+    },
+    "expected": {
+      "standalone": 8,
+      "triples": 8,
+      "smoke_routes": 8,
+      "registry_leaves": 6,
+      "musl_leaves": 0,
+      "nix": 4,
+      "formula": 4,
+      "reference_sources": 27,
+      "review_rows": 70,
+      "executed": 0,
+      "runtime_verified": false
+    },
+    "observed": {
+      "standalone": 8,
+      "triples": 8,
+      "smoke_routes": 8,
+      "registry_leaves": 6,
+      "musl_leaves": 0,
+      "nix": 4,
+      "formula": 4,
+      "reference_sources": 27,
+      "review_rows": 70,
+      "executed": 0,
+      "runtime_verified": false
+    },
+    "outcome": "PASS",
+    "gaps": [],
+    "verifier_role": "independent-quality-verifier",
+    "observed_at_utc": "2027-01-02T13:39:46Z"
+  },
+  {
+    "schema": 1,
+    "issue": "BR-005",
+    "case": "BR-005-N",
+    "requirement": "Hold unavailable, translated, cross-built and unsupported device claims outside native coverage",
+    "source": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "candidate_sha": "08c17b18f9fb73a02b337484d059130960c34033",
+    "artifact_digest": "sha256:401eeb39a29a64a4d0e0650b75839c918f2b1d40838e1b80d9490d758ca18da4",
+    "fixture_digest": "sha256:e75c46a7f8e786ef7bf88ea956738aba6e6d8d64dd5a79b8b6b5bc9ccc7c9718",
+    "environment": {
+      "target": "linux-x86_64",
+      "channel": "offline-static-source",
+      "python": "3.12.16",
+      "policy_revision": 3
+    },
+    "expected": {
+      "cross_build": "GAP",
+      "native_false": "GAP",
+      "emulated": "GAP",
+      "unavailable": "GAP",
+      "reused_host": "GAP",
+      "worker_ping": "GAP",
+      "unproved_hardware": "GAP",
+      "stale_source": "GAP",
+      "synthetic_release": "HOLD",
+      "device_verified": false,
+      "runtime_verified": false
+    },
+    "observed": {
+      "cross_build": "GAP",
+      "native_false": "GAP",
+      "emulated": "GAP",
+      "unavailable": "GAP",
+      "reused_host": "GAP",
+      "worker_ping": "GAP",
+      "unproved_hardware": "GAP",
+      "stale_source": "GAP",
+      "synthetic_release": "HOLD",
+      "device_verified": false,
+      "runtime_verified": false
+    },
+    "outcome": "PASS",
+    "gaps": [],
+    "verifier_role": "independent-quality-verifier",
+    "observed_at_utc": "2027-01-02T13:39:46Z"
+  },
+  {
+    "schema": 1,
+    "issue": "BR-005",
+    "case": "BR-005-R",
+    "requirement": "Invalidate the matrix and restore the same source-only decision",
+    "source": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "candidate_sha": "08c17b18f9fb73a02b337484d059130960c34033",
+    "artifact_digest": "sha256:401eeb39a29a64a4d0e0650b75839c918f2b1d40838e1b80d9490d758ca18da4",
+    "fixture_digest": "sha256:e75c46a7f8e786ef7bf88ea956738aba6e6d8d64dd5a79b8b6b5bc9ccc7c9718",
+    "environment": {
+      "target": "linux-x86_64",
+      "channel": "offline-static-source",
+      "python": "3.12.16",
+      "policy_revision": 3
+    },
+    "expected": {
+      "truncated": "GAP",
+      "missing_target": "GAP",
+      "missing_track": "GAP",
+      "restored": "STATIC_MATCH",
+      "identical_outputs": true,
+      "durable_input_changes": 0,
+      "runtime_verified": false
+    },
+    "observed": {
+      "truncated": "GAP",
+      "missing_target": "GAP",
+      "missing_track": "GAP",
+      "restored": "STATIC_MATCH",
+      "identical_outputs": true,
+      "durable_input_changes": 0,
+      "runtime_verified": false
+    },
+    "outcome": "PASS",
+    "gaps": [],
+    "verifier_role": "independent-quality-verifier",
+    "observed_at_utc": "2027-01-02T13:39:46Z"
+  }
+]
