@@ -1,0 +1,132 @@
+[
+  {
+    "schema": 1,
+    "issue": "BR-002",
+    "case": "BR-002-P",
+    "requirement": "clean-source-and-recipient-inventory",
+    "source": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "candidate_sha": "8f9c9869f91790276dace8ba601c7ef87de9cf8d",
+    "artifact_digest": "sha256:143f83252c4134fca9d4c59db5b1b145fbd54cc12c6ceba6b359ad4d941394fa",
+    "fixture_digest": "sha256:ea515393feb76b55e7019f03afd31880954eee7a5b0a4270c9c9d175b7e9b353",
+    "environment": {
+      "target": "linux-x86_64",
+      "channel": "offline-source-and-synthetic-packet",
+      "python": "3.12.16",
+      "policy_revision": 3
+    },
+    "expected": {
+      "base_files": 56,
+      "reference_files": 13061,
+      "notice_files": 42,
+      "notice_sha256": "16c45f9d667442781f03fa198914cc39abcaa48ec5ed8f644643e554ca2fbf63",
+      "release_license_equal": true,
+      "exact_file_overlap": 0,
+      "cargo_members": 19,
+      "cargo_records": 984,
+      "package_members": 16,
+      "bun_records": 358,
+      "auxiliary_members": 4,
+      "synthetic_components": 4,
+      "distribution_allowed": false
+    },
+    "observed": {
+      "base_files": 56,
+      "reference_files": 13061,
+      "notice_files": 42,
+      "notice_sha256": "16c45f9d667442781f03fa198914cc39abcaa48ec5ed8f644643e554ca2fbf63",
+      "release_license_equal": true,
+      "exact_file_overlap": 0,
+      "cargo_members": 19,
+      "cargo_records": 984,
+      "package_members": 16,
+      "bun_records": 358,
+      "auxiliary_members": 4,
+      "synthetic_components": 4,
+      "distribution_allowed": false
+    },
+    "outcome": "PASS",
+    "gaps": [],
+    "verifier_role": "independent-quality-verifier",
+    "observed_at_utc": "2027-01-02T12:47:21Z"
+  },
+  {
+    "schema": 1,
+    "issue": "BR-002",
+    "case": "BR-002-N",
+    "requirement": "unmatched-assets-and-inconsistent-source",
+    "source": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "candidate_sha": "8f9c9869f91790276dace8ba601c7ef87de9cf8d",
+    "artifact_digest": "sha256:143f83252c4134fca9d4c59db5b1b145fbd54cc12c6ceba6b359ad4d941394fa",
+    "fixture_digest": "sha256:ea515393feb76b55e7019f03afd31880954eee7a5b0a4270c9c9d175b7e9b353",
+    "environment": {
+      "target": "linux-x86_64",
+      "channel": "offline-source-and-synthetic-packet",
+      "python": "3.12.16",
+      "policy_revision": 3
+    },
+    "expected": {
+      "unmatched_font": "HOLD",
+      "unmatched_tokenizer": "HOLD",
+      "unmatched_codec": "HOLD",
+      "version_drift": "HOLD",
+      "notice_drift": "HOLD",
+      "wrong_source_revision": "HOLD",
+      "unresolved_covered_source": "HOLD",
+      "distribution_allowed": false
+    },
+    "observed": {
+      "unmatched_font": "HOLD",
+      "unmatched_tokenizer": "HOLD",
+      "unmatched_codec": "HOLD",
+      "version_drift": "HOLD",
+      "notice_drift": "HOLD",
+      "wrong_source_revision": "HOLD",
+      "unresolved_covered_source": "HOLD",
+      "distribution_allowed": false
+    },
+    "outcome": "PASS",
+    "gaps": [],
+    "verifier_role": "independent-quality-verifier",
+    "observed_at_utc": "2027-01-02T12:47:21Z"
+  },
+  {
+    "schema": 1,
+    "issue": "BR-002",
+    "case": "BR-002-R",
+    "requirement": "interrupted-capture-and-prerequisite-recovery",
+    "source": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "candidate_sha": "8f9c9869f91790276dace8ba601c7ef87de9cf8d",
+    "artifact_digest": "sha256:143f83252c4134fca9d4c59db5b1b145fbd54cc12c6ceba6b359ad4d941394fa",
+    "fixture_digest": "sha256:ea515393feb76b55e7019f03afd31880954eee7a5b0a4270c9c9d175b7e9b353",
+    "environment": {
+      "target": "linux-x86_64",
+      "channel": "offline-source-and-synthetic-packet",
+      "python": "3.12.16",
+      "policy_revision": 3
+    },
+    "expected": {
+      "truncated_archive": "HOLD",
+      "changed_license": "HOLD",
+      "restoration": "MATCH",
+      "same_report": true,
+      "observed_durable_input_changes": 0,
+      "stale_offer_after_switch": "HOLD",
+      "restored_offer": "MATCH",
+      "distribution_allowed": false
+    },
+    "observed": {
+      "truncated_archive": "HOLD",
+      "changed_license": "HOLD",
+      "restoration": "MATCH",
+      "same_report": true,
+      "observed_durable_input_changes": 0,
+      "stale_offer_after_switch": "HOLD",
+      "restored_offer": "MATCH",
+      "distribution_allowed": false
+    },
+    "outcome": "PASS",
+    "gaps": [],
+    "verifier_role": "independent-quality-verifier",
+    "observed_at_utc": "2027-01-02T12:47:21Z"
+  }
+]

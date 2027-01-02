@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "base": {
+    "revision": "de85451bd585a0f42c4df83c0e88ed5bac895f7e",
+    "tree": "988d79671ffb85662c18d220111d912302615e4c",
+    "license": "AGPL-3.0-only",
+    "license_sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "files": 56,
+    "bytes": 791564,
+    "inventory_sha256": "d47f37f64ed0b6102b2f414b6637fe69314599bb66883cf75a72988867804ab9",
+    "bundled_reference_files": 0
+  },
+  "reference": {
+    "commit": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "version": "19.9.1",
+    "archive_sha256": "90554e398f838b38483c021d39e110cf4a351b2c639cc194706874b3e4c50571",
+    "archive_bytes": 105743869,
+    "files": 13061,
+    "bytes": 252937787,
+    "notice_files": 42,
+    "notice_digests": 23,
+    "notice_bytes": 948228,
+    "notice_inventory_sha256": "61839aa9586517702f1deb727b50c5391334e154ff8fbf25cdfc6c8ec4f633b8",
+    "license_bytes": 1144,
+    "license_sha256": "16c45f9d667442781f03fa198914cc39abcaa48ec5ed8f644643e554ca2fbf63",
+    "cargo_members": 19,
+    "cargo_vendored": 7,
+    "lock_entries": {
+      "local": 19,
+      "git": 25,
+      "registry": 940
+    },
+    "js_members": 16,
+    "js_matching_version": 12,
+    "bun_lock_entries": 358,
+    "patches": 9,
+    "release_files": 12,
+    "release_bytes": 3033845985
+  },
+  "cases": {
+    "BR-002-P": "Match the clean source inventory, notices, actual versions and a synthetic complete bundle. Distribution stays on hold.",
+    "BR-002-N": "Hold unmatched fonts, tokenizers and codecs, mismatched versions, rights changes and conflicting source links, even with matching names.",
+    "BR-002-R": "Refuse a truncated capture and a changed prerequisite. Recover the exact original report with no durable changes."
+  }
+}

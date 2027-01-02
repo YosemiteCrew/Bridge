@@ -1,0 +1,106 @@
+{
+  "commit": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+  "archive_sha256": "90554e398f838b38483c021d39e110cf4a351b2c639cc194706874b3e4c50571",
+  "source_files": 13061,
+  "ids_sha256": "8a5d725d822edb76a8229789c22913b5add65db6b22711f67ae8175e2d0aa243",
+  "leaves_sha256": "2b5c596666200e6bb446cb885eb3f7ad3883707fd73954476de5185c00c68fdc",
+  "triples_sha256": "f6316c0bfdc3c726cb01c8a3fcbecd2092c838d45d28c7eeeb19a1ba0829ec99",
+  "targets": [
+    {
+      "owner": "BR-098",
+      "id": "linux-x64",
+      "triple": "x86_64-unknown-linux-gnu",
+      "service": "linux-x86_64",
+      "runner": "ubuntu-22.04",
+      "nix": "x86_64-linux",
+      "os": "Linux",
+      "abi": "glibc",
+      "form": "ELF tar",
+      "probe": "X11 session, case-sensitive files and glibc symbol scan"
+    },
+    {
+      "owner": "BR-099",
+      "id": "linux-arm64",
+      "triple": "aarch64-unknown-linux-gnu",
+      "service": "linux-arm64",
+      "runner": "ubuntu-24.04-arm",
+      "nix": "aarch64-linux",
+      "os": "Linux",
+      "abi": "glibc",
+      "form": "ELF tar",
+      "probe": "arm64 loader, Wayland consent and lock contention"
+    },
+    {
+      "owner": "BR-100",
+      "id": "linux-musl-x64",
+      "triple": "x86_64-unknown-linux-musl",
+      "service": "linux-musl-x86_64",
+      "runner": "ubuntu-22.04",
+      "nix": null,
+      "os": "Linux",
+      "abi": "musl",
+      "form": "ELF tar",
+      "probe": "Alpine loader and PTY without glibc compatibility packages"
+    },
+    {
+      "owner": "BR-101",
+      "id": "linux-musl-arm64",
+      "triple": "aarch64-unknown-linux-musl",
+      "service": "linux-musl-arm64",
+      "runner": "ubuntu-24.04-arm",
+      "nix": null,
+      "os": "Linux",
+      "abi": "musl",
+      "form": "ELF tar",
+      "probe": "Alpine arm64 loader, signal delivery and certificate paths"
+    },
+    {
+      "owner": "BR-102",
+      "id": "darwin-x64",
+      "triple": "x86_64-apple-darwin",
+      "service": "macos-x86_64",
+      "runner": "macos-15-intel",
+      "nix": "x86_64-darwin",
+      "os": "macOS",
+      "abi": "libSystem",
+      "form": "notarized package",
+      "probe": "Intel Mac, APFS clone and quarantine launch"
+    },
+    {
+      "owner": "BR-103",
+      "id": "darwin-arm64",
+      "triple": "aarch64-apple-darwin",
+      "service": "macos-arm64",
+      "runner": "macos-15",
+      "nix": "aarch64-darwin",
+      "os": "macOS",
+      "abi": "libSystem",
+      "form": "notarized package",
+      "probe": "Apple silicon, microphone consent and APFS recovery"
+    },
+    {
+      "owner": "BR-104",
+      "id": "win32-x64",
+      "triple": "x86_64-pc-windows-msvc",
+      "service": "windows-x86_64",
+      "runner": "windows-2025",
+      "nix": null,
+      "os": "Windows",
+      "abi": "MSVC",
+      "form": "signed ZIP",
+      "probe": "ConPTY, path handling and block cloning"
+    },
+    {
+      "owner": "BR-105",
+      "id": "win32-arm64",
+      "triple": "aarch64-pc-windows-msvc",
+      "service": "windows-arm64",
+      "runner": "windows-11-arm",
+      "nix": null,
+      "os": "Windows",
+      "abi": "MSVC",
+      "form": "signed ARM64 payload",
+      "probe": "native ARM64, pipes and ProjFS fallback"
+    }
+  ]
+}

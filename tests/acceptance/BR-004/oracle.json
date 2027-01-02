@@ -1,0 +1,139 @@
+{
+  "commit": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+  "archive_sha256": "90554e398f838b38483c021d39e110cf4a351b2c639cc194706874b3e4c50571",
+  "source_files": 13061,
+  "groups": {
+    "js": [
+      3734,
+      "ebc5ac5dc22546342ad7e591d94eef86d1b89ea11cfbc9cbda297f0b415f06f4"
+    ],
+    "agent": [
+      2355,
+      "6a20d3f723965b9c3f10875bc00decc27794fe5fd2385ee12b8db2f3e22a140e"
+    ],
+    "workspace": [
+      1079,
+      "745b2619f29f984e48cb4b54b7ec7f134fa26a1f03fc7e914a8103c8f50c31a7"
+    ],
+    "integration": [
+      111,
+      "b2e2e6915d965d48bfd04b077ac26bef08b8a59ae428a5cc057e3337bf066977"
+    ],
+    "selected": [
+      3545,
+      "cc76afabc2d9d477bdd13f31a38476d75f545d3244f4b8517cb0bbf893694a29"
+    ],
+    "omitted": [
+      189,
+      "5589d4d6cbfd454c4b2131fa8edbbfda9a175945f2cb88862fa94147c5f8288c"
+    ],
+    "sdk": [
+      16,
+      "6889989c994c184e731fc89b9991a6f467f700dcfb20abdab15c46a1dcb68d82"
+    ],
+    "fixtures": [
+      853,
+      "ee23bd28e53d39a0d3e0fdd78a44e2e5f1fd715719580419e2a0683c59768af0"
+    ],
+    "test_tree": [
+      4653,
+      "1abc768b76c0c8a51d506064418967ee8c0e523c665c0e71b77e340922be6a8e"
+    ],
+    "named_tree": [
+      3727,
+      "f6a6807930f06a6d0be833ccf473a950f830f78ac14c3c38aa15a6856568027f"
+    ],
+    "rust": [
+      925,
+      "d83c79f292764656ac74f0b3b5cb2ab988a57ea8dfa7bd268c530bff6d995261"
+    ],
+    "first_party": [
+      895,
+      "f5008ae576915a31e675cea4edcd2329c2adfb468e3bf8cd4df5ede0adc121b7"
+    ],
+    "vendor": [
+      25,
+      "7141d6155734ebee81ffa1bdb13e64e4ce03f1656ab485e9e5cbab09e9a5db4a"
+    ],
+    "ignored_rust": [
+      19,
+      "8016d5e25c46335a90a54425dce3103c9448d3108e69a60bf08ae6f0e9f31315"
+    ],
+    "rust_integration": [
+      64,
+      "a8add9486336c8e23beb9833968c0806a93ba087acd0a933b0271dff9a2d6168"
+    ],
+    "roots": [
+      57,
+      "13950b0b749e76a795c4186bd2c6a28edacbe64569e46be06a812c6e15cce954"
+    ],
+    "explicit": [
+      3,
+      "d7b29a2e303c0b1e3180bf85ee3e7871cc4a2cf96ef669f10a1256da38410977"
+    ],
+    "conditional": [
+      302,
+      "9d6d53676227e45ffff6569b0e288754d0669d18c4caa6d6985f130d36314ab9"
+    ],
+    "benchmark": [
+      43,
+      "9a266a1516aa19d0a67d31d1217120c76349344869d4be895b15f7bfc7f2f66a"
+    ],
+    "secondary": [
+      22,
+      "9455e08912bc74f4a129203ae693dbc078e0772f6c2852568cc3f250ea88ae92"
+    ],
+    "extra_imports": [
+      79,
+      "63a10e26c04bbbb9c53a11e4a1ea3c9e275db7b005332a76498d06ab08f9f9ea"
+    ],
+    "sdk_inline": [
+      1,
+      "affa2410f58d0862da7bbd0af7497329a80aac0aab5fa3200e4ffcfa8b62b1a8"
+    ],
+    "standalone_python": [
+      1,
+      "c1574309a63ed16796962b9d6fa945765aed81747cc7f572685a35255ba280fc"
+    ],
+    "native": [
+      1372,
+      "df4d3371839b6788c8c5dfb148007f635abb8a135428cfed8abf9ff3d8f47a6e"
+    ],
+    "ui": [
+      290,
+      "d0550e711b35261b84896728bd4d47a04140da9d003eabc974cef147008bfb14"
+    ],
+    "singleton": [
+      169,
+      "d121ac5a1e67a4380140e1f822f140d4c3669c5409721e18fb00cbba0cb98b91"
+    ],
+    "runtime": [
+      524,
+      "1f4c314d91f5e2dd12741d94a85867d6567e2f727996061e4dd24bec932e9495"
+    ],
+    "residual": [
+      249,
+      "459bb112ff0d9a300b9387a883d7711dfcdb3c121f3907979ef86cd430364ead"
+    ],
+    "baseline": [
+      5754,
+      "7b0a7b93a7e422c176327fd6101c16ca24d9ad707433000ed946b1665a7bf821"
+    ],
+    "other_roots": [
+      54,
+      "0edca6afc244d7673a9e653d232f8fb13b8ea592b7bc55cdc546f25e1de20a59"
+    ],
+    "cfg_only": [
+      56,
+      "18658968645af9785213ecdff1b735a79f09ca11101ea78cbf698e3fcdd26092"
+    ],
+    "ignore_policy": [
+      22,
+      "aded28e8fbde734b484d869476b809df868b66d2da8ca6c7a08b7377688622b9"
+    ],
+    "corpus": [
+      34,
+      "940660ba45efd26c9e19555b5989363acdd0a16409be6cab922c0c5d18959df0"
+    ]
+  }
+}
