@@ -16,7 +16,7 @@ import registrations
 
 # Secondary regression guard over the materialized rows. The independent set
 # oracles, source comparisons and candidate verification remain separate.
-ROW_DIGEST = "ccb6ce2ea21f085814de84d333d5e530d40dcf9f8e272612bee28964597eeb5e"
+ROW_DIGEST = "599b38e2d6f20a0eed4963932056ff606b90999ca8ce6afe17b07c8fe640ace7"
 
 
 class Usage(Exception):

@@ -3,7 +3,7 @@
 import posixpath
 import re
 
-from inventory import AGENT, need
+from inventory import AGENT, digest, need
 
 
 def cli(index):
@@ -40,6 +40,11 @@ def cli(index):
     entry = AGENT + "cli.ts"
     index.extract("entry", entry, r'resolvedArgv\[0\] === "([^"]+)"', "early-entry")
     index.extract("worker-selector", entry, r'arg === ([A-Z_]+_ARG)\b', "internal-selection-only")
+    index.extract("process-selector", entry, r'argv\[0\] === ([A-Z_]+_SELECTOR)\b', "pre-bootstrap")
+    need(index.values["process-selector"] == {"SHELL_PROCESS_SELECTOR"}, "process-selector")
+    index.extract("process-definition", "packages/utils/src/worker-host.ts",
+                  r'const (SHELL_PROCESS_SELECTOR) = "', "private-process-selector")
+    index.equal("process-selector", "process-definition")
     need("isNativeShell(" in index.read(entry), "raw-dispatch")
     guide = "docs/cli-reference.md"
     for number, line in enumerate(index.read(guide).splitlines(), 1):
@@ -87,10 +92,38 @@ def tools(index):
     for i, gate in enumerate(gates):
         stop = gates[i + 1].start() if i + 1 < len(gates) else body.index(";", gate.start()) + 1
         clause = body[gate.start():stop]
-        inputs = sorted(set(re.findall(r'\b(?:cfg[A-Z]\w*|[a-z]\w*Enabled|[a-z]\w*Active|allow\w+|enable\w+|canUse\w+|restrict\w+|editDisabled)\b', clause)))
+        # Preserve the full clause fingerprint even when the input summary
+        # groups accessor calls and property references under the same key.
+        clause_hash = digest(clause.encode())
+        inputs = sorted(set(re.findall(r'\b(?:cfg[A-Z]\w*|[a-z]\w*Enabled|[a-z]\w*Active|allow\w+|enable\w+|canUse\w+|restrict\w+|editDisabled|prewalkOwnsTodo|includeYield|taskDepth|requestedTools|getGoalModeState)\b', clause)))
         for token in re.finditer(r'name === "(\w+)"', clause):
             index.add("tool-gate", token[1], registry, start + gate.start() + token.start(),
-                      "session-and-settings", inputs=inputs)
+                      "session-and-settings", inputs=inputs, clause_sha256=clause_hash)
+    # These blocks act before or after individual tool checks. Record the
+    # phase and exact source span so consumers cannot collapse them into a
+    # single enabled bit or confuse command mounts with top-level tools.
+    phases = [
+        ("session-inputs", 745, 760, "session", ["restrictToolNames", "includeYield", "goalModeActive"]),
+        ("backend-choice", 761, 795, "eval", ["allowPython", "allowJs", "evalRequested"]),
+        ("paired-request", 796, 802, "explicit-including-restricted", ["checkpoint", "rewind"]),
+        ("request-expansion", 805, 857, "unrestricted-only", ["!restrictToolNames", "requestedTools"]),
+        ("auto-learn", 848, 856, "unrestricted-top-level", ["taskDepth", "cfgAutolearnEnabled"]),
+        ("requested-yield", 915, 918, "yield-required", ["includeYield", "requestedTools"]),
+        ("implicit-find", 919, 929, "creation-filter", ["initialAutoFind", "isAllowedForCreation"]),
+        ("video-read", 939, 941, "model-capability", ["requestedTools", "videoReadActive"]),
+        ("session-tools", 1005, 1016, "advertised-only", ["advertiseVibeTools", "createVibeTools"]),
+        ("command-mode", 1020, 1021, "unrestricted-and-enabled-with-shell",
+         ["!restrictToolNames", "cfgToolsCommands", "bash"]),
+        ("builtin-mount", 1023, 1034, "implicit-tool-set", ["mountBuiltinTools", "isMountableAsToolCommand"]),
+        ("special-presentation", 1035, 1048, "unrestricted-command-or-top-level",
+         ["!restrictToolNames", "planModeEnabled", "toolCommandsEnabled", "specialToolApplies"]),
+    ]
+    lines = index.read(registry).splitlines()
+    for label, first, end, context, tokens in phases:
+        span = "\n".join(lines[first - 1:end])
+        need(all(token in span for token in tokens), "tool-policy-" + label)
+        index.add("tool-policy", label, registry, "L" + str(first), context, end_line=end,
+                  inputs=tokens, clause_sha256=digest(span.encode()))
     special = AGENT + "tools/special-tools.ts"
     declarations = {}
     for filename in ("tools/details/resolve.ts", "tools/report-issue-command.ts"):

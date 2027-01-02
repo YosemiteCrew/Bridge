@@ -57,7 +57,7 @@ def source_text(name):
         return name.endswith((".ts", ".json"))
     return (
         name == "docs/cli-reference.md" or
-        name == "packages/ai/src/api-registry.ts" or
+        name in {"packages/ai/src/api-registry.ts", "packages/utils/src/worker-host.ts"} or
         name.startswith("packages/utils/src/acp/") and name.endswith(".ts") or
         name in {"packages/catalog/src/compat/rules.json", "packages/catalog/src/models.json",
                  "packages/natives/native/index.d.ts", "crates/builtins/src/extras.rs",

@@ -65,7 +65,7 @@ class InventoryTest(unittest.TestCase):
         rows = self.report["rows"]
         self.assertEqual(self.report["commit"], REV)
         self.assertEqual(len(rows), self.report["observations"])
-        self.assertEqual(len(rows), 27329)
+        self.assertEqual(len(rows), 27343)
         self.assertEqual(len(set(row["id"] for row in rows)), len(rows))
         self.assertEqual(self.report["rows_sha256"], hash_value(rows))
         self.assertEqual(self.report["counts"], Counter(r["family"] for r in rows))
@@ -116,6 +116,26 @@ class InventoryTest(unittest.TestCase):
         self.assertEqual(len(self.keys("scheme")), 21)
         self.assertEqual([r["key"] for r in self.groups["scheme"] if r["activation"] == "resource-fallback"],
                          ["mcp"])
+
+    def test_pre_bootstrap_process_and_session_gates(self):
+        self.assertEqual(self.keys("process-selector"), {"SHELL_PROCESS_SELECTOR"})
+        self.assertEqual(self.keys("process-selector"), self.keys("process-definition"))
+        policies = {r["key"]: r["activation"] for r in self.groups["tool-policy"]}
+        self.assertEqual(len(policies), 12)
+        self.assertEqual(policies["paired-request"], "explicit-including-restricted")
+        self.assertEqual(policies["request-expansion"], "unrestricted-only")
+        self.assertEqual(policies["auto-learn"], "unrestricted-top-level")
+        self.assertEqual(policies["special-presentation"], "unrestricted-command-or-top-level")
+        self.assertEqual(len(self.groups["worker-selector"]), 20)
+        self.assertEqual(len(self.keys("worker-selector")), 19)
+        gates = {row["key"]: set(row["inputs"]) for row in self.groups["tool-gate"]}
+        self.assertLessEqual({"prewalkOwnsTodo", "includeYield", "cfgTodoEnabled"}, gates["todo"])
+        for name in ("checkpoint", "rewind", "manage_skill", "learn"):
+            self.assertLessEqual({"taskDepth", "requestedTools"}, gates[name])
+        self.assertLessEqual({"goalEnabled", "restrictToolNames", "getGoalModeState"}, gates["goal"])
+        self.assertIn("cfgMemoryBackend", gates["learn"])
+        for gate in self.groups["tool-gate"]:
+            self.assertRegex(gate["clause_sha256"], r"^[a-f0-9]{64}$")
 
     def test_dynamic_expansions_and_contexts(self):
         self.assertEqual(len(self.keys("slash")), 97)
@@ -169,7 +189,8 @@ class InventoryTest(unittest.TestCase):
 
     def test_remove_mandatory_rows_together(self):
         record = copy.deepcopy(self.report)
-        targets = {"raw-shell": "bash", "raw-positional": "args", "long": "--profile",
+        targets = {"process-selector": "SHELL_PROCESS_SELECTOR", "tool-policy": "session-tools",
+                   "raw-shell": "bash", "raw-positional": "args", "long": "--profile",
                    "short": "-v", "entry": "--license", "hidden-mount": "think",
                    "slash-dynamic": "autoresearch", "rpc-case": "prompt",
                    "export": next(r["key"] for r in self.groups["export"] if r["wildcard"])}
@@ -221,6 +242,6 @@ if __name__ == "__main__":
     parser.add_argument("--archive", required=True, type=Path)
     ARCHIVE = parser.parse_args().archive.resolve()
     result = unittest.main(argv=[sys.argv[0]], verbosity=2, exit=False).result
-    valid = (result.wasSuccessful() and result.testsRun == 13 and not result.skipped
+    valid = (result.wasSuccessful() and result.testsRun == 14 and not result.skipped
              and not result.expectedFailures and not result.unexpectedSuccesses)
     raise SystemExit(0 if valid else 1)
