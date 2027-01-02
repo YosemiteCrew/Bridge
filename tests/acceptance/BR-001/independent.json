@@ -1,0 +1,126 @@
+[
+  {
+    "schema": 1,
+    "issue": "BR-001",
+    "case": "BR-001-P",
+    "requirement": "reference-tuple-agreement",
+    "source": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "candidate_sha": "ad936477eba2c63b16a37f60eceb84db94dc85ce",
+    "artifact_digest": "sha256:8f69d0b81f6b3b9b083eaf20ec42bb1843a0cfb2f971b649d2e61be0c966a6d0",
+    "fixture_digest": "sha256:64d41a9232a6d4971689fc3ab068468c6db931250ca69bcf49f2b0ed57ea682e",
+    "environment": {
+      "target": "linux-x86_64",
+      "channel": "offline-comparison",
+      "python": "3.12.16",
+      "policy_revision": 2
+    },
+    "expected": {
+      "commit": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+      "tree": "fd64feb37a8e37542fac988b9c66a7dc87a11ca9",
+      "release_id": 504557449,
+      "reference_inspections": 2,
+      "release_records": 12,
+      "release_bytes": 3033845985,
+      "asset_digest_matches": 12,
+      "standalone_targets": 8,
+      "build_smoke_pairs": 8,
+      "archive_files": 13061,
+      "archive_bytes": 105743869,
+      "checksum_entries": 10,
+      "execution_allowed": false
+    },
+    "observed": {
+      "commit": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+      "tree": "fd64feb37a8e37542fac988b9c66a7dc87a11ca9",
+      "release_id": 504557449,
+      "reference_inspections": 2,
+      "release_records": 12,
+      "release_bytes": 3033845985,
+      "asset_digest_matches": 12,
+      "standalone_targets": 8,
+      "build_smoke_pairs": 8,
+      "archive_files": 13061,
+      "archive_bytes": 105743869,
+      "checksum_entries": 10,
+      "execution_allowed": false
+    },
+    "outcome": "PASS",
+    "gaps": [],
+    "verifier_role": "independent-quality-verifier",
+    "observed_at_utc": "2027-01-01T21:59:12Z"
+  },
+  {
+    "schema": 1,
+    "issue": "BR-001",
+    "case": "BR-001-N",
+    "requirement": "refuse-unproven-or-different-inputs",
+    "source": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "candidate_sha": "ad936477eba2c63b16a37f60eceb84db94dc85ce",
+    "artifact_digest": "sha256:8f69d0b81f6b3b9b083eaf20ec42bb1843a0cfb2f971b649d2e61be0c966a6d0",
+    "fixture_digest": "sha256:64d41a9232a6d4971689fc3ab068468c6db931250ca69bcf49f2b0ed57ea682e",
+    "environment": {
+      "target": "linux-x86_64",
+      "channel": "offline-comparison",
+      "python": "3.12.16",
+      "policy_revision": 2
+    },
+    "expected": {
+      "wrong_revision_refusals": 8,
+      "cached_addon": "refuse",
+      "cross_abi": "refuse",
+      "single_byte_change": "refuse",
+      "edited_lock": "refuse",
+      "lost_failed_attempt": "refuse",
+      "execution_allowed": false
+    },
+    "observed": {
+      "wrong_revision_refusals": 8,
+      "cached_addon": "refuse",
+      "cross_abi": "refuse",
+      "single_byte_change": "refuse",
+      "edited_lock": "refuse",
+      "lost_failed_attempt": "refuse",
+      "execution_allowed": false
+    },
+    "outcome": "PASS",
+    "gaps": [],
+    "verifier_role": "independent-quality-verifier",
+    "observed_at_utc": "2027-01-01T21:59:12Z"
+  },
+  {
+    "schema": 1,
+    "issue": "BR-001",
+    "case": "BR-001-R",
+    "requirement": "interrupted-job-capture",
+    "source": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "candidate_sha": "ad936477eba2c63b16a37f60eceb84db94dc85ce",
+    "artifact_digest": "sha256:8f69d0b81f6b3b9b083eaf20ec42bb1843a0cfb2f971b649d2e61be0c966a6d0",
+    "fixture_digest": "sha256:64d41a9232a6d4971689fc3ab068468c6db931250ca69bcf49f2b0ed57ea682e",
+    "environment": {
+      "target": "linux-x86_64",
+      "channel": "offline-comparison",
+      "python": "3.12.16",
+      "policy_revision": 2
+    },
+    "expected": {
+      "initial": "match",
+      "truncated": "refuse",
+      "restored": "match",
+      "identical_report": true,
+      "verifier_writes": 0,
+      "execution_allowed": false
+    },
+    "observed": {
+      "initial": "match",
+      "truncated": "refuse",
+      "restored": "match",
+      "identical_report": true,
+      "verifier_writes": 0,
+      "execution_allowed": false
+    },
+    "outcome": "PASS",
+    "gaps": [],
+    "verifier_role": "independent-quality-verifier",
+    "observed_at_utc": "2027-01-01T21:59:12Z"
+  }
+]

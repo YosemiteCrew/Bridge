@@ -2,19 +2,21 @@
 
 [Delivery map](../../ROADMAP.md) · [Quality contract](../QA.md)
 
+The following state transition applies only after independent review and merge into protected `dev`. Earlier snapshots remain bound to their own evidence. A ready state does not assign an owner.
+
 ## BR-001
 
 **Freeze the public reference and comparison rules**
 
-CLAIMED · Reference evidence only. See the [claim record](../BACKLOG.json) and [live issue](https://github.com/YosemiteCrew/Bridge/issues/2). Acceptance is pending.
+DONE · [Initial observations](../../tests/acceptance/BR-001/receipt.json) and [independent replay](../../tests/acceptance/BR-001/independent.json) refer to the same candidate. [Issue 2](https://github.com/YosemiteCrew/Bridge/issues/2) retains its own closure and owner sign-off requirements.
 
-**Queue** R1 · P0 · wave 1 · claimed · baseline/pin
+**Queue** R1 · P0 · wave 1 · done · baseline/pin
 
 **Dependents** BR-002, BR-003, BR-004, BR-005
 
 **Write scope** `spec/baseline/pin.md`, `tests/acceptance/BR-001/`
 
-**Exclusive group** scope/baseline. The recorded reservation excludes concurrent edits.
+**Exclusive group** scope/baseline. The original reservation is retained in the transition record.
 
 **Prerequisites** No predecessor issue.
 
@@ -24,10 +26,10 @@ CLAIMED · Reference evidence only. See the [claim record](../BACKLOG.json) and 
 
 **Independent acceptance**
 
-- [ ] BR-001-P · Two inspectors independently match the source revision and release metadata.
-- [ ] BR-001-N · Reject a same-version binary built from another commit or an unproven cached addon.
-- [ ] BR-001-R · Repeat from clean inputs with one interruption or changed prerequisite. Compare durable state and effect count. For static reviews, invalidate one record and repeat the decision.
-- [ ] Attach a redacted `BR-001/receipt.json` using [docs/QA.md](../../docs/QA.md) with fixture digest, source and candidate revisions, environment, actual results and open gaps.
+- [x] BR-001-P · Two inspectors independently match the source revision and release metadata.
+- [x] BR-001-N · Reject a same-version binary built from another commit or an unproven cached addon.
+- [x] BR-001-R · Repeat from clean inputs with one interruption or changed prerequisite. Compare durable state and effect count. For static reviews, invalidate one record and repeat the decision.
+- [x] Attach a redacted `BR-001/receipt.json` using [docs/QA.md](../../docs/QA.md) with fixture digest, source and candidate revisions, environment, actual results and open gaps.
 
 **Review** Independent quality owns scope. A separate verifier must reproduce the expected results and check negative evidence. Close only on accepted evidence and owner sign-off. Reopen on dependency drift.
 
@@ -37,9 +39,9 @@ CLAIMED · Reference evidence only. See the [claim record](../BACKLOG.json) and 
 
 **Build a component rights and attribution ledger**
 
-BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Separate authorization is required to begin.
+READY · Recheck accepted BR-001 evidence, the live issue, resources and reservations before work.
 
-**Queue** R1 · P0 · wave 2 · blocked · baseline/rights
+**Queue** R1 · P0 · wave 2 · ready · baseline/rights
 
 **Dependents** BR-006, BR-009, BR-034, BR-065, BR-071, BR-086, BR-088, BR-093
 
@@ -70,9 +72,9 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Inventory public entry points and conditional registrations**
 
-BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Separate authorization is required to begin.
+READY · Recheck accepted BR-001 evidence, the live issue, resources and reservations before work.
 
-**Queue** R1 · P0 · wave 2 · blocked · baseline/surfaces
+**Queue** R1 · P0 · wave 2 · ready · baseline/surfaces
 
 **Dependents** BR-007, BR-087, BR-089
 
@@ -101,9 +103,9 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Reconcile all fixture and test selectors**
 
-BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Separate authorization is required to begin.
+READY · Recheck accepted BR-001 evidence, the live issue, resources and reservations before work.
 
-**Queue** R1 · P0 · wave 2 · blocked · baseline/suites
+**Queue** R1 · P0 · wave 2 · ready · baseline/suites
 
 **Dependents** BR-006, BR-007
 
@@ -132,9 +134,9 @@ BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Sep
 
 **Define the target and channel matrix**
 
-BLOCKED_DEPENDENCIES · All listed dependencies must have accepted evidence. Separate authorization is required to begin.
+READY · Recheck accepted BR-001 evidence, the live issue, resources and reservations before work.
 
-**Queue** R1 · P0 · wave 2 · blocked · baseline/targets
+**Queue** R1 · P0 · wave 2 · ready · baseline/targets
 
 **Dependents** BR-006, BR-007, BR-009, BR-075, BR-088
 
