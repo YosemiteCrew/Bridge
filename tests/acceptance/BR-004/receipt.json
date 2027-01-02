@@ -1,0 +1,122 @@
+[
+  {
+    "schema": 1,
+    "issue": "BR-004",
+    "case": "BR-004-P",
+    "requirement": "Match workspace, integration, SDK and test directory sets by exact path",
+    "source": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "candidate_sha": "c5450edf865236f1bca055c3d0595ba0f19cf9a4",
+    "artifact_digest": "sha256:bf611d102eea26c698b871483c631182a7b8100eabcd304ec579ccf4d85ead56",
+    "fixture_digest": "sha256:822a249b028fca3eb8aaa2eb607c29d4fc5439fc31ce2b1927b332d5ac456b1b",
+    "environment": {
+      "target": "linux-x86_64",
+      "channel": "offline-static-source",
+      "python": "3.12.16",
+      "policy_revision": 3
+    },
+    "expected": {
+      "paths": 5860,
+      "primary_union": 5754,
+      "sets": 33,
+      "workspace": 1079,
+      "integration": 111,
+      "agent": 2355,
+      "selected": 3545,
+      "outside_default": 189,
+      "rust_roots": 57,
+      "explicit_rules": 3,
+      "sdk": 16,
+      "fixtures": 853,
+      "test_directories": 4653,
+      "runtime_verified": false
+    },
+    "observed": {
+      "paths": 5860,
+      "primary_union": 5754,
+      "sets": 33,
+      "workspace": 1079,
+      "integration": 111,
+      "agent": 2355,
+      "selected": 3545,
+      "outside_default": 189,
+      "rust_roots": 57,
+      "explicit_rules": 3,
+      "sdk": 16,
+      "fixtures": 853,
+      "test_directories": 4653,
+      "runtime_verified": false
+    },
+    "outcome": "PASS",
+    "gaps": [],
+    "verifier_role": "independent-quality-verifier",
+    "observed_at_utc": "2027-01-02T13:23:31Z"
+  },
+  {
+    "schema": 1,
+    "issue": "BR-004",
+    "case": "BR-004-N",
+    "requirement": "Retain outside-selector cases with reasons and reject altered selection evidence",
+    "source": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "candidate_sha": "c5450edf865236f1bca055c3d0595ba0f19cf9a4",
+    "artifact_digest": "sha256:bf611d102eea26c698b871483c631182a7b8100eabcd304ec579ccf4d85ead56",
+    "fixture_digest": "sha256:822a249b028fca3eb8aaa2eb607c29d4fc5439fc31ce2b1927b332d5ac456b1b",
+    "environment": {
+      "target": "linux-x86_64",
+      "channel": "offline-static-source",
+      "python": "3.12.16",
+      "policy_revision": 3
+    },
+    "expected": {
+      "outside_js_tsx_rust": "open",
+      "missing_paths": 3,
+      "changed_records": 4,
+      "both_verdicts": "GAP",
+      "runtime_verified": false
+    },
+    "observed": {
+      "outside_js_tsx_rust": "open",
+      "missing_paths": 3,
+      "changed_records": 4,
+      "both_verdicts": "GAP",
+      "runtime_verified": false
+    },
+    "outcome": "PASS",
+    "gaps": [],
+    "verifier_role": "independent-quality-verifier",
+    "observed_at_utc": "2027-01-02T13:23:31Z"
+  },
+  {
+    "schema": 1,
+    "issue": "BR-004",
+    "case": "BR-004-R",
+    "requirement": "Fail incomplete captures and restore an identical source-only decision",
+    "source": "a1f4b2567db4f911da9f62486a7c2030d35055d2",
+    "candidate_sha": "c5450edf865236f1bca055c3d0595ba0f19cf9a4",
+    "artifact_digest": "sha256:bf611d102eea26c698b871483c631182a7b8100eabcd304ec579ccf4d85ead56",
+    "fixture_digest": "sha256:822a249b028fca3eb8aaa2eb607c29d4fc5439fc31ce2b1927b332d5ac456b1b",
+    "environment": {
+      "target": "linux-x86_64",
+      "channel": "offline-static-source",
+      "python": "3.12.16",
+      "policy_revision": 3
+    },
+    "expected": {
+      "truncated": "GAP",
+      "restored": "STATIC_MATCH",
+      "repeat_bytes_identical": true,
+      "durable_input_changes": 0,
+      "runtime_verified": false
+    },
+    "observed": {
+      "truncated": "GAP",
+      "restored": "STATIC_MATCH",
+      "repeat_bytes_identical": true,
+      "durable_input_changes": 0,
+      "runtime_verified": false
+    },
+    "outcome": "PASS",
+    "gaps": [],
+    "verifier_role": "independent-quality-verifier",
+    "observed_at_utc": "2027-01-02T13:23:31Z"
+  }
+]
