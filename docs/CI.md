@@ -19,6 +19,12 @@ The planning job fetches the exact public revision anonymously on a bounded stan
 
 Run `python3 -I -B ci/check_planning.py` from the root for the same offline verdict with Python 3.10 or later. The [checker](../ci/check_planning.py) verifies the license digest, local links, reviewed workflow bytes, issue bindings, graph, scope and evidence markers. It does not query GitHub or validate a product. Reconcile changed issue bindings against live GitHub records before accepting a new snapshot.
 
+## Reference acceptance and scheduling preview
+
+Run `python3 -I -B ci/check_planning.py --explain-next` from a clean checkout. Tests report to stderr. On success stdout contains one JSON preview. Refuse an incomplete run, a nonzero exit or an unrecognized format. The forecast is calculated from the proposed snapshot, with no live issue or lease data. Check the effective rules, independent approval, exact revision, resources and reservations before selecting work.
+
+The CI gate preserves the original blocked observations, compares the [independent cases](../tests/acceptance/BR-001/independent.json) to their exact inputs and validates the prior snapshot by reversing only the permitted transition. It checks all twelve selection fixtures and requires fresh tests to detect scope expansion, conflicting claims, evidence tampering and lost dependencies. Reverting a checkpoint restores the earlier hold. If a prerequisite changes, stop affected selections and recompute the evidence under review.
+
 ## Activation matrix
 
 The following six files remain inactive. Each needs a separate reviewed change, runner and cost check, and independent approval. During activation reconcile this inventory and its digest pins with the new workflow locations. Verify syntax and job selection on reviewed synthetic inputs. Preserve an explicit verdict on every applicable event before enabling any required check.

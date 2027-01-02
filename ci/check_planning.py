@@ -1,8 +1,12 @@
 """Offline checks for the approved planning snapshot. No network or product execution."""
 
+import argparse
+from copy import deepcopy
+from datetime import datetime
 import hashlib
 import json
 import re
+import runpy
 import subprocess
 import sys
 from pathlib import Path
@@ -85,8 +89,7 @@ def verify_authorization(row, number):
         require(row["blocked_by"] == barriers + row["depends_on"], "invalid blockers " + key)
 
 
-def verify_index():
-    data = json.loads(tracked_file("docs/BACKLOG.json").read_text(encoding="utf-8"))
+def verify_reservation(data):
     require(data["schema_version"] == 2 and data["active_release"] == "R1", "wrong release")
     require(data["execution_enabled"] is True and data["authorized_items"] == ["BR-001"],
             "only the reference freeze is authorized")
@@ -131,6 +134,129 @@ def verify_index():
     require(seen["BR-151"] == {"BR-151"}, "owner review must stay separate")
 
 
+# The predecessor is the complete canonical v2 object reviewed in PR 154.
+# The reverse transition changes only explicitly validated fields. No graph,
+# scope, case, fixture or gate may move silently with the acceptance change.
+VERSION_TWO = "f41f3b20da9343569e80483fd5a3ca297b84db6c6b669c51d6e71f76190e7487"
+WAVE_TWO = ["BR-002", "BR-003", "BR-004", "BR-005"]
+REVIEW = {
+    "review_id": 6586272429,
+    "reviewed_at": "2027-01-01T21:52:29Z",
+    "reviewed_head": "c94a411be7fbdd741c964a3ecf820f5a39442f34",
+    "merge": "ebefb29702ccd977c2f67ee377485ec572ae2e53",
+    "merged_at": "2027-01-01T21:53:15Z",
+    "tree": "69594ca6d84c55645551de5e664a137d0a854736",
+    "candidate": "ad936477eba2c63b16a37f60eceb84db94dc85ce",
+    "candidate_tree": "efe1b62cc9b48ed6156afd2c0490bc26501146ca"
+}
+INDEPENDENT_DIGEST = "f8264399f668855bfcb4f6c46c87db17209c84314ef47404bd62ba00c2dc6fa8"
+ORIGINAL_DIGEST = "5af3c7ab9bdd9c41db0116d4294a1d88a1607dcb3e4d4b236327af98ab5d9db0"
+ELIGIBILITY = runpy.run_path(str(ROOT / "ci" / "eligibility.py"))
+
+
+def canonical(data):
+    return json.dumps(data, sort_keys=True, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+
+
+def unique_fields(pairs):
+    record = dict(pairs)
+    require(len(record) == len(pairs), "duplicate JSON field")
+    return record
+
+
+def read_record(path):
+    return json.loads(tracked_file(path).read_bytes(), object_pairs_hook=unique_fields)
+
+
+def previous_snapshot(data):
+    previous = deepcopy(data)
+    require(type(previous["schema_version"]) is int and previous["schema_version"] == 3,
+            "unexpected transition version")
+    require(previous["authorized_items"] == WAVE_TWO and previous["execution_enabled"] is True,
+            "invalid reference successors")
+    previous.update(schema_version=2, authorized_items=["BR-001"])
+    transition = previous.pop("reference_transition")
+    require(set(transition) == {"prior_claim", "review", "receipt_sha256"}, "unknown transition")
+    require(canonical(transition["review"]) == canonical(REVIEW), "review or ancestry mismatch")
+    require(transition["receipt_sha256"] == INDEPENDENT_DIGEST, "wrong evidence binding")
+    original = previous["items"][1]
+    require(original["id"] == "BR-001" and original["status"] == "done"
+            and original["claim"] is None and original["acceptance"]["accepted"] is True
+            and original["acceptance"]["receipt"] == "BR-001/independent.json",
+            "reference acceptance drift")
+    original.update(status="claimed", claim=transition["prior_claim"])
+    original["acceptance"].update(accepted=False, receipt="BR-001/receipt.json")
+    for number, key in enumerate(WAVE_TWO, 2):
+        row = previous["items"][number]
+        require(row["id"] == key and row["status"] == "ready" and row["blocked_by"] == []
+                and row["depends_on"] == ["BR-001"] and row["claim"] is None,
+                "unreviewed successor " + key)
+        row.update(status="blocked", blocked_by=["execution-authorization", "BR-001"])
+    require(hashlib.sha256(canonical(previous).encode()).hexdigest() == VERSION_TWO,
+            "unexpected change outside the reviewed transition")
+    return previous
+
+
+def verify_reproduction(directory):
+    historical = tracked_file(directory / "receipt.json")
+    require(digest(historical) == ORIGINAL_DIGEST, "original observation changed")
+    original = read_record(historical)
+    proof = tracked_file(directory / "independent.json")
+    require(0 < proof.stat().st_size <= 65536, "missing independent evidence")
+    cases = read_record(proof)
+    require(isinstance(cases, list) and len(cases) == len(original) == 3, "wrong case inventory")
+    for previous, case in zip(original, cases):
+        for field in ("schema", "issue", "case", "requirement", "source", "candidate_sha",
+                      "artifact_digest", "fixture_digest", "expected"):
+            require(canonical(case[field]) == canonical(previous[field]), "different input " + field)
+        require(case["outcome"] == "PASS" and case["gaps"] == [] and
+                case["verifier_role"] == "independent-quality-verifier",
+                "independent verification incomplete")
+        require(canonical(case["observed"]) == canonical(previous["expected"]),
+                "unexpected independent observation")
+        require(case["environment"]["target"] and case["environment"]["channel"] and
+                case["environment"]["python"], "missing environment")
+        require(datetime.strptime(case["observed_at_utc"], "%Y-%m-%dT%H:%M:%SZ") >
+                datetime.strptime(REVIEW["merged_at"], "%Y-%m-%dT%H:%M:%SZ"),
+                "reproduction predates the reviewed merge")
+    require(digest(proof) == INDEPENDENT_DIGEST, "independent record drift")
+
+
+def verify_execution_table(data, text):
+    rows = {row["id"]: row for row in data["items"]}
+    order = [key for wave in data["engineering_waves"] for key in wave["ids"]]
+    actual = [line[2:-2].split(" | ") for line in text.splitlines()
+              if re.match(r"^\| [0-9]+ \| ", line)]
+    require(len(actual) == len(order), "execution table inventory")
+    for key, cells in zip(order, actual):
+        row = rows[key]
+        link = "[{}]({}) · [spec]({})".format(
+            key, row["issue_url"], row["specification"].removeprefix("docs/"))
+        expected = [str(row["wave"]), row["release"], row["priority"], link,
+                    row["status"], row["workstream"], ", ".join(row["depends_on"]) or "None",
+                    ", ".join(row["dependents"]) or "None"]
+        require(expected == cells, "execution table drift " + key)
+    for case in data["selection_fixtures"]:
+        line = "| {} | {} |".format(case["name"], case["expected"] or "Select none")
+        require(text.splitlines().count(line) == 1, "fixture table drift")
+
+
+def verify_index():
+    data = read_record("docs/BACKLOG.json")
+    verify_reservation(previous_snapshot(data))
+    verify_execution_table(data, tracked_file("docs/EXECUTION.md").read_text(encoding="utf-8"))
+    verify_reproduction(ROOT / "tests/acceptance/BR-001")
+    for case in data["selection_fixtures"]:
+        actual = ELIGIBILITY["fixture_decision"](data, case)
+        require(actual == case["expected"], "selection fixture " + case["name"])
+    forecast = ELIGIBILITY["decide"](
+        data["items"], data["active_release"], data["execution_enabled"],
+        data["authorized_items"], {"BR-001"}, [], set(WAVE_TWO))
+    require(forecast["order"] == WAVE_TWO and forecast["claim_granted"] is False,
+            "unexpected static review order")
+    return forecast
+
+
 def verify_contract():
     require(digest(tracked_file("LICENSE")) == LICENSE_SHA256, "license changed")
     for name in ("README.md", "docs/LICENSING.md"):
@@ -150,11 +276,12 @@ def verify_contract():
 
 
 def verify_reference_inputs(directory):
-    # These two suites define the reviewed inventory for this candidate. A blank
+    # These suites define the reviewed inventory for this candidate. A blank
     # Python file exits successfully, so check the inputs before launching it.
     suites = {
         "test_reference.py": "3d8ea80de974fab9e42a6c52c9b3e8d181fc91e78d0569cfc12f5c5b736e0c02",
-        "test_gate.py": "5e7d9350ef7a2ec316e0150f0bd4f8982b531e226705d7df43ef7bb79e436171",
+        "test_gate.py": "c7b486f11ca824036a198b58c63800d148e94bc9a1f9b3ff25e916570f6865ec",
+        "test_transition.py": "9ccbf6474ca0a961648f132c110ead20fc2a6c28551935b9b9ef0586c67e3b35",
     }
     for name, expected in suites.items():
         require(digest(tracked_file(directory / name)) == expected, "reference test inventory " + name)
@@ -188,8 +315,16 @@ def verify_reference():
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--explain-next", action="store_true",
+                        help="emit a non-authorizing preview assuming available hosts and no active leases")
+    options = parser.parse_args()
     verify_contract()
     verify_links()
-    verify_index()
+    forecast = verify_index()
     verify_reference()
-    print("Planning snapshot verified: 152 issue bindings, 377 edges, 107 R1 records, 18 R1 layers.")
+    if options.explain_next:
+        print(json.dumps({"mode": "preview", "requires_live_reconciliation": True,
+                          "claim_granted": False, "order": forecast["order"]}, sort_keys=True))
+    else:
+        print("Verified 152 issue bindings, 377 edges, 107 R1 records, 18 R1 layers and BR-001 evidence.")

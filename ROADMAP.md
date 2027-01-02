@@ -2,7 +2,7 @@
 
 [Live tracker](https://github.com/YosemiteCrew/Bridge/issues/1) · [152 linked issues](docs/BACKLOG.json) · [Dependency order](docs/EXECUTION.md)
 
-**R1 reference freeze.** 150 engineering and quality slices, one independent publication review and one tracking issue. Only BR-001 is reserved. All later implementation and product workflows remain on hold. IDs are stable across migrations. Use each verified issue URL in the backlog. Recheck its marker before editing.
+**R1 reference freeze.** 150 engineering and quality slices, one independent publication review and one tracking issue. The [independent reproduction](tests/acceptance/BR-001/README.md) covers the reference freeze. Only a reviewed merge of the acceptance change to `dev` makes BR-002 through BR-005 eligible for reservation. These four slices share one exclusive group. Product workflows remain inactive. IDs are stable across migrations. Use each verified issue URL in the backlog. Recheck its marker before editing.
 
 ## Sequence
 

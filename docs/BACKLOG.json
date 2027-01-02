@@ -1,7 +1,10 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "authorized_items": [
-    "BR-001"
+    "BR-002",
+    "BR-003",
+    "BR-004",
+    "BR-005"
   ],
   "active_release": "R1",
   "execution_enabled": true,
@@ -63,7 +66,7 @@
         "BR-005"
       ],
       "wave": 1,
-      "status": "claimed",
+      "status": "done",
       "blocked_by": [],
       "workstream": "baseline/pin",
       "write_scope": [
@@ -71,18 +74,7 @@
         "tests/acceptance/BR-001/"
       ],
       "concurrency_group": "scope/baseline",
-      "claim": {
-        "owner_role": "reference-maintainer",
-        "epoch": 1,
-        "expires_at_utc": "2027-01-02T21:15:00Z",
-        "base_sha": "4869af51add89365fd9bcd7cc6392fe22dee946a",
-        "branch": "r1/br-001-reference",
-        "concurrency_group": "scope/baseline",
-        "write_scope": [
-          "spec/baseline/pin.md",
-          "tests/acceptance/BR-001/"
-        ]
-      },
+      "claim": null,
       "issue_url": "https://github.com/YosemiteCrew/Bridge/issues/2",
       "acceptance": {
         "cases": [
@@ -90,8 +82,8 @@
           "BR-001-N",
           "BR-001-R"
         ],
-        "receipt": "BR-001/receipt.json",
-        "accepted": false,
+        "receipt": "BR-001/independent.json",
+        "accepted": true,
         "reviewer_required": true
       },
       "specification": "docs/backlog/r1-baseline.md#br-001"
@@ -116,11 +108,8 @@
         "BR-093"
       ],
       "wave": 2,
-      "status": "blocked",
-      "blocked_by": [
-        "execution-authorization",
-        "BR-001"
-      ],
+      "status": "ready",
+      "blocked_by": [],
       "workstream": "baseline/rights",
       "write_scope": [
         "spec/baseline/rights.md",
@@ -156,11 +145,8 @@
         "BR-089"
       ],
       "wave": 2,
-      "status": "blocked",
-      "blocked_by": [
-        "execution-authorization",
-        "BR-001"
-      ],
+      "status": "ready",
+      "blocked_by": [],
       "workstream": "baseline/surfaces",
       "write_scope": [
         "spec/baseline/surfaces.md",
@@ -195,11 +181,8 @@
         "BR-007"
       ],
       "wave": 2,
-      "status": "blocked",
-      "blocked_by": [
-        "execution-authorization",
-        "BR-001"
-      ],
+      "status": "ready",
+      "blocked_by": [],
       "workstream": "baseline/suites",
       "write_scope": [
         "spec/baseline/suites.md",
@@ -237,11 +220,8 @@
         "BR-088"
       ],
       "wave": 2,
-      "status": "blocked",
-      "blocked_by": [
-        "execution-authorization",
-        "BR-001"
-      ],
+      "status": "ready",
+      "blocked_by": [],
       "workstream": "baseline/targets",
       "write_scope": [
         "spec/baseline/targets.md",
@@ -7063,5 +7043,30 @@
       },
       "expected": null
     }
-  ]
+  ],
+  "reference_transition": {
+    "prior_claim": {
+      "owner_role": "reference-maintainer",
+      "epoch": 1,
+      "expires_at_utc": "2027-01-02T21:15:00Z",
+      "base_sha": "4869af51add89365fd9bcd7cc6392fe22dee946a",
+      "branch": "r1/br-001-reference",
+      "concurrency_group": "scope/baseline",
+      "write_scope": [
+        "spec/baseline/pin.md",
+        "tests/acceptance/BR-001/"
+      ]
+    },
+    "review": {
+      "review_id": 6586272429,
+      "reviewed_at": "2027-01-01T21:52:29Z",
+      "reviewed_head": "c94a411be7fbdd741c964a3ecf820f5a39442f34",
+      "merge": "ebefb29702ccd977c2f67ee377485ec572ae2e53",
+      "merged_at": "2027-01-01T21:53:15Z",
+      "tree": "69594ca6d84c55645551de5e664a137d0a854736",
+      "candidate": "ad936477eba2c63b16a37f60eceb84db94dc85ce",
+      "candidate_tree": "efe1b62cc9b48ed6156afd2c0490bc26501146ca"
+    },
+    "receipt_sha256": "f8264399f668855bfcb4f6c46c87db17209c84314ef47404bd62ba00c2dc6fa8"
+  }
 }

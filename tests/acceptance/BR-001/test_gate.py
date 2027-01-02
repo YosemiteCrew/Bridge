@@ -6,24 +6,22 @@ from pathlib import Path
 import runpy
 import sys
 import unittest
-from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[3]
 CHECK = runpy.run_path(str(ROOT / "ci" / "check_planning.py"))
-BACKLOG = json.loads((ROOT / "docs" / "BACKLOG.json").read_bytes())
+BACKLOG = CHECK["previous_snapshot"](json.loads((ROOT / "docs" / "BACKLOG.json").read_bytes()))
 
 
 class Authorization(unittest.TestCase):
     def rejected(self, change):
         data = deepcopy(BACKLOG)
         change(data)
-        with patch.object(json, "loads", return_value=data):
-            with self.assertRaises(SystemExit) as error:
-                CHECK["verify_index"]()
+        with self.assertRaises(SystemExit) as error:
+            CHECK["verify_reservation"](data)
         self.assertTrue(str(error.exception).startswith("FAIL: "))
 
     def test_reviewed_snapshot_has_one_reservation(self):
-        CHECK["verify_index"]()
+        CHECK["verify_reservation"](BACKLOG)
         reserved = [row["id"] for row in BACKLOG["items"] if row["claim"] is not None]
         self.assertEqual(reserved, ["BR-001"])
         self.assertFalse(any(row["status"] in ("ready", "done") for row in BACKLOG["items"]))
