@@ -191,6 +191,33 @@ class PacketTest(unittest.TestCase):
         self.both(mimic)
         self.call(reason="reference-import-not-cleared")
 
+    def test_all_license_alternatives_need_known_terms(self):
+        for terms in ("MIT AND UNKNOWN", "MIT OR NOASSERTION", "none OR MIT",
+                      "MIT AND unlicensed", "LicenseRef-Unresolved", "MIT OR Missing-Term"):
+            with self.subTest(terms=terms):
+                self.reset()
+                def marking(data):
+                    next(x for x in data["components"] if x["kind"] == "font")["license"] = terms
+                self.both(marking)
+                self.call(reason="component-license")
+
+    def test_reserved_origin_preserves_the_import_fence(self):
+        for change in ({"origin": "Pinned-Reference"}, {"origin": "PINNED-REFERENCE"},
+                       {"origin": "pinned-reference"},
+                       {"revision": "a1f4b2567db4f911da9f62486a7c2030d35055d2"}):
+            with self.subTest(change=change):
+                self.reset()
+                def marking(data):
+                    next(x for x in data["components"] if x["kind"] == "font").update(change)
+                self.both(marking)
+                self.call(reason="reference-rights")
+
+    def test_explicit_supported_expression(self):
+        def marking(data):
+            next(x for x in data["components"] if x["kind"] == "font")["license"] = "MIT OR Apache-2.0"
+        self.both(marking)
+        self.call(0)
+
     def test_unexplained_original_revision(self):
         def alter(data):
             next(x for x in data["components"] if x["kind"] == "original")["revision"] = OLDER
@@ -349,6 +376,6 @@ class PacketTest(unittest.TestCase):
 
 if __name__ == "__main__":
     result = unittest.main(verbosity=2, exit=False).result
-    valid = (result.wasSuccessful() and result.testsRun == 24 and not result.skipped
+    valid = (result.wasSuccessful() and result.testsRun == 27 and not result.skipped
              and not result.expectedFailures and not result.unexpectedSuccesses)
     raise SystemExit(0 if valid else 1)

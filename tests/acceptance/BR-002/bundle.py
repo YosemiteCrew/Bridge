@@ -12,6 +12,9 @@ from common import (digest, fields, file_data, inventory, ordinary_directory,
                     parse, path_key, require, revision, scan, sha, token)
 
 
+# Identifiers actually exercised by the frozen source review. Other terms
+# need their own reviewed handling. Never treat an unknown branch as MIT.
+TERMS = frozenset({"MIT", "Apache-2.0", "Unlicense", "AGPL-3.0-only"})
 META = "schema revision channel target artifact_sha256"
 COMPONENT = "name version origin revision kind license changes files notices"
 SOURCE = "revision url source_sha256 notice_sha256 materials"
@@ -89,8 +92,9 @@ def required_notice(component, oracle):
     if kind == "original":
         require(component["license"] == oracle["base"]["license"]
                 and oracle["base"]["license_sha256"] in fingerprints, "original-rights")
-    if kind == "reference" or component["origin"] == "pinned-reference":
-        ref = oracle["reference"]
+    ref = oracle["reference"]
+    if (kind == "reference" or component["origin"].casefold() == "pinned-reference"
+            or component["revision"] == ref["commit"]):
         require(kind == "reference" and component["origin"] == "pinned-reference"
                 and component["version"] == ref["version"] and component["revision"] == ref["commit"]
                 and component["license"] == "MIT" and ref["license_sha256"] in fingerprints,
@@ -100,7 +104,7 @@ def required_notice(component, oracle):
         require(False, "reference-import-not-cleared")
     # A release must not resolve an open reference conflict by copying it into
     # an otherwise well-formed packet. New evidence needs a reviewed rule.
-    if component["name"].casefold() == "axe-core":
+    if component["name"].casefold().split("/")[-1] == "axe-core":
         require(False, "conflicting-covered-source")
 
 
@@ -112,11 +116,12 @@ def contributions(rows, oracle, *, policy):
         if policy:
             require(row["decision"] == "reviewed" and digest(row["review_sha256"])
                     and row["review_sha256"] != "0" * 64, "component-hold")
-        for key in ("name", "version", "origin"):
+        require(token(row["origin"], r"[A-Za-z0-9][A-Za-z0-9-]{0,159}"), "component-origin")
+        for key in ("name", "version"):
             require(token(row[key], r"[A-Za-z0-9@][A-Za-z0-9@_./+-]{0,159}"), "component-id")
         require(row["kind"] in KINDS and revision(row["revision"]), "component-id")
         require(token(row["license"], r"[A-Za-z0-9][A-Za-z0-9.+-]*(?: (?:OR|AND) [A-Za-z0-9.+-]+)*")
-                and row["license"].upper() not in {"UNKNOWN", "NOASSERTION", "NONE", "UNLICENSED"},
+                and all(term in TERMS for term in row["license"].split(" ")[::2]),
                 "component-license")
         require(row["changes"] == "unmodified"
                 or (digest(row["changes"]) and row["changes"] != "0" * 64), "changes")
